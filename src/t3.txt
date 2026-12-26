@@ -1,0 +1,470 @@
+# casa-de-papel|La Casa de papel|Séries|Quel braqueur es-tu ?
+% banknote|round|bank|#2a0608,#8a1218,#f0c8a0,#f2e9dc|Anton|bills
+~ harmmin 50 108 4 accordion rock none bell
+! capitol 200 280 210 d
+@ Le Professeur|spectacles|#3a4a5a|Tout est dans le plan|anticipation, timidité, idéal|Tu penses à la virgule près et tu redresses tes lunettes sous la pression. Ton plan prévoit tout, sauf l'amour, évidemment.
+@ Tokyo|hand-grenade|#a81e24|Le chaos, c'est moi|passion, impulsivité, liberté|Tu vis comme une allumette : vite et fort. Tu fais parfois dérailler le plan, mais sans toi, l'histoire n'aurait pas de cœur.
+@ Berlin|martini|#5a1f3a|Avec élégance, je vous prie|raffinement, autorité, panache|Tu cites un poète au milieu d'une fusillade. Insupportable et fascinant, tu fais de chaque sortie une scène d'opéra.
+@ Nairobi|cash|#b8741e|Au boulot, et avec le sourire !|énergie, talent, générosité|Tu fais tourner la boutique et tu remontes le moral des troupes. Exigeante et solaire : sans toi, rien ne sort des presses.
+? blueprint|Le plan a un imprévu.
+- C'est prévu : page 212
+- Tant mieux, j'étouffais
+- Restons dignes
+- On se retrousse les manches !
+? world|Tu choisis ton nom de ville.
+- Je préfère rester anonyme
+- La plus électrique
+- La plus élégante
+- La plus chaleureuse
+? handcuffs|Un otage panique.
+- J'avais préparé un protocole
+- Je crie plus fort que lui
+- Je lui parle de musique classique
+- Je lui donne un rôle et un café
+? love-letter|Tomber amoureux pendant le coup ?
+- Interdit. Oh non. C'est moi
+- Règle numéro un, déjà brisée
+- J'ai été marié cinq fois
+- Je n'ai pas le temps, mais raconte !
+? musical-notes|On chante pour décompresser. Toi…
+- Je murmure, ému
+- Debout sur la table
+- Je dirige, évidemment
+- Je lance le refrain
+? cash|Ta part du butin ?
+- Un voilier, un livre, le silence
+- Dépensée avant minuit
+- Un palais à Florence
+- Pour mon fils, et une affaire à moi
+# friends|Friends|Séries|Qui es-tu dans la bande ?
+% coffee-cup|round|cafe|#3a1a4a,#7a4a9a,#ffd48a,#f2b52e|Permanent Marker|none
+~ major 55 120 4 guitar rock none bell
+! sofa 200 340 190 a; coffee-cup 0 0 0 l
+@ Rachel|shopping-bag|#b8405a|J'ai recommencé à zéro|charme, audace, évolution|Tu as quitté le confort pour devenir toi. Un peu dramatique, très attachante, tu progresses plus que n'importe qui dans la pièce.
+@ Monica|cooking-pot|#2a5aa0|Les règles rendent la fête amusante !|exigence, générosité, compétition|Tu ranges, tu organises, tu nourris tout le monde. Chez toi, c'est chez eux, à condition d'utiliser un sous-verre.
+@ Phoebe|guitar|#6a8a2a|Chat qui pue, chat qui pue|fantaisie, franchise, bonté|Tu vis selon une logique que toi seule connais, et elle fonctionne. Tu chantes faux avec un bonheur parfaitement juste.
+@ Joey|pizza-slice|#a8391e|On ne partage pas la nourriture|chaleur, loyauté, appétit|Tu dis ce que tu penses, dès que tu l'as compris. Ton amitié est entière, contrairement à la pizza que tu viens de finir.
+@ Chandler|disco|#3a6a72|Est-ce que je pourrais être plus drôle ?|humour, sensibilité, autodérision|Tu réponds par une vanne parce que c'est plus simple que dire « je t'aime ». Tout le monde l'entend quand même.
+@ Ross|dinosaur-bones|#7a5a2a|On faisait une pause !|passion, culture, maladresse|Tu corriges la grammaire et tu crois au grand amour. Quand tu te lances, c'est toujours trop, et c'est toujours sincère.
+? coffee-cup|Au café, tu arrives…
+- Avec un ragot
+- En avance, et je nettoie la table
+- Avec ma guitare
+- Pour le muffin
+- Avec une vanne
+- Avec une anecdote sur les fossiles
+? sofa|Le canapé ne passe pas dans l'escalier.
+- J'appelle quelqu'un de mignon
+- J'ai mesuré, poussez !
+- Et si l'escalier ne voulait pas ?
+- On mange dessus, ici même
+- Je commente
+- PIVOTE !
+? cake-slice|Le dessert est complètement raté.
+- C'est moi qui l'ai fait…
+- J'en refais un, version 2
+- Il a une âme, ce gâteau
+- Moi je trouve ça bon
+- C'est un crime ou un dessert ?
+- Historiquement, ça se mangeait
+? heartburn|Un rendez-vous catastrophique.
+- J'appelle tout le groupe
+- J'avais fait une liste
+- Je lui lis les lignes de la main
+- « Alors, ça va, toi ? »
+- J'ai ri trop fort et je suis parti
+- J'ai parlé de mon ex trois heures
+? card-play|Soirée jeux.
+- Je triche mal
+- Je GAGNE
+- J'invente les règles
+- Il y a des chips ?
+- J'anime, avec sarcasme
+- J'ai préparé un quiz en six catégories
+? open-door|Un ami a besoin de toi à 2 h du matin.
+- J'apporte des mouchoirs et des magazines
+- Un lit fait et une soupe
+- Je lui chante un truc
+- Je dors chez lui, avec un sandwich
+- Je le fais rire jusqu'à ce que ça passe
+- Je l'écoute, je sais ce que c'est
+# kaamelott|Kaamelott|Séries|Quel chevalier de la Table ronde es-tu ?
+% sword-in-stone|shield|castle|#1c1a16,#5a5038,#e8c878,#d1694e|MedievalSharp|embers
+~ dorian 48 90 4 horn march fire sword
+! sword-in-stone 95 370 90 d
+@ Arthur|crown|#8a2a22|Je suis entouré de…|patience, idéal, lassitude|Tu portes un grand projet avec une équipe discutable. Tu soupires, tu cries, et tu te relèves le lendemain, parce que tu y crois quand même.
+@ Perceval|falling-star|#3a5a8a|C'est pas faux|poésie, loyauté, mystère|Tu poses des questions que personne n'ose poser, souvent parce que personne ne les comprend. Tu touches pourtant juste, par accident ou par génie.
+@ Léodagan|catapult|#4a4a3a|Moi, je serais plutôt catapulte|franchise, fermeté, mauvaise foi|Tu as une solution simple à chaque problème, et elle s'appelle souvent « tour de garde ». Ton cynisme fait rire, et tu as parfois raison.
+@ Karadoc|ham-shank|#a8641e|Le gras, c'est la vie|convivialité, constance, appétit|Tu as compris l'essentiel : on ne pense pas bien le ventre vide. Ami fidèle, tu défends le saucisson avec une vraie philosophie.
+? round-table|La réunion commence. Tu…
+- Rappelles l'ordre du jour, encore
+- Expliques un jeu dont personne ne suit les règles
+- Proposes de brûler quelque chose
+- As apporté de quoi tenir
+? holy-grail|Au fait, c'est quoi, le Graal ?
+- Une lumière. Un sens à tout ça
+- Ça dépend où est le sud
+- Un truc qu'on ne trouvera pas
+- Un récipient. Donc on met quoi dedans ?
+? catapult|L'ennemi est aux portes du château.
+- On négocie. Puis on se bat. Puis on négocie
+- Je fais une botte secrète et je m'enfuis
+- Tirez. Dans le doute, tirez
+- Ils ont pris les cuisines ? Alors là !
+? night-sleep|Il est trois heures du matin.
+- Je règle un litige dans mon lit
+- Je regarde les étoiles
+- Je fais la ronde, on n'est jamais trop prudent
+- Je grignote, c'est l'heure
+? chicken|Un paysan vient se plaindre.
+- Je l'écoute, c'est mon travail
+- Je lui raconte ma grand-mère
+- Cachot
+- Il a apporté une poule ? Qu'il entre
+? broken-heart|Ta plus grande qualité, selon toi ?
+- Je n'abandonne pas les gens
+- J'en sais rien, mais elle est là
+- Je ne mens pas, ça irrite
+- Je partage. Sauf le jambon
+# vikings|Vikings|Séries|Quel Viking es-tu ?
+% viking-helmet|round|fjord|#10202a,#3d5f70,#dfe5dc,#d47059|Germania One|snow
+~ minor 45 82 4 voice taiko wind horn
+! drakkar 200 330 180 d; raven 320 90 40 d
+@ Ragnar|raven|#3a5a6a|Et au-delà de la mer ?|curiosité, vision, audace|Tu veux savoir ce qu'il y a derrière l'horizon, et ta curiosité entraîne tout un peuple. Tu souris avant chaque bêtise géniale.
+@ Lagertha|viking-shield|#8a3a2a|Je ne demande pas la permission|fierté, justice, vaillance|Tu défends ta terre et ta dignité avec la même force. On te respecte dans la bataille comme à la table du conseil.
+@ Floki|drakkar-dragon|#4a6a3a|Le bois m'a parlé|création, foi, excentricité|Tu ris au mauvais moment et tu bâtis des merveilles. Entre toi et les dieux, il y a une conversation que personne d'autre n'entend.
+@ Ivar|chariot|#4a3a5a|Vous m'avez sous-estimé|intelligence, volonté, rage|Ce qui devait t'arrêter t'a rendu redoutable. Tu transformes chaque obstacle en arme et tu ne pardonnes pas la pitié.
+? drakkar|Un nouveau bateau est prêt.
+- Cap à l'ouest, là où rien n'est tracé
+- Mes guerrières montent les premières
+- C'est moi qui l'ai construit, caressez-le
+- Je sais exactement qui attaquer
+? viking-longhouse|Dans la grande salle, tu es…
+- Assis avec les paysans, à poser des questions
+- À la place d'honneur, sans la demander
+- À danser près du feu
+- À observer qui parle à qui
+? church|Tu rencontres un moine étranger.
+- Parle-moi de ton dieu
+- Il est sous ma protection
+- Je n'aime pas ça, les dieux non plus
+- Il sait lire ? Utile
+? crossed-axes|Ton style au combat ?
+- La ruse : j'arrive dans un cercueil
+- Le mur de boucliers
+- Je ris, ça les perturbe
+- Je connais le terrain mieux qu'eux
+? crown|On te propose une couronne.
+- C'est lourd et ça ennuie
+- Je l'ai gagnée
+- Pour quoi faire ?
+- Enfin
+? viking-church|Comment veux-tu entrer au Valhalla ?
+- Les yeux ouverts, avec une question
+- L'épée à la main
+- En barque, à travers la brume
+- En ayant fait trembler le monde
+# trois-mousquetaires|Les Trois Mousquetaires|Aventure|Quel mousquetaire es-tu ?
+% crossed-sabres|shield|castle|#1a2038,#3f5a9a,#f4d8a0,#d8a42e|Playball|none
+~ major 55 126 3 harpsichord march none sword
+! horse-head 90 370 80 d; fencer 310 385 90 d
+@ D'Artagnan|feather|#2a5a9a|Trois duels ? Avant midi !|fougue, bravoure, ambition|Tu débarques avec un vieux cheval et une confiance sans limite. Tu te mets dans des ennuis splendides, et tu en ressors avec des amis.
+@ Athos|wine-glass|#4a4a5a|Je préfère ne pas en parler|noblesse, mélancolie, droiture|Tu es la boussole du groupe. Ton silence en dit long, ton honneur est intact, et on te confierait sa vie sans hésiter.
+@ Porthos|ham-shank|#a8521e|Je me bats parce que je me bats !|joie, force, générosité|Tu ris fort, tu manges bien, tu soulèves les portes. Un brin vaniteux sur ta tenue, et le cœur aussi large que les épaules.
+@ Aramis|rosary|#6a3a5a|Un jour, j'entrerai dans les ordres|finesse, secret, séduction|Une lettre parfumée dans un livre de prières : voilà tout toi. Tu parles doucement, tu vises juste, et personne ne sait tout de tes projets.
+? crossed-sabres|On te bouscule dans la rue.
+- « Monsieur, votre heure sera la mienne ! »
+- Un regard. Il s'excuse
+- Je ris, puis je le soulève
+- Je souris et je retiens son visage
+? feather|Ton chapeau ?
+- Une plume un peu trop grande
+- Simple et sombre
+- Brodé d'or. Devant, en tout cas
+- Impeccable, avec un ruban offert
+? jewel-crown|La reine a besoin de ses bijoux avant demain.
+- Mon cheval ! Je pars
+- Je couvre ta route, ne pose pas de questions
+- Je retiens les gardes. Tous
+- Je connais une dame qui connaît un passage
+? tavern-sign|À l'auberge…
+- Je raconte mon dernier duel
+- Une bouteille, seul, au fond
+- Le menu. Tout le menu
+- Je lis une lettre et je la brûle
+? cannon|Un pari : tenir un bastion ennemi une heure.
+- J'en suis !
+- Nous y déjeunerons, on pourra discuter
+- Avec le déjeuner ? Parfait
+- J'apporte la nappe
+? all-for-one|« Un pour tous… »
+- Je l'ai crié le premier
+- Je le vis, sans le dire
+- … et tous à table !
+- J'y ai pensé en latin
+# naruto|Naruto|Manga|De quel village ninja viens-tu ?
+% ninja-head|round|pagoda|#14261c,#3a7a4a,#ffd890,#f07a1e|Knewave|leaves
+~ pentamin 52 132 4 koto taiko wind shuriken
+! mountains 0 0 0 1; ninja-star 0 0 0 a; running-ninja 110 385 70 d
+@ Village de la Feuille|curled-leaf|#2f7a3a|Je n'abandonne jamais|volonté, amitié, espoir|Tu crois aux gens plus qu'ils n'y croient eux-mêmes. Tu tombes, tu cries, tu te relèves, et tu finis par faire changer d'avis même tes ennemis.
+@ Village du Sable|sands-of-time|#a78337|Le désert m'a forgé|endurance, réserve, protection|Tu as appris tôt à te défendre. Derrière ton calme, il y a quelqu'un qui a choisi de protéger au lieu de se venger.
+@ Village de la Brume|fog|#3a6a8a|Tu ne me vois pas ? Normal|discrétion, maîtrise, mystère|Tu avances sans bruit et tu gardes tes cartes cachées. Ceux qui percent la brume découvrent une vraie délicatesse.
+@ Village des Nuages|focused-lightning|#6a5aa8|Plus fort, plus vite !|puissance, fierté, franchise|Tu vis à haute tension. Entraînement, éclats de voix, grandes amitiés : avec toi, pas de demi-mesure ni de faux-semblants.
+? scroll-unfurled|Ta première mission : retrouver un chat perdu.
+- Je le retrouve ! Et je veux une vraie mission !
+- Je tends un piège et j'attends
+- Il ne m'a même pas entendu arriver
+- Je l'ai eu à la course
+? ninja-heroic-stance|Ta technique signature ?
+- Mille copies de moi
+- Une défense absolue
+- Une lame dans le brouillard
+- Un coup, un éclair
+? noodles|Après l'entraînement…
+- Des ramen ! Trois bols !
+- Un moment seul sur un toit
+- Un bain, dans le silence
+- Encore un entraînement
+? broken-heart|Ton rival quitte le village.
+- Je le ramènerai, c'est promis
+- J'ai connu ce chemin, je le comprends
+- Je le suis à distance
+- Je le défie, il restera
+? pagoda|Tu deviens chef du village.
+- Mon rêve ! Je connais le prénom de chacun
+- Je répare les erreurs de l'ancien
+- Je mets fin aux vieilles pratiques
+- On devient les plus forts, ensemble
+? fox-head|Une bête immense vit en toi.
+- J'en fais mon ami
+- J'ai appris à dormir avec elle
+- Je la garde secrète
+- On rappe ensemble
+# one-piece|One Piece|Manga|Quel membre de l'équipage es-tu ?
+% pirate-flag|round|islands|#0a3a5a,#2a9ad0,#ffe9a8,#f0867d|Luckiest Guy|none
+~ major 55 138 4 accordion rock waves punch
+! caravel 180 300 150 d; palm-tree 335 290 110 d
+@ Luffy|straw-hat|#c8322a|J'ai faim !|liberté, instinct, enthousiasme|Tu fais confiance en deux secondes et tu te bats pour toujours. Pas de calcul, pas de peur, juste une envie folle de vivre.
+@ Zoro|crossed-swords|#2f7a4a|Je ne suis pas perdu|discipline, honneur, ténacité|Tu t'entraînes quand les autres dorment, et tu dors quand ils parlent. Ta parole est une lame. Ton sens de l'orientation, moins.
+@ Nami|compass|#c6701c|La météo, l'or et vous|intelligence, flair, chaleur|Tu lis le ciel, les cartes et les gens. Tu comptes les pièces, mais tu donnerais tout le trésor pour ton équipage.
+@ Sanji|chef-toque|#2a5aa0|Personne ne reste le ventre vide|élégance, soin, passion|Tu prends soin des autres par la cuisine et le style. Romantique jusqu'au ridicule, sérieux dès que quelqu'un a faim.
+? open-treasure-chest|Une île inconnue apparaît.
+- J'ai déjà sauté du bateau
+- Je pars à gauche. (C'était à droite)
+- Je la cartographie, et je cherche l'or
+- Je cherche des ingrédients
+? wanted-reward|Ta prime vient d'augmenter.
+- Je l'affiche partout !
+- Encore trop basse
+- On pourrait me livrer moi-même et partager ?
+- La photo est ratée, c'est un scandale
+? pirate-captain|Un tyran opprime un village.
+- Il a fait pleurer mon amie. Où est-il ?
+- Je m'occupe du bras droit
+- Je vide son coffre d'abord
+- Je nourris les habitants, puis je le frappe
+? meat|Le dîner est servi.
+- C'est à toi, ça ? Plus maintenant
+- Je mange, je bois, je dors
+- Le dessert à la mandarine est à moi
+- C'est moi qui l'ai fait, mangez chaud
+? high-tide|La tempête arrive.
+- Génial !
+- Je m'attache au mât et je dors
+- Écoutez-moi et on s'en sort
+- Je sauve les provisions
+? sea-serpent|Ton rêve ?
+- Être la personne la plus libre des mers
+- Devenir le meilleur, tout simplement
+- Dessiner la carte du monde
+- Trouver la mer où se mélangent tous les poissons
+# dragon-ball|Dragon Ball|Manga|À quelle race de guerriers appartiens-tu ?
+% dragon-balls|round|mesa|#2a1a4a,#3a7ad0,#ffe08a,#ff8a1e|Bungee|sparks
+~ mixolydian 50 144 4 guitar rock none punch
+! dragon-spiral 270 120 130 1; saiyan-suit 0 0 0 d
+@ Saiyan|enrage|#d0701e|Encore plus fort !|dépassement, fierté, passion|Une limite ? Où ça ? Tu progresses à chaque défaite et tu souris face au danger. Pense quand même à rentrer dîner.
+@ Namek|meditation|#3a8a4a|Le calme est une force|sagesse, concentration, droiture|Tu médites sous une cascade et tu surveilles tout le monde du coin de l'œil. Meilleur éducateur du groupe, même si tu fais semblant de râler.
+@ Terrien|fist|#a8402a|Je serai là quand même|courage, humour, solidarité|Tu n'as pas la plus grande puissance, et tu y vas malgré tout. C'est ça, le vrai courage, avec en prime les meilleures blagues.
+@ Majin|chocolate-bar|#c04a8a|Toi, devenir chocolat !|joie, spontanéité, démesure|Tu es un gros élan de vie : rires, siestes, gourmandise. On t'adore, et on évite de te mettre en colère.
+? punching-bag|Ton entraînement ?
+- Sous gravité multipliée par cent
+- Immobile, les yeux fermés, six heures
+- Avec une tortue et des livraisons de lait
+- Une sieste, puis un gâteau
+? dragon-spiral|Le dragon t'accorde un vœu.
+- Un adversaire plus fort
+- La paix pour mon peuple
+- Ramener mes amis
+- Une montagne de bonbons
+? battle-gear|Un ennemi surpuissant atterrit.
+- Je le laisse atteindre 100 % pour voir
+- J'étudie ses failles
+- J'ai peur. J'y vais
+- Il veut jouer ?
+? bowl-of-rice|À table !
+- Trente bols, ça ira
+- De l'eau, merci
+- Je cuisine pour la bande
+- C'est quoi, une « portion » ?
+? broken-bone|Tu perds un combat.
+- Génial, il y a donc mieux !
+- Je me régénère et je réfléchis
+- Mes amis me portent en riant
+- Je boude, puis j'oublie
+? baby-face|On te confie un enfant.
+- On va s'entraîner ! Non ? Ah
+- Je le lâche dans la nature, je veille de loin
+- Je lui apprends à être heureux
+- On fait la même bêtise ensemble
+# pokemon|Pokémon|Jeux vidéo|Quel type de Pokémon es-tu ?
+% plain-circle|round|plains|#123a4a,#3aa8d8,#fdf3b0,#f58080|Titan One|none
+~ major 60 134 4 chip chip none chip
+! round-star 0 0 0 a; high-grass 70 420 100 d; high-grass 330 425 110 d
+@ Type Feu|salamander|#d8481e|Ça chauffe !|passion, énergie, courage|Tu t'enflammes pour une idée et tu réchauffes toute la pièce. Laisse-toi juste le temps de refroidir avant de répondre.
+@ Type Eau|turtle|#1f7ac0|Ça glisse sur moi|calme, adaptation, bienveillance|Tu trouves toujours un chemin, même autour des rochers. Les autres viennent près de toi pour souffler un peu.
+@ Type Plante|sprout|#3a8a3a|Chaque chose en sa saison|patience, douceur, solidité|Tu pousses lentement et sûrement. Tu as besoin de soleil, d'eau et de gens gentils, et tu les rends au centuple.
+@ Type Électrik|lightning-tree|#aa820e|Pika-quoi ?|vivacité, humour, imprévu|Tu fais des étincelles partout où tu passes. Ton énergie est contagieuse, et tes meilleures idées arrivent en un éclair.
+? tall-grass|Tu marches dans les hautes herbes. Un bruit !
+- Au combat !
+- Je m'accroupis et j'attends
+- Je lui offre une baie
+- J'ai sursauté plus fort que lui
+? trophy|Ta première arène.
+- Je vise le badge, tout droit
+- J'adapte ma stratégie à l'adversaire
+- J'encaisse, puis je gagne à l'usure
+- J'attaque avant qu'il ait fini sa phrase
+? backpack|Dans ton sac, il y a surtout…
+- Des potions, vu mon style
+- Une gourde et une serviette
+- Des graines et un goûter
+- Tout. En vrac
+? rocket|Deux voleurs maladroits t'attaquent encore.
+- Je les envoie dans le ciel
+- Je les laisse se tromper tout seuls
+- Je leur propose un sandwich
+- Un petit court-circuit et bonsoir
+? camping-tent|Ton camp idéal ?
+- Autour d'un grand feu
+- Au bord d'un lac
+- Sous un arbre immense
+- Là où il y a de l'orage
+? upgrade|Tu évolues ! Qu'est-ce qui change ?
+- J'ai des ailes. Ou presque
+- Je peux porter tous mes amis
+- J'ai enfin une fleur
+- Rien, je préfère rester petit
+# maitre-de-lair|Avatar, le dernier maître de l'air|Manga|Quel élément maîtrises-tu ?
+% triple-yin|round|islands|#12304a,#4a90b8,#fbe6b8,#f28a2a|Kaushan Script|leaves
+~ pentamaj 55 92 4 koto tribal wind magic
+! bison 250 130 120 l; pagoda 330 300 90 d
+@ Eau|wave-crest|#1f6aa8|Changer, sans se perdre|empathie, adaptation, guérison|Tu ressens les autres et tu épouses les situations. Douce à marée basse, irrésistible à marée haute.
+@ Terre|stone-block|#4a7a32|Je ne bouge pas|solidité, franchise, ténacité|Tu attends, tu écoutes le sol, et tu ne cèdes pas un centimètre. Ta franchise brutale est un cadeau, mal emballé.
+@ Feu|flame-spin|#b8321e|Le feu est aussi la vie|volonté, passion, honneur|Tu brûles de prouver quelque chose. Quand tu cesses de courir après l'approbation des autres, ta flamme devient lumière.
+@ Air|tornado|#bc7c1b|La réponse est ailleurs|liberté, humour, paix|Tu esquives les conflits d'une pirouette et tu trouves la joie partout. Même légers, tes principes ne s'envolent pas.
+? temple-gate|Un maître refuse de t'entraîner.
+- Je l'aide, il finira par voir
+- Je m'installe devant sa porte
+- Je m'entraîne deux fois plus, seul
+- Je lui propose un tour en planeur
+? journey|Votre voyage est interrompu par un orage.
+- Je guide l'eau autour de nous
+- J'ai construit un abri en trois secondes
+- J'essaie de rediriger la foudre
+- On passe au-dessus !
+? teapot|Le secret d'une bonne journée ?
+- Prendre soin de quelqu'un
+- Les pieds nus dans la terre
+- Un thé brûlant avec mon oncle
+- Une glissade sur des animaux géants
+? crossed-chains|Un ancien ennemi demande pardon.
+- Je mettrai du temps, mais j'écoute
+- Je sens qu'il dit vrai
+- J'ai été à sa place
+- Bienvenue dans la bande !
+? chat-bubble|On se moque de toi.
+- Oups, son verre s'est renversé
+- Je me moque mieux
+- Je fulmine, dignement
+- Je ris avec lui
+? balance|Ton vrai défi ?
+- Laisser partir
+- Accepter de l'aide
+- Me pardonner
+- Affronter mes responsabilités
+# demon-slayer|Demon Slayer|Manga|Quel souffle maîtrises-tu ?
+% katana|round|night-village|#0f1226,#2a3a6a,#c8d4f0,#e84a5a|Shojumaru|petals
+~ insen 50 100 4 koto taiko wind sword
+! full-moon 0 0 0 l; shinto-shrine 285 320 130 d
+@ Souffle de l'Eau|big-wave|#1f5fa0|Couler, puis frapper|compassion, fluidité, constance|Tu as de la peine même pour tes adversaires. Tu avances comme un fleuve : patiemment, sans t'arrêter, et tout finit par céder.
+@ Souffle de la Flamme|fire-silhouette|#c8421e|Garde le cœur ardent !|ardeur, joie, protection|Tu parles fort, tu manges bien, tu protèges tout le monde. Ta lumière continue d'éclairer longtemps après ton passage.
+@ Souffle de la Foudre|lightning-slashes|#ab840f|Une seule technique, parfaite|sensibilité, vitesse, surprise|Tu paniques, tu te plains, tu doutes. Puis, au moment décisif, quelque chose s'éveille et tout le monde se tait.
+@ Souffle du Vent|whirlwind|#3a7a5a|Reste en arrière|force, colère, tendresse cachée|Tu es brusque parce que tu tiens aux gens et que ça te fait peur. Ton courage ressemble à une tempête.
+? mountain-climbing|L'entraînement : fendre un rocher énorme.
+- Chaque jour, pendant un an
+- ALLEZ ! ENCORE !
+- C'est impossible, je vais mourir
+- Je le frappe jusqu'à ce qu'il cède
+? oni|Un démon pleure en s'effaçant.
+- Je lui tiens la main
+- Je salue son courage passé
+- Je pleure plus que lui
+- Je détourne la tête, vite
+? train|Dans un train de nuit, tu…
+- Veilles sur les autres passagers
+- Manges douze repas : DÉLICIEUX !
+- Dors, et c'est là que tu deviens fort
+- Attends debout, bras croisés
+? box-unpacking|Tu portes toujours avec toi…
+- Une boîte précieuse, avec quelqu'un dedans
+- L'appétit et la bonne humeur
+- Un moineau qui me gronde
+- Des cicatrices
+? conversation|On te complimente.
+- Merci ! Toi aussi tu es fort
+- HA HA ! Merci bien !
+- Tu veux m'épouser ?
+- Tais-toi
+? sunrise|Pour qui te bats-tu ?
+- Ma petite sœur
+- Tous ceux qui viendront après
+- Mon grand-père, qui y a cru
+- Mon frère, mais ne lui dis pas
+# attaque-des-titans|L'Attaque des Titans|Manga|Quel corps d'armée rejoins-tu ?
+% winged-emblem|shield|wall|#1a1512,#6a4a32,#f0c088,#609169|Grenze Gotisch|embers
+~ minor 45 140 4 choir taiko wind sword
+! giant 285 235 130 1; falling 0 0 0 d
+@ Bataillon d'exploration|feathered-wing|#2f6a4a|Au-delà du mur|liberté, courage, sacrifice|Tu veux savoir, quel qu'en soit le prix. Les ailes dans le dos et la peur au ventre, tu avances pour que d'autres voient la mer.
+@ Garnison|rose|#a83a3a|On tient la porte|constance, solidarité, simplicité|Tu protèges ce qui existe déjà. Moins de gloire, plus de présence : quand les murs tremblent, c'est toi qu'on trouve à son poste.
+@ Brigades spéciales|unicorn|#3a6a5a|Loin du front, près du pouvoir|ambition, prudence, ordre|Tu as travaillé dur pour une vie stable, et tu l'assumes. Tu comprends le système de l'intérieur, et tu pourrais bien le changer.
+@ Guerriers|cracked-shield|#8a5a2a|J'ai une mission|devoir, dilemme, force|Tu portes un secret trop lourd. Tiraillé entre deux camps, tu sais mieux que quiconque qu'il n'y a pas de vrais monstres.
+? brick-wall|Tu regardes le grand mur. Tu penses…
+- « Qu'y a-t-il derrière ? »
+- « Il faut le réparer, là »
+- « Je préfère vivre au centre »
+- « Je viens de l'autre côté »
+? giant|Un titan approche.
+- Câbles, lames, nuque
+- Canons, en ligne !
+- On évacue d'abord les officiels
+- Je me mords la main
+? potato|On te surprend avec une patate volée.
+- J'en offre la moitié
+- Je partage avec toute l'équipe
+- J'étais au courant du trafic
+- Au moins, j'ai mangé
+? files|Un document secret prouve un mensonge.
+- Tout le monde doit savoir
+- J'en parle à mon capitaine
+- Je le range. Il me servira
+- Je savais déjà
+? horse-head|Ta tâche préférée ?
+- La reconnaissance à cheval
+- L'entretien des canons
+- Les enquêtes
+- Celle qui m'évite de réfléchir
+? wave-surfer|Un jour, la paix. Tu…
+- Vas voir la mer
+- Ouvres une taverne contre le mur
+- Écris les nouvelles lois
+- Demandes pardon

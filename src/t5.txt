@@ -1,0 +1,818 @@
+# animaux-fantastiques|Les Animaux fantastiques|Fantasy|Quel personnage de la valise magique es-tu ?
+% suitcase|round|city|#1c2230,#4a6a7a,#f0d8a0,#d8a23a|Almendra|sparks|dans la valise de Norbert|Grindelwald
+~ dorian 55 92 3 oboe none wind magic
+! griffin-symbol 280 110 90 d
+@ Norbert|griffin-symbol|#2f6a72|Aucune créature n'est étrange|douceur, curiosité, timidité|Tu es maladroit avec les gens et parfait avec tout ce qui a des plumes. Ta patience apprivoise l'impossible.|K
+@ Tina|police-badge|#4a5a7a|La justice, même en pantoufles|droiture, ténacité, courage|Tu refuses de fermer les yeux, quitte à perdre ta place. Sous le sérieux, tu caches une grande tendresse.|C
+@ Queenie|psychic-waves|#c05a7a|Je t'ai entendu penser|intuition, charme, chaleur|Tu lis les gens d'un regard et tu leur sers un strudel. Attention à ne pas porter toutes leurs peines.|M
+@ Jacob|bread|#b8742a|Je veux être sorcier !|émerveillement, humour, bonté|Tu n'as aucun pouvoir et tu rends tout plus magique. Ton enthousiasme est contagieux, tes brioches aussi.|J
+? suitcase|Une créature s'échappe en pleine ville.
+- Je l'imite pour la rassurer
+- Je sécurise la rue, puis je fais mon rapport
+- Je sens où elle a peur
+- Je lui offre un gâteau
+? banknote|Une bestiole vole tout ce qui brille.
+- Elle décore son nid, c'est mignon
+- Il faut tout rendre, avec inventaire
+- Elle en voulait surtout à mon collier
+- Elle peut garder ma montre
+? conversation|Au ministère, on t'interroge.
+- Je regarde mes chaussures et je dis vrai
+- Je connais l'article de loi exact
+- Je sais ce qu'ils veulent entendre
+- J'éclate de rire, c'est nerveux
+? egg-clutch|On te confie un œuf mystérieux.
+- Je le garde au chaud, nuit et jour
+- J'enquête sur son origine
+- Je lui parle, il répond
+- On le mange ? Non ? D'accord !
+? night-sky|Tu voudrais qu'on se souvienne de toi…
+- Pour ceux que j'ai soignés
+- Pour ce que j'ai refusé d'accepter
+- Pour un secret bien gardé
+- Pour ma boulangerie
+# charlie-et-la-chocolaterie|Charlie et la chocolaterie|Fantasy|Quel visiteur de la chocolaterie es-tu ?
+% wrapped-sweet|round|candy|#3a1420,#c8508a,#ffe0ec,#ffc83a|Chango|glow|dans la chocolaterie|un fabricant rival
+~ lydian 60 116 4 chip jazz none pop
+@ Charlie|ticket|#a8641e|Un seul ticket suffit|bonté, humilité, rêve|Tu partages ton unique tablette sans hésiter. C'est rare, et c'est exactement ce qu'on cherchait.|K
+@ Willy Wonka|top-hat|#7a2a8a|Avancez, avancez, le temps presse !|imagination, excentricité, génie|Tu inventes des mondes où l'on peut lécher les murs. Les grandes personnes te fatiguent un peu.|J
+@ Violette|bubbles|#4a4ab8|Record du monde battu|compétition, audace, énergie|Tu veux être la première partout, et tu l'es souvent. Lis juste la notice avant de mâcher.|C
+@ Grand-père Joe|walk|#5a7a3a|J'ai attendu vingt ans, dansons !|joie, malice, loyauté|On te croyait au repos : il suffisait d'une bonne raison pour te faire bondir hors du lit.|L
+? river|Une rivière de chocolat ! Tu…
+- Demandes la permission de goûter
+- La remues avec une cascade
+- Plonges la première
+- Danses sur le pont
+? elevator|L'ascenseur a mille boutons.
+- Je laisse quelqu'un choisir
+- Je l'ai dessiné. Appuyez !
+- Tous, le plus vite possible
+- Celui qui traverse le toit
+? candy-canes|Tu inventes une friandise.
+- Une qui ne finit jamais, pour partager
+- Une qui a le goût de mardi
+- Une qui fait gonfler les muscles
+- Une qui rend jeune
+? forbidden|« Surtout, ne touchez pas ! »
+- Je garde les mains dans les poches
+- C'est moi qui ai mis le panneau
+- Trop tard
+- Juste une petite gorgée ?
+? factory|On t'offre l'usine.
+- Seulement si ma famille vient
+- Je cherche plutôt un héritier
+- Évidemment, j'ai gagné
+- On commence par une fête
+# alice-au-pays-des-merveilles|Alice au pays des merveilles|Fantasy|Qui es-tu au pays des Merveilles ?
+% rabbit-head|round|forest|#1a1a3e,#5a4aa0,#ffd0e0,#f04a6a|Berkshire Swash|petals|au pays des Merveilles|la Reine de Cœur
+~ lydian 58 104 3 harpsichord none none magic
+! pocket-watch 285 130 70 a; mushroom-house 90 400 70 d
+@ Alice|drink-me|#3a7ac8|De plus en plus curieux !|curiosité, aplomb, logique|Tu poses des questions aux chenilles et tu corriges les reines. L'absurde ne t'impressionne pas longtemps.|S
+@ Le Chapelier|top-hat|#c86a1e|C'est toujours l'heure du thé|folie, humour, hospitalité|Tu changes de place, de sujet et de chapeau. Avec toi, chaque jour est un non-anniversaire.|J
+@ Le Chat du Cheshire|cat|#8a4ab0|Nous sommes tous fous ici|mystère, ironie, liberté|Tu disparais au bon moment en laissant un sourire. Tes conseils sont justes, une fois qu'on les a compris.|M
+@ La Reine de Cœur|card-queen-hearts|#c02238|Qu'on lui coupe la tête !|autorité, passion, démesure|Tu sais ce que tu veux et tu le veux rouge. Ton caractère fait trembler le croquet.|F
+? hole|Un lapin en gilet saute dans un trou.
+- Je le suis pour comprendre
+- Il est en retard pour mon thé
+- J'étais déjà en bas
+- Qu'on m'amène ce lapin
+? teapot|À table, la théière parle.
+- Je lui demande pourquoi
+- Je lui ressers une tasse
+- Je souris depuis le lustre
+- Silence, la théière !
+? crossroad|Quel chemin prendre ?
+- Celui qui mène à une réponse
+- Celui qui tourne en rond
+- Peu importe, si tu ne sais pas où tu vas
+- Tous les chemins sont à moi
+? rose|Les roses sont blanches et non rouges.
+- Pourquoi les peindre ?
+- Peignons-les à pois !
+- Blanches ? Regarde mieux
+- PEINTURE ! TOUT DE SUITE !
+? person|Tu te réveilles. C'était un rêve ?
+- Je vais tout noter
+- Quel dommage, il restait du gâteau
+- Le tien, ou le mien ?
+- Je refuse de me réveiller
+# magicien-d-oz|Le Magicien d'Oz|Fantasy|Que cherches-tu sur la route de briques jaunes ?
+% ruby-shoes|round|plains|#123a2a,#3aa86a,#fff0a8,#f0c81e|Lobster|sparks|sur la route de briques jaunes|la Sorcière de l'Ouest
+~ major 57 108 4 oboe march wind magic
+! tornado 310 210 130 1; emerald 90 300 50 a
+@ Dorothy|high-heel|#c8283a|On n'est bien que chez soi|cœur, détermination, simplicité|Tu ramasses des amis en chemin et tu gardes le cap. Ce que tu cherches, tu le portais déjà aux pieds.|K
+@ L'Épouvantail|scarecrow|#ab801a|Si seulement j'avais un cerveau|ingéniosité, modestie, humour|Tu crois ne rien savoir, et c'est toi qui trouves toutes les solutions.|S
+@ L'Homme de fer|oil-can|#6a7a8a|Je suis un peu rouillé|sensibilité, loyauté, constance|Tu dis ne pas avoir de cœur et tu pleures pour une fourmi. Quelqu'un a de l'huile ?|M
+@ Le Lion|lion|#a8541e|Rrr… pardon|courage caché, fierté, tendresse|Tu trembles, et tu avances quand même. C'est la définition exacte du courage.|C
+? tornado|Une tornade emporte ta maison.
+- Je cherche mon chien d'abord
+- Je calcule où elle va tomber
+- Je me cramponne en silence
+- Je ferme les yeux. Je rugis un peu
+? poppy|Un champ de fleurs endort tout le monde.
+- Je tiens la main de chacun
+- La paille ne dort pas, je m'en occupe
+- Je pleure, et je rouille
+- Je porte les autres… puis je ronfle
+? witch-flight|La sorcière vous menace.
+- « Laissez mes amis tranquilles ! »
+- J'ai un plan, avec un seau d'eau
+- Ma hache est prête
+- Je me cache. Puis je sors
+? wizard-face|Le grand magicien est un imposteur.
+- Il n'est pas méchant, juste perdu
+- Je l'avais déduit du rideau
+- Ça me fait de la peine
+- J'ai eu peur pour RIEN ?
+? tied-scroll|Quel cadeau garderais-tu ?
+- Un billet de retour
+- Un diplôme
+- Un cœur qui fait tic-tac
+- Une médaille
+# peter-pan|Peter Pan|Fantasy|Qui es-tu au Pays imaginaire ?
+% fairy|round|islands|#10204a,#2a5aa8,#ffd8a0,#ffe05a|Berkshire Swash|sparks|au Pays imaginaire|le Capitaine Crochet
+~ major 59 120 3 whistle jig waves magic
+! galleon 110 290 110 d; clock-tower 320 280 110 d
+@ Peter|feather|#3a8a3a|Grandir ? Jamais|liberté, jeu, audace|Tu voles avant de réfléchir. Ton ombre a du mal à te suivre, tes amis aussi, mais personne ne s'ennuie.|L
+@ Wendy|needle|#4a7ac0|Je vais vous raconter une histoire|douceur, sagesse, imagination|Tu recouds les ombres et les cœurs. Tu aimes l'aventure, et tu sais aussi quand rentrer.|K
+@ Clochette|fairy-wings|#a4891a|Dring. Dring dring !|passion, fidélité, caractère|Petite taille, émotions gigantesques. Tu es jalouse, brillante et prête à tout pour ton meilleur ami.|J
+@ Crochet|pirate-hook|#a82232|De la tenue, moussaillons|élégance, rancune, stratégie|Tu soignes tes entrées et tes moustaches. Un seul bruit te fait perdre tes moyens : tic-tac.|R
+? window|Quelqu'un frappe à la fenêtre du deuxième étage.
+- C'est moi
+- Entrez, vous allez prendre froid
+- Je tire les cheveux de l'intruse
+- Un piège. J'adore
+? fairy-wand|Pour voler, il faut une pensée joyeuse.
+- J'en ai mille
+- Ma famille réunie
+- La poussière, c'est moi qui la fournis
+- Voir ce garnement marcher sur la planche
+? croc-jaws|Un crocodile approche.
+- Je lui marche sur le nez
+- Vite, tout le monde à l'abri !
+- Je l'éblouis
+- MOUCHE !
+? tipi|La nuit, au camp…
+- On ne dort pas, on joue
+- Je raconte une histoire
+- Je boude dans ma lanterne
+- Je joue du clavecin
+? alarm-clock|Le temps passe. Et toi ?
+- Pas moi
+- C'est beau, de grandir
+- Tant qu'on croit en moi
+- Je hais les horloges
+# twilight|Twilight|Fantasy|À quel clan appartiens-tu à Forks ?
+% fangs|round|forest|#0e161c,#3a4e5a,#c8d4d8,#d45765|Cinzel|rain|à Forks|un clan de vampires nomades
+~ minor 47 76 4 piano none rain monster
+! wolf-howl 310 385 80 d
+@ Clan Cullen|crystal-shine|#5a7a94|L'éternité, avec élégance|maîtrise, raffinement, fidélité|Tu choisis chaque jour d'être meilleur que ta nature. Et tu joues au base-ball pendant les orages.|M
+@ Meute Quileute|wolf-head|#7a4a2a|On ne laisse personne seul|chaleur, franchise, instinct|Température 42, caractère idem. Tu ris fort, tu manges trop, et ta meute entend tout ce que tu penses.|F
+@ Volturi|crown|#7a1a2a|La loi est la loi|pouvoir, tradition, froideur|Tu aimes les règles, les capes et les grandes salles. Ta curiosité est aussi dangereuse que ton sourire.|R
+@ Humain|book-cover|#6a6a3a|Je n'ai pas peur|cœur, courage discret, maladresse|Tu trébuches sur du plat et tu regardes les monstres dans les yeux. Ton choix compte plus que ta force.|K
+? forest|Tu te perds dans la forêt brumeuse.
+- J'entends chaque feuille
+- Je suis une odeur
+- La forêt m'appartient
+- Je tombe. Deux fois
+? sunbeams|Le soleil sort enfin.
+- Je brille, un peu gêné
+- Torse nu, comme d'habitude
+- Je reste à l'ombre des colonnes
+- Enfin !
+? heavy-lightning|Une dispute éclate entre deux camps.
+- Je propose un traité
+- Je grogne
+- Je juge, puis je punis
+- Je me mets au milieu
+? school-bag|À la cantine du lycée…
+- Un plateau plein, jamais touché
+- Trois plateaux, vides
+- Je n'ai pas mangé à la cantine depuis 1400
+- Je cherche une place discrète
+? infinity|On t'offre l'immortalité.
+- C'est un fardeau. Et un cadeau
+- Je préfère courir
+- On me l'a offerte, je l'ai gardée
+- Pour rester avec eux, oui
+# mercredi|Mercredi|Séries|À quel groupe de l'académie Nevermore appartiens-tu ?
+% gothic-cross|shield|manor|#0c0c12,#3a3a4e,#b8b0c8,#b76983|Grenze Gotisch|rain|à Nevermore|le Hyde
+~ harmmin 50 84 3 cello none rain bell
+! raven 90 110 50 d
+@ Les Parias solitaires|spider-web|#33333d|Je n'aime pas les câlins|lucidité, humour noir, volonté|Tu observes, tu résous, tu ne souris pas. Ceux que tu tolères savent que c'est une immense déclaration d'amour.|M
+@ Les Loups-garous|wolf-howl|#c0508a|Je vais tout décorer !|joie, loyauté, couleurs|Tu es un arc-en-ciel avec des griffes. On te sous-estime jusqu'à la pleine lune.|J
+@ Les Sirènes|mermaid|#1f7a94|Regardez-moi quand je parle|charisme, exigence, contrôle|On t'écoute, qu'on le veuille ou non. Derrière la couronne, tu cherches à être aimée sans artifice.|R
+@ Les Gorgones|medusa-head|#4a7a3a|Désolé, je garde mon bonnet|gentillesse, maladresse, sincérité|Tu as un pouvoir terrible et une peur bleue de faire du mal. Ta douceur est réelle.|K
+? violoncello|Minuit. On entend de la musique sur le balcon.
+- C'est moi, ne parlez pas
+- Je hurle en harmonie
+- Je chante, ils viennent
+- J'écoute, ému
+? room|Ta moitié de chambre est…
+- Noire
+- Toutes les autres couleurs
+- Avec bassin privé
+- En désordre, pardon
+? canoe|La course de canoës annuelle.
+- Le sabotage est une tradition
+- Allez l'équipe ! Griffes dehors !
+- Je gagne toujours
+- J'ai pétrifié la rame
+? spooky-house|Un meurtre dans les bois.
+- Enfin une bonne journée
+- Je sens une piste
+- J'interroge, ils avoueront
+- Je préviens un adulte
+? dress|Le grand bal. Tu viens ?
+- Sous la contrainte, et je danse mieux que vous
+- J'ai prévu les paillettes
+- J'entre en dernière
+- Je t'ai apporté des fleurs
+# buffy|Buffy contre les vampires|Séries|Qui es-tu dans la bande de Sunnydale ?
+% wood-stick|shield|cemetery|#12101e,#3e3460,#c0a8d8,#e24b64|Metamorphous|fog|à Sunnydale|un vampire millénaire
+~ minor 50 132 4 guitar rock wind punch
+! bat 100 110 40 d
+@ Buffy|wood-stick|#b8384e|J'ai cours demain|courage, humour, devoir|Tu sauves le monde entre deux contrôles. La blague sort toujours juste avant le pieu.|C
+@ Willow|spell-book|#5a7a2a|J'ai lu ça quelque part|intelligence, gentillesse, puissance|Tu as commencé par rendre service et fini par faire trembler la terre. Tout doux.|S
+@ Alex|hammer-nails|#a8641e|Je suis le type normal|humour, loyauté, bon cœur|Aucun pouvoir, et toujours là. C'est toi qui vois ce que les héros oublient de regarder.|K
+@ Spike|cigarette|#3a3a44|Je ne suis pas gentil, compris ?|insolence, passion, rédemption|Tu joues au méchant avec un cœur d'artichaut. Par amour, tu serais capable de changer d'âme.|L
+? graveyard|Une main sort d'une tombe.
+- Je l'attendais, il est en retard
+- Je cherche son espèce
+- AAAH ! Bon. AAAH !
+- Tiens, un ami
+? bookshelf|Réunion à la bibliothèque.
+- Où est-ce que je dois frapper ?
+- J'ai trois livres et une théorie
+- J'ai apporté les beignets
+- Je passais, par hasard
+? musical-notes|Un sort oblige tout le monde à chanter.
+- Je danse bien, tant mieux
+- Pourvu qu'on ne m'entende pas
+- J'ai un duo ridicule
+- Je refuse. Je chante du rock
+? broken-heart|Peine de cœur.
+- Je patrouille toute la nuit
+- J'essaie un sort. Mauvaise idée
+- Glace et mauvais film
+- J'écris des poèmes affreux
+? portal|L'apocalypse, encore.
+- C'est quel jour ?
+- Laissez-moi dix minutes et une bougie
+- Je reste avec vous
+- Le monde me plaît, il y a du foot
+# supernatural|Supernatural|Séries|Qui es-tu sur la route des Winchester ?
+% pentacle|round|road|#14110e,#4a3e32,#d8b078,#ce6439|Special Elite|dust|dans l'Impala|un démon aux yeux jaunes
+~ blues 45 104 4 guitar rock fire monster
+! city-car 200 420 110 d
+@ Dean|city-car|#4a4a3a|Conducteur choisit la musique|protection, humour, appétit|Tu répares des moteurs et tu caches tes sentiments sous une tarte. Pour ton frère, tu irais en enfer. C'est fait.|C
+@ Sam|laptop|#5a6a7a|J'ai fait des recherches|intelligence, empathie, doute|Tu cherches une autre solution que la violence. Tu voulais une vie normale, tu as choisi la bonne.|S
+@ Castiel|angel-wings|#3a5a9a|Je ne comprends pas la référence|foi, droiture, candeur|Puissant et perdu, tu apprends les humains un par un. L'imperméable te va très bien.|M
+@ Crowley|crown|#7a1f2a|Salut, les garçons|ruse, élégance, sarcasme|Tu négocies tout, y compris ton affection. Tu ne l'avoueras pas, mais tu les aimes bien.|R
+? lantern-flame|Une maison hantée au milieu de nulle part.
+- Du sel, un fusil, on y va
+- Qui y est mort, et quand ?
+- Je sens une présence. C'est la mienne
+- J'ai signé avec le propriétaire
+? pie-slice|Au petit resto du coin.
+- Tarte
+- Salade, et le wifi
+- J'ai compté les molécules
+- Le meilleur scotch, sur leur note
+? contract|On te propose un pacte.
+- Si ça sauve mon frère, je signe
+- Il y a une faille, je la cherche
+- Les pactes sont interdits
+- C'est moi qui les rédige
+? conversation|Il faut parler de tes émotions.
+- Non
+- On devrait, vraiment
+- Je t'apprécie. Voilà
+- Quelle horreur
+? horizon-road|Et après la dernière chasse ?
+- La plage. Un jour
+- Une maison et des livres
+- Je veillerai
+- Un trône confortable
+# charmed|Charmed|Séries|Quelle sœur Halliwell es-tu ?
+% triquetra|round|manor|#1e1230,#6a3a7a,#f0b8a8,#f0a83a|Almendra|sparks|au manoir des Halliwell|la Source du Mal
+~ dorian 52 100 4 violin rock wind magic
+@ Prue|telepathy|#8a2a3a|Je m'en occupe|responsabilité, force, ambition|L'aînée dans l'âme : tu portes tout, tu tiens tout, et tu déplaces des meubles par la pensée.|F
+@ Piper|time-trap|#4a6a8a|Je voulais juste une vie normale|humour sec, tendresse, solidité|Tu figes le temps pour finir ta sauce. Quand on touche à ta famille, tout explose, littéralement.|K
+@ Phoebe|crystal-ball|#c0702a|J'ai eu une vision !|intuition, passion, spontanéité|Tu vis au présent et tu vois l'avenir. Tu tombes amoureuse à une vitesse surnaturelle.|L
+@ Paige|butterfly|#3a8a5a|Une sœur de plus ?|indépendance, justice, fantaisie|Tu es arrivée plus tard et tu as pris ta place sans demander. Les causes perdues sont ta spécialité.|J
+? spell-book|Un démon apparaît dans le salon.
+- Je l'envoie à travers le mur
+- Pas sur le tapis !
+- Je l'avais vu venir, en robe
+- Je lui lance le vase
+? cauldron|Tu prépares une potion.
+- Selon la recette, au gramme
+- Comme une bonne soupe
+- Au feeling
+- J'ai changé trois ingrédients
+? three-friends|Dispute entre sœurs.
+- J'ai raison, je suis l'aînée
+- Je fige tout le monde
+- Je pleure, je ris, on s'embrasse
+- Je claque la porte, puis je reviens
+? shop|Ton métier idéal ?
+- Diriger quelque chose
+- Mon propre restaurant
+- Écrire aux gens pour les aider
+- Aider les autres, à ma façon
+? heart-shield|Votre pouvoir vient…
+- De la discipline
+- De la famille
+- Des émotions
+- D'un joyeux mélange
+# alien|Alien|Science-fiction|Quel membre d'équipage du Nostromo es-tu ?
+% alien-egg|hex|station|#060a0c,#1c3238,#7ab0a0,#c8e05a|Michroma|fog|à bord du Nostromo|un xénomorphe
+~ phrygian 41 66 4 synth none space monster
+@ Ripley|flamethrower|#4a6a5a|La procédure, c'est la quarantaine|lucidité, courage, ténacité|Tu avais raison dès le début. Tu gardes la tête froide, et tu retournes chercher le chat.|C
+@ Ash|android-mask|#6a7a84|Fascinant organisme|logique, froideur, curiosité|Tu admires la perfection, peut-être un peu trop. Tes collègues trouvent ton sourire bizarre.|S
+@ Parker|spanner|#a8641e|Et notre prime, on en parle ?|franchise, énergie, solidarité|Tu répares le vaisseau et tu dis ce que tout le monde pense. Au moment critique, tu protèges les tiens.|F
+@ Jones, le chat|cat|#c0702a|Miaou|instinct, prudence, survie|Tu as compris avant tout le monde et tu t'es caché. Excellente stratégie.|M
+? distress-signal|Un signal inconnu vous réveille.
+- On vérifie ce que ça dit vraiment
+- Obligation d'enquêter
+- Est-ce qu'on est payés pour ça ?
+- Je me rendors
+? alien-egg|Un œuf s'ouvre devant toi.
+- On recule. Maintenant
+- Approche encore un peu
+- Où est le lance-flammes ?
+- Je feule
+? closed-doors|Un collègue blessé veut rentrer.
+- Quarantaine, désolée
+- J'ouvre le sas
+- Ouvrez, c'est un copain !
+- Je sors par le conduit
+? radar-sweep|Le détecteur bipe. C'est tout près.
+- Dos au mur, on avance
+- Je prends des mesures
+- J'y vais, couvrez-moi
+- C'est moi. Désolé
+? cryo-chamber|Enfin en sécurité.
+- Dernier rapport, puis dodo
+- La mission n'est pas terminée
+- Une bière
+- Contre quelqu'un de chaud
+# terminator|Terminator|Science-fiction|Qui es-tu face aux machines ?
+% cyborg-face|hex|city|#0c0f18,#2a3a5a,#8a9ac0,#ff3a2a|Russo One|embers|avant le Jugement dernier|un T-1000
+~ minor 45 112 4 synth stomp fire laser
+! robot-golem 200 380 110 d
+@ Sarah Connor|shotgun|#5a5a4a|Pas de destin, sauf le nôtre|volonté, protection, lucidité|Tu t'es préparée quand personne ne te croyait. Tu grognes, tu fais des tractions, tu aimes férocement.|C
+@ Le Terminator|sunglasses|#7a2a2a|Affirmatif|constance, loyauté, efficacité|Tu tiens tes promesses au pied de la lettre. Tu apprends à sourire, c'est encore en cours.|F
+@ John Connor|radio-tower|#3a6a8a|Tu ne peux pas tuer les gens !|malice, cœur, leadership|Petit pirate au grand avenir. Tu apprends la bonté à ceux qui n'étaient pas programmés pour.|L
+@ Kyle Reese|broken-heart|#8a6a2a|J'ai traversé le temps pour toi|dévouement, courage, romantisme|Tu viens d'un monde en ruine et tu crois encore à l'amour. Un vrai soldat du cœur.|K
+? alarm-clock|On t'annonce la fin du monde dans dix ans.
+- J'ai déjà un bunker
+- Probabilité : 100 %
+- On peut changer ça, non ?
+- J'y étais, je raconte
+? motorbike|Il te faut un véhicule.
+- Un camion, plein d'essence
+- Vos vêtements. Votre moto
+- Ma petite cylindrée, à fond
+- N'importe, pourvu qu'elle monte
+? chip|Tu trouves la puce qui causera tout.
+- Je la détruis, et l'immeuble avec
+- Je possède la même. Il faut la détruire aussi
+- Je pourrais la pirater…
+- C'est pour ça qu'on est morts
+? thumb-up|Comment dis-tu « je t'aime » ?
+- « Mets ta ceinture »
+- Un pouce levé
+- Une blague et un code secret
+- Je le dis, tout simplement
+? time-synchronization|Un voyage dans le temps, sans retour ?
+- Pour mon fils, oui
+- C'est ma mission
+- Est-ce qu'il y a des jeux d'arcade ?
+- J'ai été volontaire
+# blade-runner|Blade Runner|Science-fiction|Humain ou réplicant : qui es-tu ?
+% cyber-eye|hex|neon|#0a0c1a,#3a1e4a,#e0663a,#3ad8e0|Syncopate|rain|à Los Angeles sous la pluie|un enquêteur de la brigade
+~ dorian 43 62 4 synth none rain bell
+@ Deckard|noodles|#5a4a3a|Une nuit de plus sous la pluie|doute, ténacité, mélancolie|Tu fais un métier qui t'interroge. À force de chercher ce qui est humain, tu finis par le devenir.|S
+@ Rachael|smoking-pipe|#7a2a4a|Mes souvenirs sont-ils à moi ?|élégance, trouble, sensibilité|Tu te tiens parfaitement droite pendant que tout s'effondre. Ta fragilité est ta vérité.|M
+@ Roy Batty|dove|#7c8698|Tant de moments à raconter|intensité, poésie, révolte|Tu brûles deux fois plus vite et deux fois plus fort. Au dernier instant, tu choisis la grâce.|C
+@ Pris|acrobatic|#c04a7a|On joue ?|instinct, fantaisie, survie|Tu fais la roue au bord du gouffre. Imprévisible, attachante, un peu inquiétante.|J
+? cyber-eye|On te fait passer un test d'empathie.
+- C'est moi qui pose les questions
+- Je réponds sans ciller
+- Demandez-moi plutôt ce que j'ai vu
+- Je ris à la mauvaise question
+? tortoise|Une tortue est sur le dos, au soleil.
+- Où ça ? Quel désert ?
+- Pourquoi est-ce que je ne l'aide pas ?
+- Je la retourne et je la regarde partir
+- Je lui donne un nom
+? raining|La pluie n'arrête jamais.
+- Je mange des nouilles debout
+- Je regarde la ville derrière la vitre
+- J'y vois des étoiles
+- Je danse dans les flaques
+? portrait|Tu tiens surtout à…
+- Une vieille photo
+- Une mélodie au piano
+- Tout ce que j'ai vécu
+- Mes jouets
+? hourglass|Il te reste peu de temps.
+- Je pars avec quelqu'un
+- Je veux savoir qui je suis
+- Je vais voir mon créateur
+- Encore une pirouette
+# men-in-black|Men in Black|Science-fiction|Quel agent des MIB es-tu ?
+% sunglasses|round|city|#08080c,#26304a,#a8c0e0,#6ae04a|Anton|stars|au quartier général|un cafard géant de l'espace
+~ blues 48 108 4 synth disco none laser
+! ufo 270 110 130 a
+@ Agent J|sunglasses|#2a4a8a|Je rends ce costume élégant|charisme, humour, audace|Tu déplaces la table pour écrire dessus, là où les autres se plient en deux. Tes questions dérangent, tant mieux.|L
+@ Agent K|coffee-cup|#4a4a4a|Une étoile filante. Rien d'autre|flegme, expérience, pudeur|Tu en as trop vu pour t'étonner. Sous ton visage de pierre, tu regardes encore les étoiles.|M
+@ Agent L|scalpel|#2a7a72|Pas de cause du décès plausible|science, sang-froid, esprit|Tu avais deviné toute seule. Une salle d'autopsie, un mystère : ta soirée idéale.|S
+@ Frank le carlin|dog-house|#a8641e|Touche pas à mes oreilles|bagout, culot, débrouille|Petit, bruyant, très bien informé. Tu négocies tout et tu chantes à la fenêtre de la voiture.|J
+? alien-stare|Ton voisin est un extraterrestre.
+- Ça explique ses chaussures
+- Je l'ai enregistré en 1968
+- J'aimerais examiner son foie
+- On joue au poker ensemble
+? ray-gun|On te donne une arme minuscule.
+- C'est une blague ?
+- Tenez-la bien
+- Fascinante densité d'énergie
+- Moi, j'ai mes dents
+? flash|Tu dois effacer la mémoire d'un témoin.
+- Je lui invente une vie géniale
+- Du gaz des marais. Au revoir
+- Je note d'abord son témoignage
+- Je lui vends un hot-dog
+? baby-face|Un bébé extraterrestre va naître dans une voiture.
+- Euh, chef ? Chef ?!
+- Tout se passera bien. Attrape
+- Poussez, tout est normal
+- Je sors fumer
+? galaxy|La Terre est minuscule dans l'univers.
+- Raison de plus pour la secouer
+- J'y pense chaque soir
+- C'est une question d'échelle
+- Elle a de bons restos
+# mad-max|Mad Max|Science-fiction|Qui es-tu sur la route de la fureur ?
+% car-wheel|round|dunes|#2a0e06,#c0501a,#ffc05a,#2ab0c0|Black Ops One|dust|dans le désert|Immortan Joe
+~ phrygian 40 138 4 guitar tribal wind quake
+! truck 110 385 84 d
+@ Max|car-seat|#5a4a3a|Mon monde, c'est le feu|survie, solitude, honneur|Tu ne veux t'attacher à personne et tu aides tout le monde. Puis tu disparais dans la foule.|M
+@ Furiosa|mechanical-arm|#3a5a6a|On fait demi-tour|détermination, justice, courage|Tu prends le volant de ta vie et de celle des autres. Rien ne te détourne, pas même une tempête de sable.|C
+@ Nux|steering-wheel|#8a8a94|Quelle belle journée !|ferveur, énergie, tendresse|Tu veux briller et qu'on te voie. Le jour où quelqu'un te regarde vraiment, tu deviens un héros.|J
+@ Les Vuvalini|plant-seed|#4a7a3a|Une graine pour demain|sagesse, solidarité, espoir|Tu gardes des graines dans un sac au milieu du chaos. Tu sais viser, aussi.|K
+? sandstorm|Une tempête géante barre la route.
+- Je m'attache et je serre les dents
+- Droit dedans
+- OUIIII !
+- On connaît un abri
+? water-drop|Tu trouves de l'eau.
+- Une gorgée, je repars
+- Pour tout le convoi
+- Je m'arrose la tête
+- J'arrose mes graines
+? guitar|Une guitare crache du feu.
+- Pourquoi ?
+- Bonne cible
+- Le plus beau jour de ma vie
+- Trop fort pour mon âge
+? tire-tracks|Ton véhicule ?
+- Une vieille voiture noire
+- Un camion-citerne blindé
+- Le plus bruyant
+- Une moto fidèle
+? sunrise|Que cherches-tu ?
+- Le silence
+- Un endroit vert
+- Une raison de vivre
+- La relève
+# transformers|Transformers|Science-fiction|Quel robot es-tu ?
+% mecha-head|hex|city|#101426,#2a4a8a,#f0a05a,#e94437|Audiowide|sparks|sur Cybertron|Megatron
+~ minor 45 126 4 synth rock space laser
+! mecha-head 200 200 130 1
+@ Optimus Prime|truck|#c02a2a|La liberté est un droit pour tous|noblesse, leadership, sacrifice|Tu parles lentement parce que tes mots pèsent lourd. On te suivrait au bout de la galaxie.|C
+@ Bumblebee|race-car|#aa8216|(Musique de radio)|loyauté, joie, spontanéité|Tu communiques en chansons et tu protèges tes amis. Petit gabarit, moteur énorme.|K
+@ Megatron|ray-gun|#5a5a72|Le pouvoir, ou rien|ambition, puissance, stratégie|Tu refuses d'obéir et tu réécris les règles. Ton second mériterait un entretien.|R
+@ Ratchet|spanner|#4a8a4a|Encore cassé ? Assieds-toi|savoir, grogne, dévouement|Tu répares tout le monde en râlant. Sans toi, la bataille durerait trois minutes.|S
+? truck|En quoi te transformes-tu ?
+- Un camion solide
+- Une voiture jaune un peu frimeuse
+- Quelque chose qui tire
+- Une ambulance, évidemment
+? earth-america|Tu arrives sur Terre.
+- Protégeons ses habitants
+- J'ai trouvé un ami, et une radio
+- Tout ça est à moi
+- L'atmosphère va me rouiller
+? energy-tank|Une source d'énergie immense.
+- La détruire si nécessaire
+- On partage ?
+- Enfin
+- J'analyse, reculez
+? high-five|Après la victoire…
+- Un discours, face au soleil couchant
+- On met de la musique !
+- Je prépare la suivante
+- Qui a perdu ce boulon ?
+? broken-shield|Un allié t'a trahi.
+- Je l'affronte, le cœur lourd
+- Je n'y crois pas
+- Je l'aurais fait avant lui
+- Je le soigne, puis je le sermonne
+# planete-des-singes|La Planète des singes|Science-fiction|Quel singe es-tu ?
+% gorilla|round|jungle|#141c14,#3e5a3a,#e0c890,#c86a2a|Fjalla One|fog|dans la colonie|un colonel humain
+~ pentamin 43 80 4 horn tribal crickets roar
+! gorilla 0 0 0 d
+@ César|crown|#5a4a3a|Singes ensemble, forts|sagesse, justice, autorité|Tu portes deux mondes en toi et tu cherches la paix. Quand tu dis non, tout le monde l'entend.|C
+@ Maurice|open-book|#b8601e|(Un long regard)|bonté, savoir, patience|Tu enseignes, tu observes, tu apaises. Un seul de tes gestes vaut dix discours.|K
+@ Koba|claw-slashes|#5a2a2a|Je n'oublie pas|colère, force, méfiance|Tes cicatrices parlent pour toi. Ta rage est compréhensible ; à toi de choisir ce que tu en fais.|F
+@ Cornelius|magnifying-glass|#3a6a7a|Et si nos textes se trompaient ?|curiosité, audace, science|Tu creuses là où c'est interdit. La vérité te passionne plus que ta tranquillité.|S
+? horse-head|Des humains approchent.
+- Je m'avance seul, sans arme
+- Il y a un enfant avec eux
+- Je prends une lance
+- J'ai mille questions
+? forest|Ton coin préféré ?
+- Le plus haut rocher
+- Là où les petits apprennent
+- La salle d'armes
+- Une grotte pleine de vestiges
+? broken-chain|Tu te libères d'une cage.
+- J'ouvre toutes les autres
+- J'aide le plus vieux à sortir
+- Je casse la cage
+- Je garde la serrure pour l'étudier
+? statue|Une statue ensablée sur la plage.
+- Un avertissement
+- Quelle tristesse
+- Tant mieux
+- La preuve !
+? conversation|Que transmettre aux jeunes ?
+- La loi
+- La douceur
+- La vigilance
+- Le doute
+# interstellar|Interstellar|Science-fiction|Qui es-tu au bord du trou noir ?
+% black-hole-bolas|round|space|#040408,#1a2030,#e0a860,#f0c890|Forum|stars|au bord du trou noir|le docteur Mann
+~ major 57 72 3 organ none space bell
+! ringed-planet 0 0 0 a; space-shuttle 130 200 60 l
+@ Cooper|space-suit|#8a6a3a|Je reviendrai|audace, amour, instinct|Tu es fait pour partir et tu ne penses qu'à rentrer. Tu pilotes au cœur, et ça passe de justesse.|L
+@ Murph|graduate-cap|#5a7a3a|Eurêka !|ténacité, génie, fidélité|Tu écoutes les fantômes de ta bibliothèque. Ta colère était de l'amour en attente d'une réponse.|S
+@ Brand|test-tubes|#4a6a9a|Et si l'amour était une dimension ?|science, foi, courage|Tu défends une intuition devant des équations. Parfois, c'est elle qui avait raison.|K
+@ TARS|robot-golem|#6a6a72|Niveau d'humour : 75 %|loyauté, humour, sang-froid|Sarcastique et indestructible, tu plaisantes au bord du gouffre. Tu sautes dedans sans discuter.|J
+? corn|La Terre s'épuise. Tu…
+- Lèves les yeux au ciel
+- Cherches l'équation
+- Emportes des graines
+- Règles ton humour à 60 %
+? stopwatch|Une heure ici vaut sept ans là-bas.
+- On fait vite. Très vite
+- Je t'attends, papa
+- Est-ce que ça en vaut le prix ?
+- J'ai apporté un jeu de cartes
+? bookshelf|Des livres tombent tout seuls.
+- C'est de la gravité
+- C'est un message
+- Quelqu'un nous aime
+- Ce n'était pas moi. Cette fois
+? video-camera|Un message de ta famille.
+- Je pleure devant l'écran
+- J'éteins. Je rallume
+- Je réponds longuement
+- Je baisse le volume, par respect
+? black-hole-bolas|Il faut plonger dans le trou noir.
+- J'y vais
+- Je te guide depuis la maison
+- Je continue la mission pour toi
+- Après toi. Ah non, avec toi
+# doctor-who|Doctor Who|Science-fiction|Qui es-tu à bord du TARDIS ?
+% police-box|round|space|#081430,#1a3a8a,#f0a0c0,#4ac8ff|Limelight|stars|dans le TARDIS|un Dalek
+~ dorian 50 128 4 synth house space laser
+! ringed-planet 90 130 110 a
+@ Le Docteur|bow-tie|#2a4a9a|Cours !|génie, compassion, excentricité|Tu as mille ans et l'enthousiasme d'un enfant. Tu parles beaucoup pour ne pas dire que tu es seul.|J
+@ La Compagne, le Compagnon|key|#c05a6a|Tout le monde compte|courage, humanité, curiosité|Tu rappelles aux dieux ce que valent les gens ordinaires. Tu n'as pas peur de dire : arrête.|K
+@ Le Maître|top-hat|#5a2a4a|Dites mon nom|brillance, chaos, orgueil|Tu entends un rythme que personne n'entend. Tu veux tout l'univers, et surtout l'attention d'un vieil ami.|R
+@ River Song|diary|#af7f1c|Pas de révélations, mon cœur|panache, mystère, liberté|Tu arrives en tombant du ciel et tu connais la fin de l'histoire. Chapeau, pistolet, sourire.|L
+? closed-doors|La porte s'ouvre sur un lieu inconnu.
+- Fantastique !
+- On est où ? Et tout le monde va bien ?
+- À genoux, planète
+- J'y suis déjà venue. Demain
+? statue|Une statue bouge quand tu clignes des yeux.
+- Ne clignez pas !
+- Je te tiens la main, je regarde
+- J'aimerais la même
+- J'ai déjà fui trois anges en talons
+? sonic-screech|Ton outil préféré ?
+- Un tournevis. Ça ne marche pas sur le bois
+- Mon téléphone, qui capte partout
+- Un laser, évidemment
+- Un rouge à lèvres hallucinogène
+? time-synchronization|Tu peux réécrire un drame.
+- Certains points sont fixes, hélas
+- Sauve au moins quelqu'un !
+- Je réécris tout
+- On m'a déjà raconté la fin
+? healing|Tu te régénères. Nouveau toi !
+- J'ai des oreilles ? Des nouvelles dents !
+- C'est toujours toi, je le sais
+- En mieux
+- Je me concentre sur la taille de robe
+# stargate|Stargate SG-1|Science-fiction|Quel membre de l'équipe SG-1 es-tu ?
+% star-gate|round|pyramids|#0e1c30,#2a6a9a,#f0d090,#4ad0f0|Orbitron|dust|de l'autre côté de la porte|un seigneur Goa'uld
+~ mixolydian 48 108 4 horn march wind laser
+! star-gate 0 0 0 a
+@ Jack O'Neill|billed-cap|#4a5a3a|Pour les nuls, s'il vous plaît|humour, instinct, loyauté|Tu fais semblant de ne rien comprendre et tu décides toujours bien. On ne laisse personne derrière.|C
+@ Samantha Carter|atom|#3a6a9a|C'est théoriquement impossible, mais…|génie, rigueur, courage|Tu as fait exploser une étoile, une fois. Tu résous en dix minutes ce qui demandait dix ans.|S
+@ Daniel Jackson|hieroglyph-y|#8a6a3a|Ils veulent seulement parler|culture, idéal, diplomatie|Tu parles vingt-trois langues et tu fais confiance au premier inconnu. Tu reviens toujours, même de la mort.|K
+@ Teal'c|third-eye|#a87a1a|En effet|force, dignité, silence|Un sourcil levé vaut un long discours. Tu as rompu tes chaînes et tu te bats pour celles des autres.|F
+? star-gate|La porte s'active. Destination inconnue.
+- Il y a des arbres. Il y a toujours des arbres
+- J'envoie une sonde
+- Quelles merveilles nous attendent !
+- J'ouvre la marche
+? great-pyramid|Des villageois vous prennent pour des dieux.
+- On dit non. Poliment
+- J'explique la technologie
+- J'apprends leurs coutumes
+- Les faux dieux tomberont
+? time-bomb|Compte à rebours : trente secondes.
+- Carter ?
+- J'y suis presque
+- C'est écrit dessus, attendez !
+- Je maintiens la porte
+? fishing|Jour de repos.
+- La pêche. Sans poisson
+- Je démonte un moteur
+- Je suis encore au bureau
+- Je médite
+? handcuffs|Capturés, encore.
+- J'agace le méchant
+- Je démonte la serrure
+- Je lui parle dans sa langue
+- J'attends l'instant
+# the-last-of-us|The Last of Us|Jeux vidéo|Quel survivant es-tu ?
+% mushroom|hex|city|#141a14,#4a5e4a,#d8d0a0,#e08a3a|Special Elite|leaves|dans la zone de quarantaine|un Claqueur
+~ minor 45 70 4 guitar none wind monster
+! deer 210 400 60 d
+@ Joel|guitar|#6a5a3a|Je ferai ce qu'il faut|protection, dureté, amour|Tu as fermé ton cœur à clé, et quelqu'un a trouvé la clé. Tu mentirais pour garder ceux que tu aimes.|F
+@ Ellie|switchblade|#a83a3a|J'ai un livre de blagues|courage, humour, colère|Tu fais des jeux de mots au milieu des ruines. Tu as peur d'une seule chose : finir seule.|L
+@ Tess|revolver|#4a6a7a|Rendons ça utile|pragmatisme, autorité, lucidité|Tu négocies, tu tranches, tu avances. Tu sais reconnaître un espoir quand tu en vois un.|R
+@ Bill et Frank|strawberry|#8a5a7a|Il faut quelque chose à protéger|amour, soin, obstination|Au milieu de la fin du monde, tu plantes des fraises et tu mets la table. C'est le plus grand acte de résistance.|K
+? gas-mask|Des spores dans le couloir.
+- Masque. Derrière moi
+- Je n'en ai pas besoin, chut
+- On contourne, on perd dix minutes
+- J'avais piégé ce couloir
+? giraffe|Une girafe traverse la ville en ruine.
+- On peut rester un peu
+- Je peux la toucher ?
+- Belle. On continue
+- J'appelle l'autre, il faut qu'il voie
+? bandage-roll|Tu fouilles une pharmacie.
+- Bandages et alcool
+- Une BD !
+- Tout, et j'en revends la moitié
+- Des graines, une ampoule
+? broken-heart|Quelqu'un t'a menti.
+- C'était pour te protéger
+- Jure-le-moi
+- Tout le monde ment
+- On en parle à table
+? musical-notes|Ta chanson ?
+- Une vieille ballade, mal chantée
+- Celle que tu m'as apprise
+- La radio, pour les codes
+- Au piano, juste pour toi
+# tron|Tron|Science-fiction|Quel programme es-tu dans la Grille ?
+% circuitry|hex|neon|#02060e,#06243a,#1ab8e0,#ff8a1e|Orbitron|code|dans la Grille|le Maître contrôle
+~ minor 45 124 4 synth house space laser
+@ Flynn|console-controller|#2a7a9a|La Grille, une frontière numérique|génie, jeu, sérénité|Tu inventes un monde pour t'amuser, puis tu apprends à lâcher prise. Très zen, comme mec.|J
+@ Tron|disc|#1a5aa8|Je me bats pour les utilisateurs|loyauté, droiture, combat|Tu as été programmé pour protéger et tu en as fait un choix. Ta ligne ne dévie jamais.|C
+@ Quorra|book-pile|#6a7ab0|J'aimerais voir un lever de soleil|curiosité, candeur, bravoure|Tu lis tout, tu questionnes tout, et tu conduis beaucoup trop vite.|S
+@ CLU|perspective-dice-one|#c0601e|Le système parfait|contrôle, ambition, exigence|Tu ranges le chaos dans des cases. On t'a demandé la perfection ; personne n'a dit quand s'arrêter.|R
+? cycle|Une course de motos lumineuses.
+- Je l'ai codée dans mon garage
+- Je protège mon équipe
+- Je teste une trajectoire interdite
+- Je change les règles
+? disc|Ton disque contient…
+- Mes meilleurs scores
+- Mon serment
+- Tous les livres que j'ai lus
+- Le plan
+? sunrise|Tu vois le monde réel pour la première fois.
+- Ça m'avait manqué
+- Je reste en garde
+- Il est… chaud
+- Mal organisé
+? glitch|Une anomalie apparaît.
+- Magnifique
+- Je l'escorte en sécurité
+- J'en suis une
+- Supprimer
+? club|Au club, tu…
+- Restes assis et tu souris
+- Surveilles l'entrée
+- Goûtes à tout
+- N'aimes pas l'imprévu
+# le-cinquieme-element|Le Cinquième Élément|Science-fiction|Quel élément es-tu ?
+% flying-car|round|neon|#1a0e2a,#5a2a8a,#ffa04a,#ff6a1e|Shrikhand|none|dans le taxi volant|le Mal absolu
+~ phrygiandom 50 120 4 voice house none laser
+@ Leeloo|fire-ray|#e0661e|Moultipass|pureté, force, curiosité|Tu apprends notre langue en un repas et le karaté en dix secondes. Le monde te fait pleurer, puis tu le sauves.|K
+@ Korben Dallas|steering-wheel|#a28219|Il me reste un point sur mon permis|flegme, courage, bon cœur|Tu voulais juste une journée tranquille. Quelqu'un tombe dans ton taxi, et tu deviens un héros par politesse.|C
+@ Ruby Rhod|microphone|#c02a8a|C'est super vert !|exubérance, style, émotion|Tu parles sans respirer et tu portes des roses en collier. Tu cries, mais tu restes.|J
+@ Zorg|gears|#3a3a5a|Un peu de destruction crée du travail|ambition, élégance, contrôle|Tu as une coiffure, un empire et une théorie sur le chaos. Attention aux noyaux de cerise.|R
+? police-car|La police te poursuit dans les embouteillages.
+- Je saute
+- Accrochez-vous
+- JE SUIS EN DIRECT !
+- J'ai acheté la police
+? opera|Une diva bleue chante.
+- Je pleure sans comprendre
+- J'en oublie ma mission
+- Je commente, à voix basse. Enfin, basse
+- Où sont les pierres ?
+? chicken|Pour dîner ?
+- Du poulet. Bon. Bon !
+- Un traiteur volant
+- Champagne et public
+- De l'eau et une cerise
+? stone-block|Quatre pierres, aucune notice.
+- L'eau coule, le feu brûle
+- J'ai une allumette. Une seule
+- ON VA TOUS MOURIR !
+- Je les veux dans la boîte
+? hearts|Ce qui sauvera le monde ?
+- L'amour
+- Quelqu'un de têtu
+- Une bonne émission
+- Moi, contre facture
+# inception|Inception|Science-fiction|Quel rôle joues-tu dans le rêve ?
+% spinning-top|hex|city|#10141c,#3a4a5e,#d8c8a8,#c89a4a|Marcellus SC|rain|au troisième niveau du rêve|une projection hostile
+~ minor 43 66 4 brass taiko rain horn
+@ L'Extracteur|spinning-top|#4a5a72|Une idée est tenace|obsession, vision, culpabilité|Tu construis des mondes pour retrouver quelqu'un. Ton projet te dépasse, et tu y crois plus que tout.|C
+@ L'Architecte|maze|#8a6a3a|Et si on pliait la ville ?|création, audace, curiosité|Tu dessines des labyrinthes où l'on a envie de se perdre. Tu poses la question que tous évitent.|S
+@ Le Faussaire|domino-mask|#7a2a4a|Il faut rêver plus grand, chéri|imagination, charme, insolence|Tu deviens n'importe qui avec un plaisir évident. Ton plan est toujours plus gros que prévu.|J
+@ L'Organisateur|person|#3a5a5a|Tout est vérifié, deux fois|précision, fiabilité, sang-froid|Costume impeccable, gravité optionnelle. Tu te bats dans un couloir qui tourne sans froisser ta veste.|M
+? stairs|Un escalier qui ne finit jamais.
+- J'y reviens chaque nuit
+- C'est moi qui l'ai dessiné
+- J'ai ajouté un bar au milieu
+- Un paradoxe. Très pratique
+? person|Comment sais-tu que tu rêves ?
+- La toupie
+- Je regarde les plans
+- Je suis trop beau
+- Un dé pipé, dans ma poche
+? skills|L'équipe manque de temps.
+- On descend d'un niveau
+- Je crée un raccourci
+- On improvise en grand
+- Je compte : quatorze secondes
+? snow|Le rêve se passe à la neige.
+- Pas de souvenirs ici
+- J'ai mis un conduit d'aération
+- Enfin de l'action !
+- Je suis resté à l'hôtel, un étage au-dessus
+? alarm-clock|C'est l'heure de se réveiller.
+- Est-ce que je le suis vraiment ?
+- Encore une ville !
+- Dommage, je volais
+- À l'heure exacte
+# sos-fantomes|SOS Fantômes|Science-fiction|Quel chasseur de fantômes es-tu ?
+% floating-ghost|round|street|#12182a,#3a4a7a,#b8e0a0,#8af04a|Bungee|glow|à la caserne|Zuul
+~ blues 50 118 4 synth rock none laser
+! floating-ghost 285 130 90 a
+@ Peter Venkman|microphone|#a85a2a|Le client a toujours tort|bagout, ironie, charme|Tu es à moitié scientifique et totalement vendeur. Ton cynisme fond dès que ça compte.|L
+@ Ray Stantz|marshmallows|#b67d37|C'est arrivé tout seul dans ma tête|enthousiasme, foi, générosité|Tu as hypothéqué la maison pour un rêve. Tu vois le merveilleux partout, même gluant.|J
+@ Egon Spengler|test-tubes|#4a5a8a|Ne croisez pas les faisceaux|génie, sérieux, champignons|Tu collectionnes les moisissures et les bonnes idées. Tes blagues sont rares et parfaites.|S
+@ Winston Zeddemore|cigar|#5a6a4a|Si on te demande si tu es un dieu, dis oui|bon sens, courage, calme|Tu as pris le poste pour le salaire et tu es devenu le cœur solide du groupe.|K
+? hotel|Un fantôme glouton hante un hôtel.
+- Il me regarde. Il est moche, non ?
+- Il est magnifique !
+- Classe cinq, vapeur errante
+- On fait le boulot et on rentre
+? slime|Tu es couvert de matière visqueuse.
+- Je me sens… bizarre
+- Quelle texture !
+- J'en garde un échantillon
+- Qui paie le pressing ?
+? ringing-alarm|L'alarme sonne à 3 h.
+- Facturation de nuit
+- Je glisse sur le poteau !
+- J'étais déjà éveillé
+- J'ai les clés de la voiture
+? choice|« Choisissez la forme du destructeur. »
+- Ne pensez à rien !
+- Oups. Quelque chose de gentil…
+- Videz votre esprit
+- Qui a pensé à ça ?
+? city-car|Votre voiture ?
+- Une épave. Superbe affaire
+- J'ai tout refait, avec sirène
+- Elle est trop peu blindée
+- Je conduis

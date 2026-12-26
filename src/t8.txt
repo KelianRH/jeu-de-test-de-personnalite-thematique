@@ -1,0 +1,899 @@
+# winnie-l-ourson|Winnie l'ourson|Animation|Qui es-tu dans la Forêt des rêves bleus ?
+% honeypot|round|plains|#24401e,#7ab05a,#fff4c0,#f0b01e|Caveat Brush|leaves|dans la Forêt des rêves bleus|un éphélant
+~ major 57 84 3 piano none wind pop
+! beehive 320 230 60 a
+@ Winnie|honeypot|#bc7c1b|Réfléchis, réfléchis|douceur, gourmandise, sagesse|Un ours de peu de cervelle qui dit les plus belles choses. Tu ne fais rien, et c'est important.|K
+@ Tigrou|spring|#e0621e|Je suis le seul en mon genre !|énergie, joie, confiance|Tu rebondis partout et surtout sur les autres. Ta bonne humeur n'a pas de frein.|J
+@ Bourriquet|donkey|#5a6a8a|Merci de l'avoir remarqué|mélancolie, humour, fidélité|Ta maison s'écroule, ta queue tombe, et tu viens quand même. On garde ta place, toujours.|M
+@ Porcinet|pig-face|#c66a83|Oh, mon D-D-Dieu|timidité, courage, tendresse|Un très petit animal avec un très grand cœur. Tu trembles, et tu y vas.|C
+@ Coco Lapin|carrot|#8a8a2a|Pas dans mon potager !|ordre, efficacité, agacement|Tu as une liste, un horaire et des voisins. Tu râles, puis tu leur sers le thé.|F
+? honeypot|Il est l'heure du petit quelque chose.
+- C'est toujours l'heure
+- Les tigres adorent tout ! Beurk
+- Il n'en restera pas pour moi
+- Une g-g-glandouille ?
+- Je l'avais étiqueté
+? balloons|C'est l'anniversaire d'un ami.
+- J'apporte un pot. Vide, mais utile
+- Une surprise bondissante !
+- C'était hier. Ce n'est rien
+- J'ai éclaté le ballon…
+- J'ai fait le plan de table
+? big-wave|La forêt est inondée.
+- Je flotte sur un pot
+- YOUHOU !
+- Je le savais
+- J'envoie une bouteille à la mer
+- Mes carottes !
+? bee|Un essaim d'abeilles.
+- Je suis un petit nuage noir
+- Bzz vous-mêmes !
+- Elles m'ont piqué, évidemment
+- Au s-s-secours !
+- Je ferme les volets
+? shaking-hands|Un ami, c'est…
+- Quelqu'un avec qui ne rien faire
+- Un copain de rebond
+- Celui qui rapporte ta queue
+- Une main à tenir
+- Quelqu'un qui s'essuie les pieds
+# les-schtroumpfs|Les Schtroumpfs|Animation|Quel Schtroumpf es-tu ?
+% mushroom-house|round|forest|#0e2a4a,#2a8ad0,#f0f8c0,#f3675b|Titan One|leaves|au village|Gargamel
+~ major 60 120 4 flute march crickets pop
+! mushroom-house 110 385 90 d; mushroom-house 290 395 70 d
+@ Grand Schtroumpf|beard|#c0281e|Schtroumpfons notre calme|sagesse, autorité, bonté|542 ans et toute ta barbe. Tu as une formule pour chaque bêtise, et il y en a cent.|K
+@ Schtroumpfette|flower-emblem|#aa8219|Qui a dit la seule ?|charme, courage, identité|Tu as décidé toi-même de ce que tu étais. Douce, vive, et plus forte qu'on le croit.|C
+@ Schtroumpf à lunettes|spectacles|#3a6ab0|Le Grand Schtroumpf dit toujours…|savoir, zèle, persévérance|Tu fais la leçon, tu finis dans les airs. Tu te relèves et tu termines ta phrase.|S
+@ Schtroumpf farceur|present|#a83a9a|Tiens, un cadeau !|humour, malice, constance|Il va exploser. Tout le monde le sait. Tout le monde l'ouvre.|J
+@ Schtroumpf grognon|angry-eyes|#5a5a6a|Moi, j'aime pas les tests|franchise, pudeur, tendresse cachée|Tu n'aimes rien, sauf un bébé que tu berces en secret. On t'a vu.|F
+? castle|Le méchant sorcier rôde.
+- J'ai une potion pour ça
+- Je le distrais
+- J'avais prévenu, chapitre 7
+- Je lui envoie un paquet
+- Moi, j'aime pas les sorciers
+? cake-slice|Le gâteau a disparu.
+- Qui a de la crème sur le bonnet ?
+- On en refait un, ensemble
+- Je mène l'enquête. Où allez-vous ?
+- J'en ai un autre… Boum
+- Moi, j'aime pas les gâteaux
+? full-moon|Une nuit de pleine lune.
+- Je veille sur le village
+- Je danse avec tous
+- Je lis tout haut
+- Je cache des feuilles piquantes dans les lits
+- Je berce quelqu'un. Chut
+? mushroom|Le village doit élire un chef.
+- J'aimerais prendre des vacances
+- Et pourquoi pas moi ?
+- Moi, bien sûr
+- J'ai piégé l'urne
+- Moi, j'aime pas voter
+? barrage|Le barrage va céder !
+- Toutes les mains au travail !
+- J'y vais la première
+- Techniquement, il fallait…
+- Là, je ne rigole plus
+- J'aime pas l'eau. Donne la pelle
+# bob-l-eponge|Bob l'éponge|Animation|Qui es-tu à Bikini Bottom ?
+% pineapple|round|reef|#0a3a5a,#2aa0d0,#c0f8f0,#f8e03a|Chango|glow|à Bikini Bottom|Plankton
+~ major 60 144 4 accordion jazz waves pop
+! pineapple 110 370 110 a
+@ Bob|kitchen-tap|#9f8717|Je suis prêt !|enthousiasme, naïveté, conscience|Tu te lèves en chantant et tu adores ton travail. Oui, vraiment. Tu rends les lundis beaux.|K
+@ Patrick|sea-star|#ca657c|C'est moi, ça ?|simplicité, fidélité, mystère|Tu ne penses à rien et tu y mets du cœur. Meilleur ami au monde, sous un rocher.|J
+@ Carlo|clarinet|#469292|Mon solo, enfin|art, ironie, soif de paix|Tu veux du silence, une clarinette et du bon goût. Tes voisins sont une épreuve, et ta famille.|M
+@ Sandy|acorn|#a86a3a|Yiha, on s'y met !|force, science, courage|Karaté, fusées, accent du Texas. Tu respires de l'air au fond de l'eau, par principe.|S
+@ M. Krabs|coins|#c0301e|L'argent ! Mon argent !|sens des affaires, expérience, avarice|Tu entends tomber une pièce à trois rues. Tu facturerais l'oxygène, sauf à ta fille.|R
+? hamburger|L'heure du repas au restaurant.
+- J'ai mis de l'amour dedans
+- C'est ici, le resto ?
+- Bienvenue. Commandez. Partez
+- J'ai construit un gril à vapeur
+- La serviette est en supplément
+? jellyfish|Un jour de congé !
+- Chasse aux méduses !
+- C'est quoi, un congé ?
+- Seul. Bain. Clarinette
+- Cours de karaté
+- Je compte la caisse
+? clarinet|Un bruit affreux chez le voisin.
+- Il joue divinement
+- J'ai cru que c'était mon ventre
+- C'est moi, et c'est de l'art
+- Je répare son mur
+- J'encaisse des entrées
+? secret-book|Quelqu'un veut voler la recette.
+- Jamais ! (Je pleure)
+- Je lui ai dit que c'était un secret
+- Qu'il la prenne
+- Je le renvoie au tapis
+- MON coffre !
+? driver|L'examen de conduite.
+- Un million deux cent mille et unième essai
+- J'ai mangé le volant
+- Je prends le bus
+- Je conduis une fusée
+- Qui paie la barrière ?
+# etrange-noel|L'Étrange Noël de M. Jack|Animation|Qui es-tu à Halloween-Ville ?
+% pumpkin-lantern|round|cemetery|#0e0a1a,#3a2a5a,#f0c878,#f07a1e|Metamorphous|snow|à Halloween-Ville|Oogie Boogie
+~ harmmin 48 112 3 violin none wind monster
+! pumpkin-lantern 320 400 60 a
+@ Jack|skull-mask|#2a2a34|Qu'est-ce que c'est ? Qu'est-ce ?|charisme, curiosité, démesure|Roi chez toi et lassé d'applaudissements. Tu te trompes en grand, tu l'admets en grand.|L
+@ Sally|sewing-needle|#3a6a7a|J'ai un mauvais pressentiment|sagesse, patience, tendresse|Tu te recouds toute seule et tu vois venir l'orage. Écoute-toi, et fais-toi écouter.|M
+@ Zéro|ghost|#8383a7|Ouaf|fidélité, lumière, gaieté|Un fantôme avec un nez en guise de phare. Tu montres le chemin dans le brouillard.|K
+@ Oogie Boogie|dice-fire|#6a8a1e|On joue ta vie aux dés ?|jeu, excès, menace|Un sac, un rire, un casino. Tu triches et tu l'annonces en chanson.|J
+? tree-door|Une porte en forme de sapin.
+- Je tourne la poignée
+- N'y va pas
+- J'éclaire devant
+- Je parie qu'il y a un piège
+? present|Tu offres un cadeau de Noël.
+- Une tête réduite, avec un ruban !
+- Un bouquet, dans une bouteille
+- Un os
+- Une boîte. Avec moi dedans
+? test-tubes|Tu étudies Noël en laboratoire.
+- L'équation est presque juste
+- Il n'y a rien à disséquer, là-dedans
+- Je mange l'expérience
+- Donne-moi le gros bonhomme rouge
+? cannon|Le ciel se remplit d'explosions.
+- Ils nous remercient !
+- Je l'avais dit…
+- Je te cherche
+- J'adore cette chanson
+? full-moon|Sur la colline, sous la lune.
+- J'ai retrouvé qui je suis
+- Je suis là, simplement
+- Je tourne autour de vous
+- Mes insectes prennent l'air
+# le-petit-prince|Le Petit Prince|Légendes|Qui es-tu, de planète en planète ?
+% rose|round|space|#0c1a3a,#2a5a9a,#ffe0a8,#f0b83a|Merienda|stars|sur une toute petite planète|le roi sans sujets
+~ lydian 57 76 3 harp none space bell
+! ringed-planet 300 120 80 a; plain-circle 110 230 60 1
+@ Le Petit Prince|crown|#ab801a|Dessine-moi un mouton|pureté, questions, fidélité|Tu demandes jusqu'à ce qu'on réponde. Tu possèdes trois volcans, une rose, et l'essentiel.|K
+@ Le Renard|fox-head|#c0601e|Apprivoise-moi|sagesse, lien, patience|Tu attends à heure fixe pour avoir le temps d'être heureux. Tu sais ce que coûte un ami.|M
+@ La Rose|rose|#b82a4a|J'ai quatre épines, vous savez|fierté, fragilité, amour|Coquette, exigeante, unique. Tu tousses pour qu'on s'inquiète, et tu aimes pour de bon.|F
+@ L'Aviateur|biplane|#4a6a8a|J'ai été enfant, il y a longtemps|imagination, nostalgie, courage|Un moteur en panne, et te voilà à dessiner des boîtes. Tu n'as jamais vraiment grandi.|J
+@ L'Allumeur de réverbères|street-light|#5a4a7a|C'est la consigne|dévouement, constance, humilité|Bonsoir, bonjour. Tu t'occupes d'autre chose que de toi-même, et c'est très beau.|C
+? hat|Un dessin de chapeau.
+- C'est un serpent qui a mangé un éléphant
+- On ne voit rien avec les yeux
+- Il ne m'irait pas
+- Enfin quelqu'un qui comprend !
+- Je dois rallumer, un instant
+? well|Perdu dans le désert, tu as soif.
+- Il cache un puits quelque part
+- Je t'attends près du blé
+- Un arrosoir, je vous prie
+- Je répare et je rationne
+- J'éclairerai la piste
+? sunset|Un coucher de soleil ?
+- Quarante-trois fois, un jour triste
+- À la couleur du blé
+- Avec un paravent, il y a un courant d'air
+- Vu d'en haut, c'est mieux
+- Toutes les minutes
+? conversation|Les grandes personnes sont…
+- Décidément très bizarres
+- Trop pressées pour les amis
+- Rarement assez attentives
+- J'en suis une, hélas
+- Occupées, comme moi
+? night-sky|Tu dois partir.
+- Regarde les étoiles : je rirai dans l'une d'elles
+- Je pleurerai. J'y gagne quand même
+- Va. Je t'aime. Ne traîne pas
+- J'écris, pour ne pas oublier
+- Je laisse la lumière
+# arcane|Arcane|Séries|Qui es-tu entre Piltover et Zaun ?
+% crystal-cluster|hex|neon|#0c0a20,#2a2a6a,#e070a0,#3ae0f0|Grenze Gotisch|sparks|entre Piltover et Zaun|un baron de la chimie
+~ minor 45 104 4 cello stomp fire punch
+@ Vi|mailed-fist|#c0325a|Quelqu'un doit protéger la famille|force, loyauté, culpabilité|Tu frappes d'abord et tu portes tout ensuite. Ta tendresse a des gants très lourds.|F
+@ Jinx|grenade|#3a7ae0|Regarde ce que j'ai fait !|génie, chaos, blessure|Des idées, des couleurs, des explosions. Tu voulais juste aider, et qu'on reste.|J
+@ Caitlyn|rifle|#4a4a9a|J'ai suivi les preuves|justice, précision, curiosité|Née en haut, tu descends voir la vérité. Ton œil ne rate rien, ton cœur non plus.|S
+@ Silco|eyepatch|#7a2a22|Le pouvoir revient à qui le prend|conviction, éloquence, amour paradoxal|Tu rêves d'une nation et tu élèves une enfant. L'un finit par compter plus que l'autre.|R
+@ Ekko|time-synchronization|#2a8a5a|Encore quatre secondes|inventivité, espoir, communauté|Tu as peint un arbre et rassemblé les tiens dessous. Tu recommences jusqu'à ce que ce soit juste.|K
+? crystal-cluster|Un cristal bleu, instable.
+- Je le vends, on mange un mois
+- Boum ?
+- D'où vient-il ?
+- Il paiera notre liberté
+- J'en ferai une machine à recommencer
+? bridge|Sur le pont, deux camps face à face.
+- Je suis au milieu, poings levés
+- J'ai peint le pont. Et piégé le pont
+- Baissez vos armes, tous
+- Laissez-les venir
+- Je connais quelqu'un, de l'autre côté
+? monkey|Un souvenir d'enfance ?
+- Sa main dans la mienne
+- Un petit singe mécanique
+- Un premier tir parfait
+- L'eau noire du fleuve
+- Nos courses sur les toits
+? broken-heart|Ta sœur, ton frère, est devenu ton ennemi.
+- Je ne lâcherai jamais
+- Qui m'a abandonné en premier ?
+- Je t'accompagne lui parler
+- Trahir ? On s'en remet
+- On était amis, avant
+? spray|Que laisses-tu sur un mur ?
+- La marque de mon poing
+- Un sourire fluo
+- Une photo d'indice
+- Un drapeau
+- Le visage de ceux qu'on a perdus
+# fullmetal-alchemist|Fullmetal Alchemist|Manga|Quel alchimiste es-tu ?
+% ouroboros|round|village|#1a1210,#7a3a22,#f0d8a0,#e44f43|Grenze Gotisch|sparks|à Central|un homonculus
+~ dorian 50 124 4 violin march fire thunder
+@ Edward|mechanical-arm|#b82a22|QUI est petit ?!|fougue, génie, fraternité|Tu as payé le prix fort et tu avances sur une jambe d'acier. Jamais, jamais on ne parle de ta taille.|C
+@ Alphonse|closed-barbute|#5a6a7a|J'ai adopté un autre chat|douceur, sagesse, constance|Une armure immense, une âme de coton. Tu caches des chatons dans ta cuirasse.|K
+@ Roy Mustang|fire-spell-cast|#2a3a5a|Il pleut. Zut|ambition, charisme, stratégie|Un claquement de doigts, un plan sur dix ans. Tu vises le sommet pour protéger ceux d'en bas.|R
+@ Winry|spanner|#ad8226|Tu as ENCORE cassé ton bras ?|talent, franchise, cœur|Tu répares les corps et tu pleures pour ceux qui n'y arrivent pas. Ta clé vole droit.|F
+? magic-swirl|Le principe : pour obtenir, il faut donner.
+- J'ai déjà donné un bras
+- Et si on donnait plus qu'on ne reçoit ?
+- Investissons
+- La facture est sur la table
+? glass-shot|On te traite de microbe.
+- RÉPÈTE ÇA !
+- Calme-toi, grand frère…
+- J'attends la fin, amusé
+- Milk-shake obligatoire
+? milk-carton|Un verre de lait.
+- Jamais de la vie
+- J'aimerais tant pouvoir le goûter
+- Du café, noir
+- Bois, tu grandiras
+? files|L'armée cache un terrible secret.
+- On enquête, tout de suite
+- Doucement, il y a du danger
+- J'ai déjà placé mes gens
+- Revenez vivants
+? open-gate|Tu peux tout récupérer, contre ton talent.
+- À quoi sert-il, si vous êtes là ?
+- Rentrons à la maison
+- Il me reste mes amis
+- Tu n'en as jamais eu besoin
+# death-note|Death Note|Manga|Quel cerveau es-tu ?
+% death-note|hex|city|#0a0a0e,#2e2a36,#c8b8a8,#d45159|Grenze Gotisch|rain|au quartier général|Kira
+~ harmmin 45 112 4 choir rock rain bell
+! reaper-scythe 0 0 0 d
+@ Light|death-note|#7a2a1e|Exactement comme prévu|intelligence, orgueil, idéal dévoyé|Premier partout, et persuadé d'avoir raison. Ton génie a besoin de quelqu'un qui te dise non.|R
+@ L|cake-slice|#4a5a7a|Cinq pour cent de probabilité|logique, étrangeté, solitude|Accroupi sur ta chaise, tu empiles les sucres et les indices. Ton seul ami est ton suspect.|S
+@ Misa|lipstick|#c03a6a|Je ferais n'importe quoi !|passion, spontanéité, dévouement|Tu aimes à la folie et tu te trompes à la folie. Tu es bien plus maligne qu'on le dit.|K
+@ Ryuk|shiny-apple|#33333c|Les humains sont si drôles|curiosité, détachement, pommes|Tu t'ennuyais, tu as fait tomber un cahier. Depuis, tu regardes en riant.|J
+? notebook|Un cahier mystérieux tombe du ciel.
+- Je le lis, je l'essaie
+- J'analyse le papier
+- Il est assorti à ma robe
+- C'est le mien. Garde-le un peu
+? chips-bag|Tu manges des chips.
+- Avec un plan caché dans le paquet
+- Je préfère un gâteau
+- Je suis au régime !
+- Il y a des pommes ?
+? tennis-ball|Un match de tennis entre rivaux.
+- Il teste ma réaction
+- Je déteste perdre, moi aussi
+- Allez mon chéri !
+- 15 partout ? Ça veut dire quoi ?
+? handcuffs|On t'enchaîne à ton suspect.
+- Parfait
+- C'est pour l'enquête
+- Et notre rendez-vous ?!
+- Le meilleur spectacle de l'année
+? justice-star|La justice, c'est…
+- Moi
+- Une énigme à résoudre
+- Ce qu'il décide
+- Pas mon rayon
+# my-hero-academia|My Hero Academia|Manga|Quel héros de Yuei es-tu ?
+% muscle-up|shield|city|#0e2a24,#1f8a6a,#fff0a0,#f0c81e|Luckiest Guy|sparks|à Yuei|la Ligue des vilains
+~ major 50 138 4 brass rock none punch
+@ Deku|notebook|#2a7a4a|Je prends des notes|analyse, courage, empathie|Tu pleures beaucoup et tu sauves tout le monde. Tes jambes bougent avant ta tête.|K
+@ Bakugo|unlit-bomb|#d0641e|CRÈVE !|rage, travail, exigence|Tu exploses, au sens propre. Sous les cris, personne ne travaille ni n'observe plus que toi.|F
+@ Uraraka|astronaut-helmet|#c0608a|Tout flotte !|chaleur, détermination, simplicité|Tu allèges les autres, littéralement. Douce, économe, et redoutable au corps-à-corps.|J
+@ Todoroki|ice-spear|#5a7a9a|C'est ta puissance, pas la sienne|calme, puissance, guérison|Moitié glace, moitié feu, entièrement perplexe devant les blagues. Tu apprends à être toi.|M
+? muscle-up|L'examen d'entrée. Un robot géant.
+- Quelqu'un est coincé ! J'y vais !
+- CIBLE
+- Il ne pèse plus rien
+- Il est gelé
+? school-bag|En classe…
+- Marmonnements et cahier numéro 13
+- Quoi, tu me regardes ?
+- On mange ensemble ?
+- Je n'ai pas compris qu'on riait
+? shouting|Ton cri de guerre ?
+- « SMASH ! »
+- Des insultes. Longues
+- « Je vais gagner ! »
+- …
+? broken-bone|Tu te blesses encore.
+- Encore un doigt. Ça ira
+- C'EST RIEN
+- J'ai la nausée, mais je tiens
+- Je me refroidis
+? trophy|Pourquoi devenir un héros ?
+- Pour sauver avec le sourire
+- Pour être NUMÉRO UN
+- Pour aider mes parents
+- Pour choisir ma vie
+# jujutsu-kaisen|Jujutsu Kaisen|Manga|Quel exorciste es-tu ?
+% evil-eyes|round|night-village|#0c0a1e,#2a1e5a,#b0a0f0,#e4435f|Yuji Boku|embers|à l'école d'exorcisme|un fléau de classe S
+~ insen 45 124 4 koto stomp none punch
+@ Yuji|fist|#c03a3a|Une belle mort, c'est quoi ?|cœur, énergie, douleur|Tu avales un doigt maudit pour sauver des amis. Le garçon le plus gentil avec le locataire le plus méchant.|K
+@ Megumi|wolf-head|#2a3a6a|Je sauve qui je veux|réserve, éthique, potentiel|Tu parles à des loups d'ombre et tu soupires. Ton sens de la justice est très personnel.|M
+@ Nobara|hammer-nails|#b8641e|Je m'aime comme je suis|assurance, franchise, style|Un marteau, des clous, zéro complexe. Tu es venue à Tokyo pour vivre, pas pour plaire.|F
+@ Gojo|blindfold|#428bbc|Relax, je suis le plus fort|génie, désinvolture, solitude|Tu rapportes des gâteaux en pleine crise. Tu souris parce que tu veux que tes élèves dépassent ton époque.|J
+? evil-eyes|Un fléau dans une école abandonnée.
+- J'entre par la fenêtre
+- J'envoie les chiens
+- Il a abîmé ma veste !
+- Allez-y, je regarde
+? shopping-bag|Journée libre à Tokyo.
+- Cinéma, tout seul, content
+- Je lis
+- Shopping, tu portes les sacs
+- La queue pour des mochis
+? skull-signet|Une voix cruelle parle dans ta tête.
+- Tais-toi !
+- Je me méfie de lui
+- Il est mal élevé
+- Je le battrais
+? broken-heart|Un ami tombe au combat.
+- Je tremble, puis je me relève
+- Je me sacrifierais pour l'éviter
+- On avait encore des projets
+- Je suis arrivé trop tard, une fois
+? blindfold|Montre-moi ta technique.
+- Des poings, et un éclair noir
+- Des ombres
+- Une poupée et des clous
+- L'infini
+# sailor-moon|Sailor Moon|Manga|Quelle guerrière de la Lune es-tu ?
+% moon|round|night-village|#1a1450,#5a3aa8,#ffc0e8,#ffe05a|Lobster|sparks|sous la lune|la reine du Négavers
+~ major 57 126 4 synth disco none magic
+! cat 90 400 50 d
+@ Sailor Moon|moon|#d05a8a|Au nom de la Lune !|amour, maladresse, compassion|Tu dors en cours, tu pleures, tu manges trop. Et tu pardonnes à ceux que personne ne pardonne.|K
+@ Sailor Mercure|water-drop|#2a7ac0|J'ai analysé son point faible|intelligence, douceur, sérieux|Un ordinateur de poche et une gentillesse infinie. Tu relis tes cours par plaisir.|S
+@ Sailor Mars|flame|#c02a2a|Les esprits m'ont parlé|passion, fierté, intuition|Prêtresse et tempête. Tu te disputes avec celle que tu protégerais au prix de ta vie.|F
+@ Sailor Jupiter|lightning-tree|#2a8a4a|Il ressemble à mon ancien copain|force, tendresse, cuisine|On te croit bagarreuse, tu fais les meilleurs gâteaux. Grande sœur électrique.|C
+@ Sailor Vénus|hearts|#b97c1a|L'amour, c'est ma mission !|charme, énergie, sacrifice|Star dans l'âme, chef en secret. Tes proverbes sont faux, ton courage est vrai.|J
+? cat|Un chat te parle.
+- AAAH ! Il parle !
+- Intéressant, quelle espèce ?
+- Je le savais, il a une aura
+- Tu veux du lait ?
+- Le mien est plus beau
+? alarm-clock|Tu es en retard à l'école.
+- Pour changer. Une tartine à la bouche
+- J'y suis depuis une heure
+- Je ne cours pas, je marche vite
+- Je porte ton sac
+- Je signe des autographes en route
+? rose|Un mystérieux inconnu lance une rose.
+- Mon CŒUR
+- Trajectoire parfaite
+- Il pourrait se battre, plutôt
+- Il ressemble à mon ancien copain
+- Il est pour moi !
+? sparkles|Ta transformation ?
+- Des rubans partout
+- De l'eau et des bulles
+- Des flammes
+- Des éclairs
+- Des cœurs, évidemment
+? shield|L'ennemie pleure.
+- Je lui tends la main
+- Je comprends son histoire
+- Je reste sur mes gardes. Un peu
+- Je lui apporte à manger
+- Elle a le cœur brisé, je connais
+# saint-seiya|Les Chevaliers du Zodiaque|Manga|Quel chevalier de bronze es-tu ?
+% pegasus|shield|temple|#101440,#3a4ac0,#ffe0b0,#f0c83a|Cinzel|stars|au Sanctuaire|un chevalier d'or
+~ harmmin 50 136 4 guitar rock wind thunder
+! pegasus 0 0 0 a
+@ Seiya|pegasus|#c02a2a|Je me relèverai !|obstination, foi, fougue|Tu tombes cent fois, tu te relèves cent une. Les probabilités n'ont pas été informées.|C
+@ Shiryu|dragon-spiral|#2a8a5a|J'ai retiré mon armure|sagesse, sacrifice, honneur|Tu réfléchis, tu médites, tu perds la vue par générosité. Ton calme cache un dragon.|S
+@ Hyoga|ice-iris|#4a90c0|Le zéro absolu|froideur, mémoire, noblesse|Glacé dehors, inconsolable dedans. Tu apprends à garder ton amour sans te figer.|M
+@ Shun|andromeda-chain|#4a8a3a|Je ne veux pas me battre|douceur, force cachée, paix|Le plus gentil et peut-être le plus puissant. Tu cherches toujours une autre voie.|K
+@ Ikki|fire-silhouette|#b8501e|Tu m'as appelé, petit frère ?|solitude, puissance, fidélité|Tu détestes les groupes et tu arrives toujours à la dernière seconde. Tu renais de tes cendres.|L
+? greek-temple|Douze maisons à traverser.
+- En courant !
+- En respirant
+- En pensant à elle
+- En parlementant
+- Je connais un raccourci
+? broken-shield|Ton armure est brisée.
+- Je continue sans
+- Je donne mon sang pour la réparer
+- Le froid me suffit
+- Ma chaîne tient encore
+- Je m'en passe très bien
+? conversation|Un ennemi raconte son passé triste.
+- Je te comprends, mais je passe !
+- La justice a plusieurs visages
+- Moi aussi, j'ai perdu quelqu'un
+- Je pleure avec lui
+- Épargne-moi ton histoire
+? night-sky|Que vois-tu dans les constellations ?
+- Des poings
+- Un ordre ancien
+- Un navire sous la glace
+- Une princesse enchaînée
+- Un oiseau de feu
+? heart-shield|Pour qui te bats-tu ?
+- Pour elle, et pour vous tous
+- Pour la justice
+- Pour une promesse
+- Pour qu'on arrête de se battre
+- Pour mon frère. Ne le répète pas
+# nicky-larson|Nicky Larson|Manga|Qui es-tu à Shinjuku ?
+% revolver|round|neon|#0e0e26,#2a2a7a,#ff80b0,#ffb03a|Racing Sans One|none|à Shinjuku|un tueur professionnel
+~ dorian 47 116 4 guitar disco none laser
+@ Nicky|revolver|#a8322a|Mokkori !|adresse, bêtise, honneur|Un idiot magnifique qui devient sérieux en une seconde. Ta bêtise est un bouclier.|J
+@ Laura|hammer-drop|#3a6ab0|CENT TONNES !|courage, justice, jalousie|Ton marteau tombe du ciel et ta tendresse aussi. Sans toi, il serait perdu, et il le sait.|C
+@ Mammouth|sunglasses|#4a5a4a|…Hmpf|force, pudeur, honneur|Un géant qui sert le café et craint les petits chats. Tu rougis, donc tu es humain.|M
+@ Hélène|police-badge|#7a3a6a|Tu me dois une faveur. Quarante|charme, autorité, ruse|Tu obtiens tout avec un sourire et un dossier brûlant. Tu paies rarement tes dettes.|R
+? letter|Un message sur le tableau de la gare.
+- Une cliente ? Jolie ?
+- On a besoin de l'argent !
+- Je l'ai lu avant vous
+- C'est moi qui l'ai écrit
+? cat|Un chaton entre dans la pièce.
+- Mignon. Et sa maîtresse ?
+- Oh, viens là !
+- Éloignez… cette… chose
+- Je m'en sers pour faire diversion
+? dynamite|Une embuscade !
+- Six balles, six hommes
+- Je pose des pièges, moi aussi
+- Bazooka
+- J'ai prévenu les renforts. Avant
+? hammer-drop|Quelqu'un se conduit mal.
+- Moi ? J'ai déjà la bosse
+- MARTEAU
+- Je l'accroche au plafond
+- Je note, pour plus tard
+? sunset|Le soir, sur le toit.
+- Je veille, sans rien dire
+- J'attends qu'il le dise
+- Je lave des tasses
+- Je repars en voiture rouge
+# spy-x-family|Spy × Family|Manga|Qui es-tu dans la famille Forger ?
+% peanut|round|suburb|#122a34,#2a8a90,#ffe0c8,#f07a9a|Fredoka|none|chez les Forger|la police secrète
+~ dorian 53 124 4 flute jazz none pop
+@ Loid|spy|#4a6a4a|Pour la paix, et pour les courses|maîtrise, devoir, tendresse involontaire|Agent parfait, papa débordé. Ta fausse famille devient la seule vraie chose de ta vie.|S
+@ Yor|dagger-rose|#a82238|J'ai fait à manger. Désolée|force, douceur, maladresse|Tu lances des poignards et tu rougis au compliment. Personne ne touche à ta famille.|F
+@ Anya|peanut|#c66a83|Waku waku !|curiosité, malice, amour|Tu lis dans les pensées et tu rates tes dictées. Tu sauves le monde avec une grimace.|J
+@ Bond|sitting-dog|#7a8a90|Borf|calme, prescience, loyauté|Un gros nuage qui voit l'avenir. Tu évites les catastrophes en te couchant devant la porte.|M
+? school-bag|Entretien d'entrée dans une école chic.
+- J'ai prévu 87 scénarios
+- J'ai arrêté une vache enragée
+- Papa est cool et maman est forte
+- J'attends dehors
+? peanut|Au goûter ?
+- Équilibré, minuté
+- C'est… violet. Je crois
+- DES CACAHUÈTES
+- Ce qui tombe
+? love-letter|Un secret pèse sur toi.
+- Une opération classée
+- Un métier de nuit
+- Je sais TOUS les secrets
+- J'ai vu la fin
+? knife-thrust|Un intrus dans l'appartement.
+- Il est déjà ligoté
+- Il est déjà dans le mur
+- OUAH
+- Je l'avais senti hier
+? family-house|Une soirée parfaite ?
+- Personne ne m'appelle
+- Tout le monde finit son assiette
+- Dessin animé, tous ensemble
+- Au milieu du tapis
+# final-fantasy-7|Final Fantasy VII|Jeux vidéo|Qui es-tu dans l'équipe d'Avalanche ?
+% buster-sword|round|neon|#06140e,#0e4a3a,#6af0b0,#8af06a|Cinzel|glow|dans les bas-fonds de Midgar|Sephiroth
+~ aeolian 45 96 4 harp stomp fire sword
+@ Cloud|broadsword|#3a5a8a|Ça ne m'intéresse pas|réserve, trouble, courage|Une épée trop grande et un passé trop flou. Tu dis que tu t'en moques, et tu reviens toujours.|M
+@ Tifa|gauntlet|#8a2a3a|Les mots ne sont pas la seule façon|soutien, force, douceur|Tu tiens le bar et les cœurs. Tu frappes comme un train et tu écoutes comme personne.|F
+@ Aerith|flowers|#c06a8a|Une fleur ? Un gil|lumière, malice, foi|Tu fais pousser des lys dans une ville sans ciel. Ta joie sait déjà tout.|K
+@ Barret|minigun|#7a4a22|La planète crie !|conviction, colère, amour|Tu parles fort pour ceux qu'on n'entend pas. Et tu fonds devant ta petite fille.|C
+? reactor|Un réacteur qui aspire la vie de la planète.
+- Je suis là pour l'argent
+- Est-ce qu'il n'y a pas des gens autour ?
+- Écoute, elle parle
+- ON LE FAIT SAUTER
+? flowers|Une fleur jaune. Que signifie-t-elle ?
+- Je l'ai donnée à quelqu'un
+- Les retrouvailles
+- Que rien n'est perdu
+- C'est pour ma fille
+? chocobo|Une course sur de grands oiseaux !
+- Je les élève, en secret
+- Je parie sur toi
+- Il est trop mignon !
+- Il refuse de me porter
+? ghost|Ton pire souvenir revient.
+- J'ai mal à la tête…
+- Je t'aide à t'en souvenir
+- Il ne te définit pas
+- J'ai perdu mon village
+? night-sky|Sous les étoiles, en haut du château d'eau.
+- J'ai fait une promesse
+- Je m'en souviens
+- J'ai peur du ciel. Je l'aime aussi
+- On rentrera, demain
+# sonic|Sonic|Jeux vidéo|Quel héros de la vitesse es-tu ?
+% sonic-shoes|round|blocks|#0a2a6a,#2a8af0,#d0f8ff,#f0c01e|Racing Sans One|none|sur Green Hill|le Dr Robotnik
+~ major 57 156 4 chip chip none chip
+@ Sonic|sonic-shoes|#1a5ae0|Trop lent !|vitesse, liberté, assurance|Tu ne tiens pas en place et tu tapes du pied si on t'attend. Libre comme le vent, fidèle comme un ami.|L
+@ Tails|fox-tail|#c07c1a|J'ai construit un avion|invention, gentillesse, admiration|Deux queues, mille boulons. Tu suis ton héros jusqu'à devenir le tien.|S
+@ Knuckles|brass-knuckles|#c02a22|Ne touche pas à mon émeraude|force, honneur, crédulité|Tu gardes un trésor et tu crois un peu trop vite les gens. Tes poings, eux, ne se trompent pas.|F
+@ Amy|hammer-drop|#e05a8a|Attends-moi !|passion, optimisme, caractère|Un grand cœur et un grand marteau. Tu crois en chacun, même au pire des robots.|K
+@ Shadow|flying-shuriken|#2a2a32|Je suis la forme de vie ultime|puissance, mystère, promesse|Tu arrives dans l'ombre et tu tiens une vieille promesse. Le café, noir.|M
+? ring|Des anneaux partout !
+- J'en prends cent, en passant
+- J'ai un aimant pour ça
+- Je les casse par erreur
+- Pour une bague !
+- Futile
+? robot-golem|Un savant fou a construit un robot géant.
+- Encore ? Cool !
+- Je connais le modèle
+- Il m'a dit que c'était un ami
+- MARTEAU !
+- Je m'en occupe seul
+? hot-dog|Pause repas ?
+- Un hot-dog au piment, en courant
+- Des bonbons à la menthe
+- Du raisin
+- J'ai préparé un panier
+- Rien
+? race-car|Une course ?
+- C'est déjà fini
+- J'ai réglé les moteurs
+- À travers le mur
+- Côte à côte !
+- Tu me sers de mesure
+? emerald|Sept pierres au pouvoir immense.
+- Je deviens doré, c'est marrant
+- Je mesure leur énergie
+- Elles sont sous MA garde
+- Je fais le vœu qu'il m'aime
+- Chaos… contrôle
+# street-fighter|Street Fighter|Jeux vidéo|Quel combattant es-tu ?
+% high-punch|round|stage|#1a1030,#7a2a5a,#ffb060,#f0e03a|Bangers|sparks|dans l'arène|M. Bison
+~ minor 48 138 4 guitar rock none punch
+@ Ryu|headband-knot|#8a8a94|La voie n'a pas de fin|discipline, humilité, quête|Pieds nus, un sac sur l'épaule. Tu ne cherches pas la victoire, mais le combat d'après.|M
+@ Ken|fire-punch|#c8321e|Montre-moi ce que tu as !|flamboyance, chaleur, rivalité|Même école, plus de flammes. Tu fais tout avec style et tu appelles tes amis la nuit.|L
+@ Chun-Li|high-kick|#2a6ac0|Yatta !|justice, vitesse, grâce|Mille coups de pied et une promesse à tenir. Tu ris quand tu gagnes, et tu gagnes.|C
+@ Zangief|bear-head|#a84a2a|Mes muscles sont pour mon pays !|puissance, fierté, bon cœur|Tu luttes contre des ours pour te détendre. Tes bras servent aussi aux câlins.|F
+@ Dhalsim|meditation|#b67d28|Je me bats pour les pauvres|paix, souplesse, spiritualité|Tu t'étires bien au-delà du raisonnable. Tu demandes pardon après chaque coup.|K
+? headband-knot|Avant le combat.
+- Je salue
+- Je me recoiffe
+- Je m'étire sur une jambe
+- Je déchire ma cape
+- Je flotte
+? fire-punch|Ton coup spécial ?
+- Une boule d'énergie, simple
+- La même, en feu
+- Des coups de pied éclairs
+- Un marteau-pilon tournoyant
+- Un souffle, de loin
+? city-car|Entre deux tours : une voiture à démolir.
+- Proprement
+- C'est la mienne ?!
+- En dix secondes
+- Avec la tête
+- Pourquoi tant de violence ?
+? broken-bone|Tu perds.
+- Merci. Je m'entraînerai
+- Belle bagarre ! On mange ?
+- J'analyserai mes erreurs
+- Un ours m'attend
+- La leçon était nécessaire
+? world|Pourquoi parcourir le monde ?
+- Pour me trouver
+- Pour retrouver mon vieux rival
+- Pour arrêter un criminel
+- Pour montrer ma force
+- Pour nourrir mon village
+# tomb-raider|Tomb Raider|Jeux vidéo|Quelle aventurière ou quel aventurier es-tu ?
+% crossed-pistols|round|jungle|#10201a,#2a6a5a,#f8e0a0,#40c8b0|Marcellus SC|fog|dans un tombeau scellé|Natla
+~ aeolian 50 80 3 oboe none crickets arrow
+! mayan-pyramid 220 310 170 1
+@ Lara Croft|crossed-pistols|#2a7a72|J'ai fermé le majordome dans le frigo|audace, savoir, indépendance|Tu plonges, tu grimpes, tu lis le latin. Le trésor t'intéresse moins que la porte fermée.|C
+@ Winston, le majordome|teapot|#5a5048|(Bruit de tasses)|fidélité, patience, dignité|Tu marches lentement et tu es toujours là. Le plateau tremble, ta loyauté jamais.|K
+@ Zip|laptop|#3a5a9a|Je vois tout sur mes écrans|technologie, humour, débit|La voix dans l'oreillette. Tu n'iras jamais dans ce trou, et sans toi personne n'en sortirait.|S
+@ Natla|angel-wings|#af7f1c|L'évolution a besoin d'un coup de pouce|ambition, orgueil, éternité|Reine déchue, patronne de multinationale. Ton projet date d'il y a dix mille ans.|R
+? crypt-entrance|Une dalle bouge sous ton pied.
+- Je saute, je roule, j'attrape
+- J'attends au manoir avec une couverture
+- STOP ! Recule !
+- Mes pièges fonctionnent encore
+? t-rex-skull|Un T-Rex, au fond d'une vallée perdue.
+- Évidemment
+- Madame prendra-t-elle le thé avant ?
+- C'est pas sur le plan, ça
+- Un de mes brouillons
+? trophies-shelf|Ta plus belle pièce ?
+- Celle que je n'ai pas encore
+- Le service en porcelaine
+- Un serveur, refroidi à l'azote
+- Moi-même
+? lever|Trois leviers, aucune indication.
+- L'inscription est en grec
+- Je les ai époussetés
+- Celui du milieu. Je crois
+- Le quatrième
+? sunrise|Tu ressors à l'air libre.
+- Où est le prochain ?
+- Un bain est prêt
+- Tu me dois dix ans de vie
+- Je déploie mes ailes
+# god-of-war|God of War|Jeux vidéo|Qui es-tu face aux dieux ?
+% war-axe|shield|fjord|#0e141c,#3a5262,#e8f0f0,#e24b37|Metamorphous|snow|à Midgard|un dieu en colère
+~ phrygian 40 76 4 choir taiko wind sword
+@ Kratos|war-axe|#8a2a22|Garçon.|puissance, regret, retenue|Tu parles par monosyllabes et tu aimes par gestes. Ton passé est un monstre que tu refuses de nourrir.|F
+@ Atreus|bow-string|#5a6a3a|J'ai traduit les runes !|curiosité, empathie, impatience|Tu parles aux serpents et tu demandes pourquoi. Tu cherches qui tu es, un peu trop vite.|S
+@ Freya|falcon-moon|#6a4a8a|Une mère ferait tout|magie, amour, colère|Tu soignes d'une main et tu maudis de l'autre. Ton cœur est aussi vaste que tes blessures.|K
+@ Mimir|old-king|#3a7a8a|Laisse-moi te raconter ça, frère|savoir, humour, diplomatie|Il ne te reste que la tête, et elle suffit. L'homme le plus intelligent, accroché à une ceinture.|J
+? sea-serpent|Un serpent grand comme le monde te parle.
+- Que dit-il ?
+- Il dit bonjour !
+- C'est un vieil ami
+- J'ai quelques bases de sa langue
+? deer|Une leçon de chasse.
+- Ne sois pas désolé. Sois meilleur
+- J'ai tiré trop tôt
+- Mon sanglier ! Vous avez blessé mon sanglier !
+- Belle bête, dirait un homme avec un estomac
+? canoe|En barque, longtemps.
+- …
+- Raconte une histoire !
+- Je cueille des herbes sur la rive
+- Celle du géant et du marteau ?
+? broken-chain|On te propose la vengeance.
+- J'ai connu cette route
+- Il le méritait, non ?
+- Je la veux
+- Elle coûte cher, crois-moi
+? mountaintop|Au sommet, que déposes-tu ?
+- Des cendres
+- Une question
+- Le pardon
+- Une bonne chute
+# skyrim|Skyrim|Jeux vidéo|Quel aventurier de Bordeciel es-tu ?
+% spiked-dragon-head|shield|snow|#101820,#4a5a6a,#d8e8e8,#a8d0e0|Cinzel|snow|en Bordeciel|Alduin
+~ aeolian 41 80 3 choir taiko wind roar
+! spiked-dragon-head 270 120 100 d
+@ Le Guerrier nordique|viking-helmet|#5a6a7a|Je vais au Sovngarde, un jour|bravoure, franchise, hydromel|Tu frappes, tu ris, tu bois. Ton casque a des cornes et ton honneur n'a pas de prix.|C
+@ L'Archer discret|bowman|#4a5a2a|Ce devait être le vent|discrétion, patience, précision|Tu avais juré de jouer autrement. Te voilà encore accroupi, un arc à la main.|M
+@ Le Mage de Fortdhiver|magic-swirl|#3a5aa8|La connaissance avant tout|savoir, puissance, curiosité|Tu ramasses tous les livres et tu invoques des choses au salon. Mieux vaut prévenir les voisins.|S
+@ Le Voleur de Faillaise|robber-hand|#7a5a2a|Quelle cuillère ?|agilité, malice, cupidité|Tu as posé un seau sur la tête du marchand et vidé sa boutique. Tu ne regrettes rien.|L
+@ Le Compagnon du foyer|cheese-wheel|#a8702a|J'ai cent portions de fromage|générosité, collection, foyer|Tu devais sauver le monde. Tu as construit une maison, adopté deux enfants et tué un crabe.|K
+? hand-cart|Tu te réveilles dans une charrette, mains liées.
+- Hé, toi. Enfin réveillé
+- Je repère les gardes
+- Je mémorise les runes du fort
+- Mes liens sont déjà défaits
+- Quelqu'un a froid ? Prenez ma cape
+? spiked-dragon-head|Un dragon se pose sur la tour.
+- ENFIN !
+- Une flèche, depuis le buisson
+- Je prends des notes, puis feu
+- J'en profite pour visiter le trésor
+- Mes poules !
+? shouting|On t'enseigne un Cri.
+- FUS…
+- Je préfère chuchoter
+- J'ai lu l'étymologie
+- Pratique pour ouvrir les portes
+- Les enfants l'adorent
+? cave-entrance|Une ruine ancienne.
+- Par la porte principale
+- Dos au mur
+- Les inscriptions d'abord
+- Les urnes d'abord
+- On fera un détour, j'ai trop de choses
+? tavern-sign|À la taverne…
+- Bagarre aux poings, cent pièces d'or
+- Au fond, dans l'ombre
+- Je discute avec le mage de la cour
+- Je danse, près de vos poches
+- Je commande pour tout le monde
+# animal-crossing|Animal Crossing|Jeux vidéo|Quel habitant de l'île es-tu ?
+% fruit-tree|round|islands|#1a4a4a,#4ac8c0,#fffad0,#f0a83a|Fredoka|leaves|sur ton île|un voisin envahissant
+~ major 60 100 4 guitar none waves pop
+! fruit-tree 90 385 90 d
+@ Le Jardinier|watering-can|#3a9a4a|Les tulipes noires arrivent|patience, soin, constance|Tu arroses, tu croises, tu attends. Ton île est un tableau vivant, au millimètre.|M
+@ Le Collectionneur|bug-net|#3a7ac0|Il me manque UN poisson|curiosité, méthode, acharnement|Trois heures du matin, sous la pluie, une canne à la main. Le musée te doit tout.|S
+@ Le Décorateur|sofa|#c06a9a|Et si je déplaçais la rivière ?|créativité, goût, perfectionnisme|Tu refais la place pour la neuvième fois. Chaque caillou a une raison d'être là.|J
+@ Le Voisin en or|envelope|#c07c31|Je t'ai écrit une lettre !|gentillesse, attention, fidélité|Tu connais chaque anniversaire et tu parles à tous, chaque jour. Même au grognon.|K
+@ L'Homme d'affaires|coins-pile|#7a6a3a|Les navets sont à combien ?|flair, négociation, ambition|Tu achètes dimanche et tu vends jeudi. Ton prêt est remboursé, tu en veux un plus gros.|R
+? tent|Premier jour sur l'île déserte.
+- Je plante un arbre
+- C'est quoi, cet insecte ?
+- La tente serait mieux là
+- Bonjour ! Vous êtes qui ?
+- Combien, le terrain d'à côté ?
+? wasp-sting|Un nid de guêpes tombe de l'arbre.
+- J'aurais dû laisser cet arbre
+- Je l'attrape au filet
+- Il ferait une jolie lampe
+- Tu as un remède ? Merci !
+- Un nid ? Ça se vend 300
+? falling-star|Une pluie d'étoiles filantes.
+- J'éteins mes lanternes
+- Je les compte
+- Une fontaine céleste, pour la plage !
+- J'appelle tout le monde
+- Les fragments valent cher
+? moving|Un voisin veut partir.
+- Je lui offre une bouture
+- Je prends sa photo encadrée
+- Sa maison gâchait la vue
+- Reste !
+- La parcelle est libre
+? musical-notes|Le chanteur du samedi arrive.
+- J'écoute parmi les fleurs
+- Il me manque trois titres
+- J'ai préparé la scène
+- Je danse avec les voisins
+- Je lui propose un contrat
+# les-sims|Les Sims|Jeux vidéo|Quel joueur des Sims es-tu ?
+% diamonds|round|suburb|#0e3a2a,#2ab070,#e0f8ff,#6af03a|Fredoka|glow|dans ton quartier|la Faucheuse
+~ major 58 112 4 piano jazz none pop
+! diamonds 200 110 60 a
+@ L'Architecte|paint-roller|#3a8ac0|Le code triche, c'est légal|création, détail, vision|Tu passes six heures sur la maison et zéro sur les habitants. Le toit est parfait.|S
+@ Le Scénariste|drama-masks|#b83a8a|Et là, sa jumelle cachée revient|imagination, drame, humour|Trahisons, bébés, extraterrestres. Chaque quartier est ta série, saison 14.|J
+@ Le Chaos incarné|pool-dive|#c0421e|Oups, l'échelle a disparu|expérience, malice, curiosité|Une piscine, un sourire. Tu veux juste voir ce qui se passe. Un cimetière, voilà ce qui se passe.|L
+@ Le Parent modèle|family-house|#5a9a3a|Tout le monde a ses devoirs faits|soin, ambition, régularité|Tes Sims mangent équilibré et finissent génies. Tu devrais appliquer ça chez toi.|K
+? fire|La cuisine prend feu.
+- Mon plan de travail en marbre !
+- Quel rebondissement
+- J'enlève les portes
+- Détecteur, pompiers, tout le monde dehors
+? swimming|Tu construis une piscine.
+- À débordement, avec jungle
+- Pour une scène de rupture
+- Sans échelle
+- Avec bouée et maître nageur
+? love-letter|Un voisin charmant s'approche.
+- Sa tenue jure avec mon entrée
+- Il est marié. Parfait
+- Je le fais rester cinq jours
+- Est-ce qu'il a un emploi stable ?
+? aliens|Ton Sim est enlevé par des extraterrestres.
+- Je refais le toit
+- Il revient… enceint !
+- J'en voulais deux
+- Il a cours demain !
+? hourglass|La génération suivante ?
+- Une nouvelle maison
+- Un testament truqué
+- S'il y en a une
+- Tous diplômés
+# league-of-legends|League of Legends|Jeux vidéo|Quel rôle joues-tu dans la Faille ?
+% guarded-tower|hex|forest|#0a1a2a,#1a4a6a,#a0d8d0,#c8a04a|Cinzel|glow|dans la Faille|le Baron Nashor
+~ minor 45 104 4 cello taiko wind sword
+! guarded-tower 290 330 110 d
+@ Voie du haut|shield-bash|#7a4a3a|Je suis sur mon île|endurance, duel, autonomie|Un contre un, pendant vingt minutes, loin de tous. Puis tu descends et tu portes le monde.|F
+@ Jungle|paw-print|#2a7a4a|C'est toujours ma faute|vision, prise de risque, sang-froid|Tu surgis des buissons et tu fais basculer la partie. On t'accuse de tout, tu as l'habitude.|R
+@ Voie du milieu|crystal-wand|#5a3aa8|Regardez ça|éclat, vitesse, confiance|Au centre de la carte, au centre de l'attention. Tes coups d'éclat finissent en vidéo.|L
+@ Tireur|target-arrows|#b67d28|Protégez-moi, je porte|précision, calme, fragilité|Un souffle te renverse, mais laisse-toi trente minutes et rien ne tient debout.|M
+@ Soutien|heart-shield|#c05a8a|J'ai mis une balise|altruisme, lecture, courage|Tu te jettes devant les flèches et tu éclaires la carte. Personne ne gagne sans toi.|K
+? choice|Quelqu'un te prend ton rôle.
+- Je change. En râlant
+- Je m'adapte et je contre-attaque
+- Je verrouille mon champion préféré
+- Je demande poliment
+- Pas grave, je complète
+? dragon-head|Le dragon apparaît.
+- Je pousse ma voie
+- Il est à moi
+- J'arrive, avec un feu d'artifice
+- Je tape de loin
+- J'ai éclairé la zone il y a une minute
+? broken-shield|0-5 après dix minutes.
+- Je tiens la tour
+- Je tente un vol
+- Il a eu de la chance
+- Je récolte, tranquille
+- On va remonter, courage !
+? chat-bubble|Un allié t'insulte.
+- Muet
+- Évidemment, le jungler
+- Je lui réponds en jouant
+- Je respire
+- Je lui envoie un cœur
+? trophy|La victoire !
+- J'ai détruit trois tours seul
+- Mon vol de baron !
+- Vous avez vu mon quintuplé ?
+- Merci au soutien
+- Bravo à tous
+# mythologie-nordique|Mythologie nordique|Légendes|Quel dieu d'Asgard es-tu ?
+% thor-hammer|shield|fjord|#101a34,#2a4a7a,#c8e8d8,#e0b84a|Metamorphous|snow|à Asgard|un géant de glace
+~ minor 43 84 4 horn taiko wind thunder
+! raven 90 110 44 d; oak 0 0 0 d
+@ Odin|raven|#4a4a6a|Un œil contre la sagesse|savoir, sacrifice, ruse|Tu paies cher ce que tu veux comprendre. Deux corbeaux te racontent le monde chaque soir.|S
+@ Thor|thor-hammer|#b84a22|Où est mon marteau ?|force, appétit, protection|Tu tonnes, tu manges deux bœufs, tu défends les humains. Tu t'es aussi déguisé en mariée, une fois.|F
+@ Freyja|feline|#af7f1c|Mon char est tiré par des chats|amour, guerre, liberté|Déesse des cœurs et des batailles, tu choisis tes héros. Ton collier vaut toutes les disputes.|C
+@ Loki|snake|#2a7a4a|C'était une plaisanterie !|malice, intelligence, métamorphose|Tu crées les problèmes et les solutions, dans cet ordre. Sans toi, les dieux s'ennuieraient à mourir.|L
+@ Baldr|sun|#a2892f|Tout le monde pleurera pour moi|lumière, bonté, paix|Tu es aimé de tous, même des pierres. Méfie-toi juste du gui.|K
+? drinking|Un géant te défie à un concours.
+- Je connais la ruse, mais je joue
+- À boire ? Pauvre géant
+- J'y gagne ma liberté
+- J'ai triché avant qu'on commence
+- Je le félicite
+? beard|Un cadeau forgé par les nains.
+- Un anneau qui se multiplie
+- Un marteau au manche trop court
+- Un collier d'ambre
+- J'ai perdu un pari, voilà
+- Un navire, pour voyager
+? wolf-head|Un louveteau grandit beaucoup trop vite.
+- Je sais comment cela finira
+- Je lui lance un os. Un gros
+- Il aime mes chats ?
+- C'est mon fils
+- Je lui caresse la tête
+? rainbow-star|Sur le pont arc-en-ciel, tu…
+- Regardes les neuf mondes
+- Pars à la chasse aux géants
+- Descends chercher mes guerriers
+- Le repeins
+- Accueilles les voyageurs
+? burning-tree|Le Ragnarök approche.
+- J'ai tout lu, j'y vais quand même
+- Je m'occupe du serpent
+- Je me battrai jusqu'au soir
+- J'ai choisi l'autre camp. Oups
+- Je reviendrai, après
+# monstres-de-legende|Monstres de légende|Légendes|Quel monstre classique es-tu ?
+% vampire-dracula|round|manor|#0e0a18,#3a2a4a,#c0a8d0,#d45159|New Rocker|fog|au château|Van Helsing
+~ harmmin 45 84 3 choir none wind monster
+! bat 100 110 50 d; bat 300 160 34 d
+@ Dracula|vampire-dracula|#8a1a2a|Entrez librement|élégance, solitude, pouvoir|Une cape, des manières, cinq siècles d'insomnie. Ton charme est redoutable et tu ne bois jamais de vin.|R
+@ La Créature de Frankenstein|frankenstein-creature|#4a7a4a|Ami ?|sensibilité, force, incompréhension|On te voit de loin et on te juge trop vite. Tu as lu Milton et tu voulais juste une fleur.|K
+@ Le Loup-garou|werewolf|#7a5a3a|Pas ce soir, c'est la pleine lune|instinct, loyauté, double vie|Vingt-sept jours de politesse, un de folie. Tu préviens toujours tes amis avant.|F
+@ La Momie|mummy-head|#a8843a|Qui a ouvert ma porte ?|patience, dignité, rancune|Trois mille ans de sieste, et te voilà de mauvaise humeur. Tu es très attachée à tes affaires.|M
+@ Le Fantôme|ghost|#5a7a9a|Bouh. Pardon|humour, nostalgie, légèreté|Tu déplaces les clés et tu souffles les bougies. Tu fais peur sans le vouloir et tu ris de tout.|J
+? spooky-house|Des visiteurs entrent chez toi.
+- Je leur fais visiter les caves
+- Je me cache, ils vont crier
+- J'ai enterré quelque chose, là
+- Ils ont marché sur ma tombe
+- Je claque une porte ou deux
+? full-moon|Pleine lune. Tu…
+- Contemples la vallée
+- Cueilles des fleurs
+- Rentres vite !
+- Dors
+- Traverses le jardin
+? mirror-mirror|Devant le miroir.
+- Il n'y a personne
+- Je détourne les yeux
+- Il faut que je me rase
+- Un bout de bandage dépasse
+- On voit le papier peint
+? pitchfork|Les villageois arrivent avec des fourches.
+- Je m'envole
+- Pourquoi me détestent-ils ?
+- Je grogne, ils partent
+- J'ai survécu à des empires
+- Ils me passent à travers
+? broken-heart|Ce que tu cherches vraiment ?
+- Quelqu'un pour l'éternité
+- Un ami
+- Un endroit où hurler
+- Du respect, et du calme
+- Qu'on se souvienne de moi

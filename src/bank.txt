@@ -1,0 +1,96 @@
+night-sleep|Première nuit {L}. Impossible de dormir.
+Je fais une ronde, au cas où|J'en profite pour écouter aux portes|J'ouvre un livre|Je vais voir si les autres vont bien|Je sors faire un tour|Je fais des pompes|Je regarde la nuit, sans bouger|Je prépare un festin de minuit
+suitcase|Tu arrives {L} avec un seul bagage. Dedans ?
+De quoi défendre quelqu'un|De quoi négocier|Des livres et des notes|Une photo de ceux que j'aime|Presque rien, c'est plus léger|Du matériel solide|Un carnet que je ne montre à personne|Un instrument de musique et des bonbons
+party-popper|Une fête s'organise {L}. On te trouve…
+Au centre, je lance le mouvement|Près des gens utiles à connaître|En pleine discussion sérieuse|Avec celui que personne n'invite à danser|Dehors, avec la bande la plus drôle|À porter les tables|Dans un coin tranquille|Au micro
+key|On te confie une clé {L}. Que fais-tu ?
+Je cherche la porte la plus dangereuse|J'en fais un double|Je note chaque serrure|Je la rends à celui qui l'a perdue|J'essaie toutes les portes|Je la garde sous bonne garde|Je n'en parle à personne|Je la porte en collier
+conversation|Une rumeur circule {L} à ton sujet.
+Je démens devant tout le monde|Je la laisse courir, elle m'arrange|Je cherche d'où elle vient|Ça me blesse un peu|Je l'exagère encore|Je m'en moque, je travaille|Je souris sans répondre|J'en fais une chanson
+crown|On cherche un chef {L}. Et toi ?
+Je me lève|Je pousse mon candidat|Je demande un programme|Je propose qu'on décide ensemble|Pas moi, j'ai piscine|S'il faut le faire, je le ferai bien|J'observe qui en veut trop|Je dessine l'affiche
+magic-swirl|Tu peux changer une seule chose {L}.
+Que plus personne n'ait peur|Que je décide|Que tout le monde ait accès au savoir|Qu'on se parle mieux|Moins de règles|Que chacun fasse sa part|Un peu plus de silence|Plus de couleurs
+raining|Il pleut depuis une semaine {L}.
+Je sors quand même|J'avance mes pions en douce|Je termine enfin ma grande étude|Je prépare quelque chose de chaud pour tous|Je saute dans les flaques|Je répare le toit|J'écoute la pluie|J'organise un spectacle
+person|Un nouveau venu a l'air perdu {L}.
+Je le prends sous mon aile|Je découvre ce qu'il sait faire|Je lui fais une visite commentée|Je lui demande s'il a mangé|Je l'entraîne dans une bêtise|Je lui explique les règles, une fois|Je le laisse venir à moi|Je le fais rire
+envelope|Tu laisses un message {L}, pour ceux d'après.
+« N'ayez pas peur. »|« Lisez entre les lignes. »|« Vérifiez toujours. »|« Prenez soin les uns des autres. »|« Sortez, il fait beau. »|« Tenez bon. »|« … »|Un dessin idiot
+sun|On te donne une journée libre {L}.
+Un défi, n'importe lequel|Un rendez-vous discret et profitable|La bibliothèque|Du temps avec mes proches|Je pars sans plan|Entraînement|Du calme, enfin|Je fabrique quelque chose d'inutile et de beau
+treasure-map|Quel endroit préfères-tu {L} ?
+Celui d'où l'on part à l'aventure|Celui où se prennent les décisions|Celui où l'on garde les archives|Celui où l'on mange ensemble|Celui d'où l'on voit l'horizon|Celui où l'on s'entraîne|Celui que personne ne connaît|Celui où l'on chante
+crossed-swords|{M} te barre la route.
+J'avance|Je lui propose un marché|J'ai étudié son point faible|J'essaie de comprendre sa colère|Je file entre ses jambes|Je frappe le premier|J'attends qu'{il} se fatigue|Je lui fais une grimace
+shaking-hands|{M} propose de t'épargner si tu trahis un ami.
+Jamais|J'accepte, et je {le} trompe|Je cherche la faille dans l'offre|Plutôt mourir que lui faire ça|Je ris et je saute par la fenêtre|Non. Et je serre les poings|Je me tais, et je préviens mon ami|Je demande si c'est sérieux
+broken-shield|{M} semble avoir gagné. Que te reste-t-il ?
+Mon courage|Un dernier atout dans la manche|Ce que j'ai appris|Mes amis|L'envie de m'échapper|Ma volonté|Ma patience|Mon rire
+hearts|{M} est à terre, sans défense.
+Je lui tends la main, l'autre sur mon arme|{Il} me sera plus utile en liberté|Je lui pose toutes mes questions|Je soigne ses blessures|Je suis déjà loin|À la justice de décider|Je {le} regarde longtemps|Je lui dessine une moustache
+eye-target|{M} connaît ton nom. Ta réaction ?
+Tant mieux, moi aussi je connais le sien|Qui le lui a donné ?|Que sait-{il} d'autre ?|Pourvu qu'{il} laisse ma famille tranquille|Lequel ? J'en ai trois|Qu'{il} vienne|Je disparais quelque temps|{Il} le prononce bien, au moins ?
+heart-inside|{M} avait un bon fond, autrefois. Tu y crois ?
+Oui, et je vais le lui rappeler|C'est un levier intéressant|Il me faut des preuves|Oui, tout le monde a une histoire|On verra bien|Ses actes seuls comptent|Je l'ai vu dans ses yeux|Il lui manque juste un bon gâteau
+quill-ink|{M} t'écrit une lettre.
+Je réponds en personne|Je la garde, elle vaudra cher|J'analyse l'écriture|Je sens de la tristesse, là-dedans|J'en fais un avion en papier|Je la déchire|Je la relis, tard|Je corrige les fautes en rouge
+lantern-flame|Un inconnu te demande de l'aide, la nuit.
+J'y vais|Que m'offre-t-il ?|Je lui demande des détails|Bien sûr, entre|Pourquoi pas, ça m'occupera|J'y vais, avec de quoi me défendre|Je l'observe d'abord|Seulement s'il aime les blagues
+angry-eyes|On te vexe devant tout le monde.
+Je réponds en face|Je m'en souviendrai|Je démonte l'argument|J'ai mal, je n'en montre rien|Je hausse les épaules|Je le défie|Je me tais, et ça pèse|Je me moque encore mieux de moi
+thumb-up|Quel compliment te touche le plus ?
+« Tu m'as donné du courage »|« Je ne t'avais pas vu venir »|« Tu avais raison »|« Tu es là quand il faut »|« On ne s'ennuie jamais avec toi »|« On peut compter sur toi »|« Tu m'as compris sans un mot »|« Tu m'as fait pleurer de rire »
+thumb-down|Et quel reproche t'agace ?
+« Tu fonces trop »|« Tu calcules tout »|« Tu as toujours raison, hein ? »|« Tu donnes trop »|« Tu n'es jamais là »|« Quelle tête de mule »|« On ne sait jamais ce que tu penses »|« Sois un peu sérieux »
+coins-pile|Tu gagnes une grosse somme.
+Je finance une grande cause|J'investis|Je paie des études, à moi ou à d'autres|Je gâte ceux que j'aime|Je prends un aller simple|Je rembourse et je mets de côté|Je n'en parle pas|Une fête immense
+three-friends|Ton pire défaut au travail en équipe ?
+Je prends trop de place|Je ne dis pas tout|Je corrige tout le monde|Je fais le travail des autres|Je disparais|J'exige trop|Je parle trop peu|Je déconcentre tout le monde
+crossroad|Il faut choisir un chemin.
+Le plus direct|Le plus avantageux|Celui de la carte|Celui où l'on reste ensemble|Celui que personne n'a pris|Le plus raide|Le plus calme|Le plus joli
+screaming|Ton rapport à la peur ?
+Elle me pousse|Je m'en sers chez les autres|Je l'étudie|J'ai surtout peur pour les autres|Je cours plus vite qu'elle|Je l'écrase|Je m'assois à côté d'elle|Je lui donne un nom ridicule
+fire|Quel objet sauves-tu d'un incendie ?
+Aucun, je sors les gens|Mes documents importants|Mes livres|L'album de famille|Mes chaussures de marche|Mes outils|Une lettre jamais envoyée|Ma guitare
+padlock|Tu dois garder un lourd secret.
+Je le garde, sauf si quelqu'un est en danger|Un secret, c'est une monnaie|Je le vérifie d'abord|Il me pèse, mais je tiens|Euh, quel secret ?|Il mourra avec moi|J'en ai déjà cent|J'en fais un sketch codé
+duel|Deux amis se disputent.
+Je m'interpose|Je les réconcilie à ma façon, sans qu'ils le voient|Je rétablis les faits|J'écoute l'un, puis l'autre|Je propose une balade|Je les force à s'expliquer|J'attends que ça passe|Je les fais rire
+sunrise|Le matin, tu es plutôt…
+Debout avant le réveil|Déjà en train de prévoir ma journée|Déjà dans les nouvelles|En train de préparer le petit-déjeuner de tous|Jamais au même endroit|Sous une douche froide|En silence jusqu'à dix heures|En train de chanter
+diamonds|Ton plus grand luxe ?
+Vivre sans regret|Avoir le choix|Comprendre|Avoir du monde autour de moi|Partir quand je veux|Dormir l'esprit tranquille, travail fini|Le silence|Rire jusqu'aux larmes
+broken-heart|Tu as échoué. Et maintenant ?
+J'y retourne|Je change de tactique|J'analyse l'erreur|Je m'excuse auprès de ceux que j'ai déçus|Je passe à autre chose|Je m'entraîne deux fois plus|Je m'isole un moment|Je le raconte, c'est drôle
+sparkles|On te propose un pouvoir. Lequel ?
+Être invincible pour protéger|Convaincre n'importe qui|Tout savoir|Guérir|Voler|Une force immense|Devenir invisible|Donner vie aux dessins
+lightning-tree|Qu'est-ce qui te met vraiment en colère ?
+La lâcheté|La bêtise qui se croit maligne|Le mensonge|La cruauté|Les cages|La paresse|Le bruit|Les gens qui gâchent la fête
+round-table|Dans un groupe, tu es…
+Celui ou celle qui ouvre la marche|Le cerveau discret|L'encyclopédie|Le ciment|Le courant d'air|Le pilier|L'œil|L'ambiance
+closed-doors|Une porte est marquée « interdit ».
+Quelqu'un est peut-être coincé derrière|Donc ce qu'il y a derrière a de la valeur|Interdit par qui, et pourquoi ?|Je respecte, quelqu'un a ses raisons|J'y suis déjà|Une règle est une règle|Je colle l'oreille|J'ajoute « sauf aux licornes »
+yin-yang|Comment prends-tu tes décisions ?
+Avec mes tripes|En pesant ce que j'y gagne|Avec une liste|En pensant à ceux que ça touche|À la dernière seconde|Selon mes principes|La nuit, au calme|À pile ou face, pour rire
+present|Ton cadeau idéal à recevoir ?
+Une aventure|Une faveur|Un livre rare|Une lettre|Un billet sans destination|Un bon outil|Un moment de calme|Une surprise complètement idiote
+megaphone|On te demande un discours, là, tout de suite.
+J'y vais, debout sur la table|Je dis ce qu'ils veulent entendre|Je fais trois points|Je remercie chacun par son prénom|J'improvise n'importe quoi|Deux phrases, droit au but|Je décline d'un signe de tête|Je le chante
+spyglass|Que fais-tu quand personne ne regarde ?
+La même chose que d'habitude|Je prépare la suite|Je lis|Je prends des nouvelles des autres|Je pars marcher|Je m'entraîne encore|Je suis enfin moi|Je danse
+rolling-dices|Tu perds un pari.
+Je paie, la tête haute|Je renégocie|Je recalcule les probabilités|Pas grave, il avait l'air content|Quitte ou double !|Une dette est une dette|Je paie sans un mot|J'exige que le gage soit ridicule
+paw-print|Quel animal choisis-tu comme compagnon ?
+Un cheval fougueux|Un renard|Une chouette|Un vieux chien|Un oiseau migrateur|Un ours|Un chat noir|Un singe farceur
+horizon-road|Quelqu'un que tu aimes s'en va loin.
+Je lui dis : fonce|Je garde le contact, on ne sait jamais|Je lui prépare un dossier complet|Je pleure, puis je l'aide à faire ses valises|Je pars aussi !|Je lui serre la main très fort|Je regarde le train disparaître|Je cache des mots drôles dans ses affaires
+trophy|À quoi reconnaît-on une vie réussie ?
+On a osé|On a laissé une empreinte|On a compris quelque chose|On a aimé, vraiment|On n'a rien gardé pour plus tard|On a tenu parole|On est en paix|On a beaucoup ri
+maze|Une énigme te résiste depuis des heures.
+Je force la serrure|Quelqu'un doit connaître la réponse. Je le trouve|Je ne dormirai pas avant|On cherche ensemble ?|Je laisse tomber, il fait beau|Je continue, méthodiquement|La réponse viendra toute seule|J'invente ma propre réponse
+knife-fork|Ta place à table ?
+En bout, pour me lever facilement|Face à la porte|À côté de la personne la plus intéressante|Là où je peux servir|N'importe où, je bouge|Toujours la même|Dans l'angle|Là où l'on rit
+hourglass|Si tu étais un moment de la journée ?
+Le lever du soleil|L'heure où tout se négocie|Le matin clair|Le dîner|L'après-midi sans cours|Midi pile|La nuit profonde|Le début de la fête

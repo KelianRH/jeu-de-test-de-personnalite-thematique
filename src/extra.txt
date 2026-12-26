@@ -1,0 +1,51 @@
+harry-potter|CRSK|à Poudlard|Voldemort
+seigneur-des-anneaux|MFJC|en Terre du Milieu|Sauron
+pirates-des-caraibes|LCKR|à bord du Black Pearl|Davy Jones
+star-wars|SRLF|dans la galaxie|un seigneur Sith
+game-of-thrones|FRCK|à Westeros|le Roi de la Nuit
+narnia|CSMK|à Narnia|la Sorcière blanche
+the-witcher|MLSF|sur le Continent|une goule affamée
+percy-jackson|CSFL|à la Colonie des sang-mêlé|un titan
+hunger-games|RSKC|dans l'arène|le président Snow
+divergente|CSKJF|à Chicago|un chef des Érudits
+dune|CRFM|sur Arrakis|le baron Harkonnen
+avatar-pandora|SMFL|sur Pandora|le colonel Quaritch
+matrix|SFCM|dans la Matrice|l'agent Smith
+star-trek|CSFR|à bord de l'Enterprise|un Borg
+retour-vers-le-futur|FJCS|à Hill Valley|Biff
+jurassic-park|FRKM|sur l'île|le braconnier du parc
+avengers|JCFR|à la tour des Avengers|Thanos
+justice-league|RKCJ|au quartier général de la Ligue|Darkseid
+x-men|FMKR|à l'école des mutants|une Sentinelle
+gardiens-de-la-galaxie|LFSK|sur le vaisseau|Thanos
+indiana-jones|CFSJ|au fond d'un temple maudit|un rival sans scrupules
+james-bond|CFSR|au MI6|le numéro 1 du Spectre
+sherlock-holmes|SKLR|à Baker Street|un maître chanteur
+stranger-things|MJFK|à Hawkins|le Démogorgon
+the-walking-dead|CLFR|derrière les barricades|Negan
+peaky-blinders|RCML|à Birmingham|un gang rival
+casa-de-papel|SCRJ|dans la Maison de la monnaie|l'inspectrice
+friends|CFJKLS|à Central Perk|un voisin furieux
+kaamelott|CMFJ|à Kaamelott|le chef des Burgondes
+vikings|SCJR|au village|un roi ennemi
+trois-mousquetaires|CMFR|au Louvre|Milady
+naruto|KFMC|au village caché|un ninja déserteur
+one-piece|LFRK|sur le bateau|un amiral de la Marine
+dragon-ball|FSKJ|sur une planète inconnue|Freezer
+pokemon|CMKL|dans les hautes herbes|la Team Rocket
+maitre-de-lair|KFCL|au temple de l'Air|le Seigneur du Feu
+demon-slayer|KJMF|sur la montagne|le démon originel
+attaque-des-titans|CKRF|derrière les murs|un titan colossal
+heroines-disney|CJSL|au royaume|une marâtre jalouse
+vice-versa|JKFSR|au quartier cérébral|le clown des cauchemars
+roi-lion|CFJM|sur la Terre des Lions|Scar
+shrek|FJCL|dans le marais|Lord Farquaad
+asterix|RFSJ|au village gaulois|Jules César
+ghibli|JKFL|dans la forêt des esprits|un esprit en colère
+zelda|CKFL|à Hyrule|Ganon
+super-mario|CKJF|au Royaume Champignon|un Goomba géant
+minecraft|JFLS|dans ton monde|un Creeper
+assassins-creed|LKFJ|sur les toits de la ville|un Templier
+world-of-warcraft|FSKR|en Azeroth|le Roi-Liche
+mythologie-grecque|CSMJ|sur l'Olympe|un Titan enchaîné
+egypte-des-dieux|MLCK|au bord du Nil|le serpent Apophis

@@ -1,0 +1,501 @@
+# harry-potter|Harry Potter|Fantasy|Dans quelle maison de Poudlard es-tu ?
+% wizard-staff|shield|castle|#1a1330,#3d2f6b,#e0a45c,#f2c14e|Almendra|sparks
+~ minor 57 84 3 bell none wind magic
+! owl 310 110 58 d; flying-broom 0 0 0 d
+@ Gryffondor|lion|#a3202c|Le courage avant tout|courage, panache, loyauté|Tu fonces quand les autres hésitent. Tes proches savent que tu prendras leur défense, même contre plus fort que toi. Ton défaut : réfléchir après coup.
+@ Serpentard|snake|#1f6b45|La fin vaut le chemin|ambition, ruse, sang-froid|Tu sais ce que tu veux et tu as trois plans pour l'obtenir. On te croit froid ; en réalité, tu choisis très soigneusement ceux que tu protèges.
+@ Serdaigle|raven|#2b4c9b|L'esprit est un trésor|curiosité, esprit, originalité|Une question sans réponse t'empêche de dormir. Tu vois des liens que personne ne remarque et tu assumes parfaitement ton grain de folie.
+@ Poufsouffle|badger|#ad7c10|Présent, toujours|patience, justice, bonté|Tu fais ce que tu dis, sans chercher les applaudissements. Autour de toi, chacun trouve sa place. Te sous-estimer est une erreur classique.
+? magic-hat|On pose le vieux chapeau sur ta tête. Tu penses quoi ?
+- « Vas-y, je suis prêt à tout. »
+- « Fais le bon choix, on y gagnera tous les deux. »
+- « Comment est-ce que tu fonctionnes, au juste ? »
+- « J'espère qu'on sera bien, tous ensemble. »
+? potion-ball|En cours de potions, ton chaudron se met à trembler.
+- Je le renverse avant que ça touche quelqu'un
+- Je l'échange discrètement avec celui du voisin
+- Je note la réaction, c'est fascinant
+- Je préviens tout le monde et j'aide à évacuer
+? secret-door|Tu découvres un passage secret derrière une tapisserie.
+- J'y entre tout de suite, baguette levée
+- Je le garde pour moi, ça servira un jour
+- Je cherche son histoire à la bibliothèque
+- Je reviens avec mes amis et des gâteaux
+? broom|Ton rôle rêvé dans un match de balai volant ?
+- Celui qui plonge pour la balle décisive
+- Capitaine : la stratégie, c'est moi
+- Commentateur, avec des statistiques
+- Gardien, l'équipe compte sur moi
+? mirror-mirror|Un miroir montre ton désir le plus cher. Tu y vois…
+- Moi, acclamé après un exploit
+- Moi, au sommet, là où je l'ai décidé
+- Une bibliothèque sans fin
+- Tous ceux que j'aime, réunis
+? spectre|Un spectre glacial surgit dans le couloir.
+- Je lui fais face, tant pis pour la suite
+- Je négocie : il veut sûrement quelque chose
+- Je me rappelle le sort exact, page 394
+- Je me place devant les plus jeunes
+# seigneur-des-anneaux|Le Seigneur des anneaux|Fantasy|À quel peuple de la Terre du Milieu appartiens-tu ?
+% ring|round|mountains|#16241f,#4d7268,#f0d9a0,#e2b13c|Uncial Antiqua|leaves
+~ dorian 50 76 4 flute march wind sword
+! elven-castle 285 262 120 1; cloaked-figure-on-horseback 105 380 74 d
+@ Elfe|woman-elf-face|#3f7f73|Voir loin, marcher léger|grâce, mémoire, lucidité|Tu perçois ce que les autres ratent : un ton de voix, une lumière, un mensonge. Tu prends ton temps, car tu sais que les belles choses en demandent.
+@ Nain|dwarf-face|#9a4a24|Solide comme la roche|loyauté, travail, franchise|Tu dis les choses en face et tu finis ce que tu commences. Une amitié avec toi est gravée dans la pierre. Tes rancunes aussi, d'ailleurs.
+@ Hobbit|hobbit-door|#5c8a2e|Les petits pas mènent loin|joie, humilité, ténacité|Un bon repas, des amis, un jardin : tu sais ce qui compte. Et quand tout s'écroule, c'est toi qui continues d'avancer sans faire de discours.
+@ Rôdeur|bowman|#4a5a78|Tous ceux qui errent ne sont pas perdus|honneur, endurance, humilité|Tu portes des responsabilités dont tu ne parles pas. Tu connais les chemins difficiles et l'on te suit parce que tu marches devant.
+? journey|Un long voyage t'attend. Que mets-tu en premier dans ton sac ?
+- Une cape légère et une carte des étoiles
+- Ma hache, et la pierre pour l'aiguiser
+- À manger. Et de quoi remanger après
+- Une corde, un briquet, une épée usée
+? campfire|Le soir, autour du feu, c'est toi qui…
+- Chantes une très vieille histoire
+- Racontes tes exploits, un peu gonflés
+- Surveilles la marmite
+- Montes la garde un peu à l'écart
+? cave-entrance|La route est coupée. Il reste un passage sous la montagne.
+- Je préfère le ciel : passons par le col
+- Enfin ! On va bien s'amuser là-dessous
+- Je n'aime pas ça, mais je vous suis
+- J'y vais, et je passe le premier
+? ring|On te confie un objet d'un pouvoir immense.
+- Je le refuse : je sais ce qu'il ferait de moi
+- Je cherche comment il a été forgé
+- Je le garde en poche, jusqu'au bout
+- Je protège celui qui le porte
+? shaking-hands|Un inconnu d'un peuple rival rejoint ton groupe.
+- Je l'observe longtemps en silence
+- Je le provoque, puis on devient inséparables
+- Je lui propose un deuxième petit déjeuner
+- Je le juge sur ses actes, pas son sang
+? sunrise|La guerre est finie. Et maintenant ?
+- Je prends la mer vers l'ouest
+- Je reconstruis, en plus grand, en pierre
+- Je rentre chez moi planter des fleurs
+- J'assume la charge que je fuyais
+# pirates-des-caraibes|Pirates des Caraïbes|Aventure|Quel pirate es-tu ?
+% pirate-skull|round|sea|#0b2230,#1f5a6b,#f0b56a,#e9c46a|Pirata One|sparks
+~ minor 50 112 3 fiddle jig waves sword
+! galleon 215 265 190 d; seagull 80 110 34 d; seagull 320 70 24 d
+@ Jack Sparrow|compass|#a3472a|L'horizon m'appelle|liberté, improvisation, charme|Tu n'as pas de plan, et c'est justement ton plan. Tu retombes toujours sur tes pieds en laissant les autres se demander si tu l'avais prévu.
+@ Will Turner|crossed-swords|#3b6a8c|Pour ceux que j'aime|droiture, adresse, dévouement|Tu tiens parole, même quand elle te coûte. Discret et adroit, tu deviens redoutable dès qu'on touche à tes proches.
+@ Elizabeth Swann|pirate-hat|#8a2f5a|Choisir son propre cap|audace, éloquence, indépendance|On t'avait dessiné une vie toute tracée ; tu l'as jetée par-dessus bord. Tu sais parler aux foules et tenir tête à n'importe qui.
+@ Barbossa|monkey|#6b5a1e|Le code ? Plutôt des conseils|expérience, autorité, malice|Tu as tout vu, tout négocié, tout survécu. Tu apprécies le pouvoir, les bonnes manières et les pommes bien vertes.
+? treasure-map|Tu trouves une carte au trésor déchirée en deux.
+- Je pars avec ma moitié, le vent fera le reste
+- Je cherche l'autre propriétaire pour partager
+- Je convaincs tout un équipage de me suivre
+- J'attends que l'autre trouve, puis je m'invite
+? jug|Une taverne, minuit, une bagarre éclate.
+- Je traverse la mêlée sans lâcher mon verre
+- Je sépare tout le monde
+- Je monte sur une table et je prends les choses en main
+- C'est moi qui l'ai lancée, pour vider les coffres
+? kraken-tentacle|Un monstre marin s'enroule autour du navire.
+- Je prends la chaloupe… puis je fais demi-tour
+- Je plonge avec une lame entre les dents
+- « Aux canons ! » et on m'obéit
+- J'offre le navire d'à côté en échange
+? scroll-unfurled|Ta relation avec les règles ?
+- Quelles règles ?
+- Je les respecte si elles sont justes
+- Je les réécris
+- Je les cite quand elles m'arrangent
+? open-treasure-chest|Le coffre est maudit. L'or brille.
+- J'en prends une seule pièce, au cas où
+- Je rends tout pour lever la malédiction
+- Je m'en sers comme monnaie d'échange
+- Trop tard, je l'ai déjà dépensé
+? ship-wheel|Ton navire s'appelle…
+- Le Hasard Heureux
+- La Promesse
+- L'Insoumise
+- La Dernière Offre
+# star-wars|Star Wars|Science-fiction|Quel est ton camp dans la galaxie ?
+% light-sabers|hex|space|#070b1c,#1b2a5c,#8fb4ff,#ffd84a|Syncopate|stars
+~ lydian 48 96 4 brass march space laser
+! ringed-planet 285 150 150 a; spaceship 120 260 84 l; light-fighter 70 90 40 l
+@ Jedi|energy-sword|#2f7fd0|Calme dans la tempête|sagesse, maîtrise, compassion|Tu respires avant de répondre. Tu crois qu'on peut vaincre sans écraser, et ton calme rassure. Attention à ne pas tout garder pour toi.
+@ Sith|hood|#b01624|La passion est ma force|intensité, volonté, ambition|Tu ne fais rien à moitié. Tes émotions sont un moteur et tu refuses qu'on te dicte tes limites. Le pouvoir t'attire, l'injustice t'enflamme.
+@ Contrebandier|blaster|#b0702a|Ne me parlez pas des probabilités|débrouille, humour, instinct|Tu prétends ne penser qu'à toi, mais tu reviens toujours au dernier moment pour sauver tes amis. Ton vaisseau, c'est ta maison.
+@ Mandalorien|visored-helm|#5b6b74|Une parole, une armure|honneur, discipline, protection|Peu de mots, beaucoup d'actes. Tu suis ton code et tu veilles sur ta famille, celle que tu as choisie.
+? desert|Tu grandis sur une planète perdue. Tu rêves de…
+- Comprendre ce qui me relie au monde
+- Régner sur plus que du sable
+- Un vaisseau rapide et zéro patron
+- Mériter ma place dans un clan
+? conversation|On t'insulte dans une cantina.
+- Je souris et je m'éloigne
+- La température de la pièce chute d'un coup
+- Je plaisante, la main sous la table
+- Je me lève. Ça suffit en général
+? vintage-robot|Ton droïde idéal ?
+- Un petit futé qui a de l'humour
+- Un modèle d'interrogatoire
+- Un râleur capable de tout réparer
+- Je n'aime pas trop les droïdes
+? breaking-chain|Un ami a rejoint l'ennemi.
+- Je crois encore en lui
+- Il a eu raison de chercher plus grand
+- Je vais le chercher, on discutera à bord
+- Il a rompu son serment, je l'affronte
+? emerald|Tu choisis ton arme.
+- Une lame bleue, pour défendre
+- Une lame rouge, pour vaincre
+- Un bon blaster à la hanche
+- Tout ce que mon armure peut porter
+? star-formation|Quel moment te ressemble ?
+- Méditer face à deux soleils couchants
+- Une salle du trône, un orage dehors
+- Sauter en hyperespace d'extrême justesse
+- Partager une soupe avec un petit être vert
+# game-of-thrones|Game of Thrones|Fantasy|À quelle grande maison appartiens-tu ?
+% stone-throne|shield|snow|#141a24,#4d5f77,#dfe6ee,#c9a24b|Cinzel|snow
+~ minor 48 72 3 cello taiko wind sword
+! dragon-head 90 130 80 d; raven 200 70 32 d
+@ Stark|direwolf|#5d6f80|L'hiver ne me surprend pas|honneur, famille, résistance|Tu es droit jusqu'à l'entêtement. Le froid, les épreuves, la solitude : tu encaisses. Ta meute passe avant tout le reste.
+@ Lannister|lion|#a81e2a|Je règle toujours mes comptes|intelligence, fierté, influence|Tu lis les gens comme un livre et tu connais la valeur de chaque mot. Ton humour cache mal à quel point tu tiens aux tiens.
+@ Targaryen|spiked-dragon-head|#7a1f3d|Née du feu|vision, charisme, démesure|Tu vois un monde qui n'existe pas encore et tu entraînes les autres vers lui. Ta grandeur et ta colère viennent du même feu.
+@ Tyrell|rose|#3f7d3a|Grandir avec grâce|finesse, générosité, patience|Tu avances en souriant et tu gagnes sans tirer l'épée. On vient te voir pour un conseil, on repart en étant ton allié.
+? throne-king|Le trône est vide. Que fais-tu ?
+- Je retourne chez moi, là où on a besoin de moi
+- Je place quelqu'un dessus et je gouverne derrière
+- Il est à moi, il l'a toujours été
+- J'organise un grand banquet et j'observe
+? banknote|On te trahit.
+- La justice, de ma propre main
+- J'attends. Un dîner. Un sourire. L'addition
+- Le feu
+- Mille petites rumeurs suffisent
+? wolf-head|Ton animal de compagnie ?
+- Un loup, fidèle et silencieux
+- Un chat bien nourri
+- Quelque chose avec des ailes et des flammes
+- Un faucon sur le poing, au jardin
+? stone-wall|Des menaces approchent du Nord.
+- Je monte sur le Mur
+- J'envoie de l'or et des hommes
+- Je survole le problème
+- J'envoie du blé : on se bat mieux nourri
+? wine-glass|Un banquet interminable. On te trouve…
+- Dehors, avec les chevaux
+- Au vin, avec une remarque piquante
+- Au centre, on m'écoute parler
+- De table en table, je connais tout le monde
+? heraldic-sun|Qu'est-ce qu'on dira de toi dans mille ans ?
+- « Une personne juste »
+- « On n'a jamais su tout ce qui se tramait »
+- « Plus rien n'a été pareil »
+- « Son pays n'a jamais été aussi beau »
+# narnia|Narnia|Fantasy|Quel enfant de Narnia es-tu ?
+% lion|shield|snow|#13303a,#3f7e8e,#eaf4f2,#e8b84a|Berkshire Swash|snow
+~ major 55 88 3 harp none wind magic
+! street-light 130 300 130 d; pine-tree 330 300 150 d; pine-tree 40 330 110 d
+@ Peter|sword-hilt|#a8322d|Je passe devant|responsabilité, courage, noblesse|Tu te sens responsable de tout le monde, parfois trop. Quand ça tourne mal, les regards se tournent vers toi, et tu réponds présent.
+@ Susan|bow-arrow|#4b7a3c|La raison a du bon|prudence, douceur, précision|Tu vois les risques avant les autres et tu vises juste. Ta logique agace parfois, puis elle sauve tout le monde.
+@ Edmund|crown|#3d5a8f|J'ai appris de mes erreurs|lucidité, justice, repentir|Tu connais tes propres ombres, ce qui te rend juste avec les autres. Tu flaires les mensonges, car tu as déjà cru les plus beaux.
+@ Lucy|health-potion|#c96f2c|Je l'ai vu, je vous assure|foi, joie, bonté|Tu crois ce que tu vois avec le cœur, même si personne ne te suit. Ta confiance ouvre des portes, au sens propre.
+? doorway|Au fond d'une armoire, tu sens de la neige.
+- Je vérifie que c'est sûr avant d'appeler les autres
+- Une armoire n'a pas de fond glacé, voyons
+- J'y vais seul, je verrai bien
+- J'y cours les bras ouverts
+? candy-canes|Une reine t'offre une friandise dans son traîneau.
+- Non merci. Que voulez-vous ?
+- On n'accepte rien des inconnus
+- J'accepte. Encore une ?
+- J'en demande pour mon ami le faune
+? lion|Un lion immense te regarde.
+- Je m'agenouille
+- Je recule doucement
+- Je baisse les yeux, il sait déjà
+- J'enfouis mes mains dans sa crinière
+? shaking-hands|Ton frère ment à tout le monde.
+- Je le confronte devant tous
+- Je tente de raisonner chacun
+- Je sais trop bien pourquoi il le fait
+- Je lui pardonne d'avance
+? present|Un cadeau t'attend sous la neige.
+- Une épée et un bouclier
+- Un arc et un cor
+- Rien pour moi. Je l'ai peut-être cherché
+- Une fiole qui guérit
+? medieval-gate|Tu règnes. Ta première décision ?
+- Former ceux qui défendront le pays
+- Accueillir les ambassadeurs
+- Créer un tribunal équitable
+- Une fête avec tous les animaux
+# the-witcher|The Witcher|Fantasy|De quelle école de sorceleurs viens-tu ?
+% wolf-head|round|swamp|#1b1d1a,#4c5a4a,#d9c9a0,#d46c65|Metamorphous|fog
+~ phrygian 50 92 4 fiddle tribal wind sword
+! full-moon 0 0 0 l; mounted-knight 130 370 90 d; castle-ruins 290 270 130 1
+@ École du Loup|wolf-howl|#6b7480|Le métier, rien que le métier|équilibre, ironie, conscience|Tu dis que rien ne te concerne, puis tu t'en mêles. Polyvalent, un peu bougon, tu choisis le moindre mal en grinçant des dents.
+@ École du Chat|feline|#4c7a3a|Plus vite que le doute|agilité, instinct, indépendance|Rapide, imprévisible, allergique aux ordres. Tu ressens tout très fort et tu agis avant que la peur te rattrape.
+@ École du Griffon|griffin-symbol|#a7832c|La force oblige|noblesse, magie, savoir|Tu crois encore aux chevaliers. Tu étudies, tu t'appliques, tu aides sans marchander. On sourit de tes principes, on y vient pourtant.
+@ École de l'Ours|bear-head|#7a4a2c|Laisse-les frapper|endurance, solitude, puissance|Rien ne te renverse. Tu parles peu, tu détestes le bruit et tu avances en ligne droite, l'armure bosselée mais intacte.
+? wanted-reward|Un contrat est placardé : une bête rôde.
+- Combien ? Et que cachez-vous ?
+- J'y vais cette nuit, sans prévenir
+- J'étudie d'abord l'espèce
+- Dites-moi juste où elle dort
+? potion-ball|Avant le combat, tu…
+- Prépares huile, potion et bombe, un peu de tout
+- T'étires sur un toit
+- Traces des signes magiques
+- Resserres ton armure
+? rally-the-troops|Le village te jette des pierres.
+- J'ai l'habitude. Je prends ma prime et je pars
+- J'en rattrape une et je la renvoie
+- J'essaie de leur expliquer
+- Quelles pierres ?
+? monster-grasp|Le « monstre » est en fait maudit.
+- Je cherche comment lever le sort
+- Je le laisse filer
+- Je lui dois mon aide, c'est mon serment
+- Je m'assois près de lui et j'attends l'aube
+? card-play|À l'auberge, on te trouve…
+- À jouer aux cartes, évidemment
+- Près de la fenêtre, prêt à filer
+- À raconter des légendes aux enfants
+- Tout seul, dans le coin du fond
+? horse-head|Ta monture, tu l'as choisie…
+- Têtue, comme moi
+- Volée, disons empruntée
+- De bonne race et bien dressée
+- Capable de me porter, c'est déjà bien
+# percy-jackson|Percy Jackson|Fantasy|De quel dieu descends-tu ?
+% lightning-trio|round|temple|#10304a,#2f7fa8,#fbe3b0,#ff8a3d|Caesar Dressing|sparks
+~ mixolydian 52 116 4 harp rock waves thunder
+! pegasus 110 130 90 d; trident 320 330 90 a
+@ Poséidon|trident|#1f7fa0|Libre comme la mer|instinct, loyauté, humour|Calme en surface, tempête en dessous. Tu défies l'autorité avec une blague et tu retournerais les océans pour tes amis.
+@ Athéna|owl|#6b6f9b|Un plan pour chaque chose|stratégie, fierté, curiosité|Tu as une solution, et une solution de secours. Avoir tort te démange, mais ton cerveau a déjà sauvé tout le groupe trois fois.
+@ Arès|spartan-helmet|#a8262a|Viens me le dire en face|combativité, franchise, énergie|Tu vis fort et tu parles net. Sous l'armure, il y a une loyauté que peu de gens ont la chance de voir.
+@ Hermès|winged-leg|#b57c1e|Il y a toujours un raccourci|malice, adaptation, hospitalité|Tu connais tout le monde et tu as toujours ce qu'il faut dans la poche. Ta porte est ouverte, surveille juste tes chaussettes.
+? school-bag|Un prof se transforme en monstre en pleine sortie scolaire.
+- La fontaine d'à côté explose. C'est moi ?
+- Je savais qu'elle n'était pas nette
+- Enfin un cours intéressant
+- J'ai déjà son sac et la sortie
+? camping-tent|Au camp, ton activité préférée ?
+- Le canoë, je ne perds jamais
+- Capturer le drapeau, côté stratégie
+- L'arène
+- Le commerce illégal de sodas
+? greek-sphinx|Un sphinx te pose une énigme.
+- Je réponds au hasard avec aplomb
+- J'attendais ce moment depuis toujours
+- Et si on se battait plutôt ?
+- Je lui en pose une, et je file
+? minotaur|Ton arme ?
+- Un stylo qui devient une épée
+- Une dague et une casquette d'invisibilité
+- Une lance électrique
+- Des sandales très rapides
+? cook|Ton rapport aux règles du camp ?
+- Je les oublie, sincèrement
+- Je les connais mieux que les moniteurs
+- Je suis la règle
+- Je vends des dérogations
+? mountaintop|Les dieux te proposent l'immortalité.
+- Non. Je préfère mes amis
+- Je lis d'abord les petites lignes
+- Seulement si on me craint
+- Je négocie un meilleur lot
+# hunger-games|Hunger Games|Science-fiction|Dans quel district vivrais-tu ?
+% flaming-arrow|hex|forest|#171a14,#4b5a34,#f0a04a,#ffb52e|Saira Stencil One|embers
+~ aeolian 45 80 4 whistle taiko fire arrow
+! finch 0 0 0 a; hawk-emblem 200 130 110 d
+@ District 1|cut-diamond|#ac7e28|Briller, puis gagner|assurance, style, exigence|Tu soignes l'image et le résultat. On te croit superficiel ; on découvre une discipline de fer sous les paillettes.
+@ District 3|circuitry|#3d6f8a|Il suffit de brancher|ingéniosité, calme, logique|Tu répares, tu détournes, tu inventes. Pendant que les autres courent, tu transformes un fil de cuivre en victoire.
+@ District 4|fishing-net|#1f8a8f|Le courant m'emporte bien|charme, adresse, solidarité|À l'aise partout, surtout dans l'eau. Tu charmes pour survivre et tu protèges les plus fragiles sans t'en vanter.
+@ District 12|bow-arrow|#4f4a45|Je suis l'étincelle|survie, instinct, révolte|Tu n'as rien demandé, mais tu ne baisseras pas la tête. Tu nourris les tiens d'abord, et tu mets le feu ensuite.
+? cornucopia|Le gong sonne. Devant toi, les armes.
+- Je fonce, elles sont pour moi
+- Je récupère ce que tous ignorent : du fil
+- J'attrape un trident au passage
+- Un sac, et je disparais dans les arbres
+? microphone|L'interview avant le départ.
+- Je suis né pour cette lumière
+- Je réponds vite et mal
+- Je fais craquer tout le public
+- Je dis ce que je pense, tant pis
+? dress|Le styliste te propose…
+- Plus de bijoux, s'il vous plaît
+- Des lampes intégrées, câblées par moi
+- Un filet doré, pas grand-chose d'autre
+- Une tenue qui prend feu
+? bread|Il te reste un seul pain.
+- J'en obtiendrai d'autres
+- Je le rationne en douze parts égales
+- J'échange contre du poisson
+- Je le donne au plus petit
+? dead-eye|Une caméra te suit partout.
+- Bon profil : le gauche
+- Je pirate son signal
+- Un clin d'œil et ils m'adorent
+- Je tire dessus
+? flying-flag|La révolte gronde. Ton rôle ?
+- J'entraîne les combattants
+- Je coupe l'électricité de la capitale
+- Je relie les districts entre eux
+- On met mon visage sur les drapeaux
+# divergente|Divergente|Science-fiction|Quelle faction choisis-tu ?
+% divided-spiral|round|city|#14181f,#3e5468,#f2b27a,#ff6a3d|Michroma|embers
+~ minor 45 104 4 synth rock wind magic
+! subway-train 210 390 120 a
+@ Audacieux|flame|#c0392b|Saute d'abord|courage, adrénaline, liberté|Tu apprivoises la peur en lui courant après. On te suit parce que tu vis comme si demain n'existait pas.
+@ Érudit|all-seeing-eye|#2b5fa8|Savoir, c'est agir|logique, curiosité, exigence|Une bonne question te rend plus heureux qu'une réponse facile. Tu veux comprendre le mécanisme avant de donner ton avis.
+@ Altruiste|glowing-hands|#76808a|Les autres d'abord|don de soi, discrétion, constance|Tu remarques qui n'a pas de chaise. Tu aides sans le raconter, et tu oublies parfois que tu comptes aussi.
+@ Fraternel|holy-oak|#b57826|On trouvera un accord|paix, chaleur, optimisme|Avec toi la dispute retombe et le repas s'allonge. Ta gentillesse est un choix, et souvent le plus courageux.
+@ Sincère|scales|#4a4f57|La vérité, même gênante|franchise, justice, courage|Tu dis tout haut ce que chacun tait. Ça pique, mais avec toi personne ne se demande jamais où il en est.
+? rail-road|Le train ne s'arrête pas. Il faut sauter.
+- J'ai déjà sauté
+- À cette vitesse, il faut viser 2 m plus loin
+- J'aide les derniers à monter
+- On se tient tous la main !
+- Franchement ? J'ai peur
+? knife-fork|Sur la table : du pain, un couteau. Tu prends…
+- Le couteau
+- J'attends de comprendre le test
+- Le pain, pour quelqu'un d'autre
+- Le pain, et on le partage
+- Je demande à quoi ça rime
+? conversation|Un ami te demande si sa coupe est ratée.
+- « Rase tout ! »
+- « Statistiquement, ça repousse »
+- Je lui prête mon bonnet
+- « Moi je te trouve super »
+- « Oui. »
+? night-sleep|Ta soirée idéale ?
+- Tyrolienne entre deux immeubles
+- Un documentaire et du silence
+- Servir la soupe au foyer
+- Guitare dans le verger
+- Un débat qui dure jusqu'à 3 h
+? broken-heart|Tu découvres un secret qui blessera quelqu'un.
+- Je règle ça moi-même, vite
+- Je vérifie les sources
+- Je le garde pour le protéger
+- J'attends le bon moment, avec douceur
+- Je le dis aujourd'hui
+? mirror-mirror|Quel défaut assumes-tu ?
+- Tête brûlée
+- Un peu hautain
+- Je m'oublie
+- Je fuis les conflits
+- Zéro diplomatie
+# dune|Dune|Science-fiction|Quelle puissance d'Arrakis es-tu ?
+% sand-snake|hex|dunes|#2b1410,#b5562a,#ffd79a,#3aa0d8|Federo|dust
+~ phrygiandom 48 78 4 voice tribal wind quake
+! sand-snake 280 280 150 1; person 0 0 0 d
+@ Atréides|hawk-emblem|#2f6b4a|L'honneur attire les fidèles|loyauté, droiture, charisme|Les gens te suivent par estime, jamais par crainte. Tu préfères perdre proprement que gagner salement, et tes ennemis en profitent.
+@ Harkonnen|bull|#3a3a40|Le pouvoir se prend|stratégie, appétit, audace|Tu veux tout et tu ne t'en excuses pas. Patient dans l'intrigue, tu sais exactement où appuyer. À utiliser pour de bonnes causes, si possible.
+@ Fremen|curvy-knife|#a8621e|Le désert m'a appris|endurance, foi, solidarité|Tu vis avec peu et tu ne gaspilles rien, ni l'eau ni les mots. Ta communauté est ta force, et ton heure viendra.
+@ Bene Gesserit|voice|#4a3a6b|Je ne connaîtrai pas la peur|maîtrise, intuition, patience|Tu observes, tu te tais, tu places un mot. Tu joues sur dix ans quand les autres jouent sur dix minutes.
+? water-drop|Tu croises un étranger. Il crache sur la table.
+- Je lui rends l'honneur : c'est son eau
+- Je le fais arrêter, on verra ensuite
+- Je fais de même, c'est un cadeau
+- Je lis son intention avant le geste
+? sand-snake|Le sol tremble. Quelque chose d'énorme approche.
+- J'évacue l'équipage avant l'épice
+- L'épice d'abord
+- Je sors mes crochets, c'est mon transport
+- Je contrôle mon souffle
+? box-trap|Mets ta main dans la boîte. Elle contient la douleur.
+- Je la mets, pour les miens
+- Et si je mettais plutôt la tienne ?
+- J'ai connu pire à midi
+- Je connais l'exercice
+? coffee-beans|Tu contrôles une ressource très rare.
+- Je partage équitablement avec la population
+- Je serre, et les prix montent
+- Elle n'appartient à personne
+- Je contrôle ceux qui croient la contrôler
+? duel|On te lance un défi à mort.
+- J'accepte, en regrettant qu'on en soit là
+- J'accepte, la lame est empoisonnée
+- J'accepte. Ma vie appartient à la tribu
+- Je dis un mot, il baisse son arme
+? extra-lucid|Tu entrevois l'avenir. Il est terrible.
+- J'essaie de sauver ce qui peut l'être
+- J'investis en conséquence
+- J'y vais, c'était écrit
+- Je l'avais préparé il y a trois générations
+# avatar-pandora|Avatar : Pandora|Science-fiction|À quel clan de Pandora appartiens-tu ?
+% tree-roots|round|jungle|#071f2e,#0f5a6e,#5ff0d0,#b06bff|Macondo|glow
+~ pentamin 50 86 4 panflute tribal crickets magic
+! wyvern 270 110 110 d; monstera-leaf 40 390 120 d
+@ Clan de la forêt|tree-growth|#1f7a4a|Tout est relié|harmonie, instinct, adresse|Tu te sens chez toi dès qu'il y a des arbres. Tu écoutes avant d'agir et tu sais quand demander pardon à ce que tu prends.
+@ Clan du récif|dolphin|#148aa8|L'eau n'a ni début ni fin|calme, souplesse, générosité|Tu ralentis ta respiration, et le monde avec elle. Accueillir te vient naturellement, à condition qu'on respecte ton rythme.
+@ Clan des cendres|small-fire|#a8391e|J'ai traversé le feu|résilience, colère, volonté|Tu as perdu, tu t'es relevé, et plus personne ne décidera à ta place. Ton énergie peut tout brûler ou tout éclairer.
+@ Clan des vents|air-balloon|#6a6fb8|La route est ma maison|voyage, échange, ouverture|Tu ne tiens pas en place et tu reviens toujours avec une histoire. Partout où tu passes, tu tisses des liens.
+? wyvern|Tu dois choisir ta monture volante.
+- Celle qui me choisit en premier
+- Je préfère une monture qui nage
+- La plus dangereuse
+- Un grand planeur, pour toute la famille
+? glowing-hands|Tu te connectes à l'arbre sacré. Tu entends…
+- La voix de mes ancêtres
+- Le chant des profondeurs
+- Rien. Il s'est tu depuis longtemps
+- Des nouvelles des clans lointains
+? robot-golem|Des machines débarquent sur tes terres.
+- Je connais chaque sentier : ils se perdront
+- J'attends la marée
+- J'allume le premier brasier
+- Je préviens tous les autres clans
+? drum|La grande fête du clan, tu…
+- Danses pieds nus sur la mousse
+- Plonges à la nuit tombée
+- Sautes au-dessus des flammes
+- Arrives de loin, les bras chargés
+? person|Un étranger maladroit veut apprendre tes coutumes.
+- Je lui montre comment marcher sans bruit
+- Je lui apprends à respirer
+- Qu'il prouve d'abord sa force
+- Je lui demande les siennes en échange
+? sunset|Ton moment préféré ?
+- La nuit, quand tout devient lumineux
+- L'aube sur une mer plate
+- Quand l'orage gronde sur le volcan
+- Midi, en plein ciel
+# matrix|Matrix|Science-fiction|Qui es-tu dans la Matrice ?
+% pill|hex|code|#020a05,#06301a,#1fdc6a,#8dffb0|Share Tech Mono|code
+~ phrygian 45 126 4 synth house space laser
+! phone 200 260 120 a
+@ Neo|sunglasses|#1a7a3c|Quelque chose cloche|doute, intuition, sacrifice|Tu as toujours senti que la version officielle ne tenait pas debout. Quand tu crois enfin en toi, les règles deviennent des suggestions.
+@ Trinity|full-motorcycle-helmet|#3a4148|Esquive ça|sang-froid, loyauté, précision|Tu es celle ou celui qui agit pendant que les autres discutent. Ta confiance se mérite, mais elle peut ressusciter quelqu'un.
+@ Morpheus|pill|#7a1f2a|Je ne peux que montrer la porte|foi, éloquence, leadership|Tu crois au potentiel des gens avant eux. Tes phrases restent en tête, et ta conviction déplace des montagnes.
+@ L'Oracle|cookie|#8a5a22|Tu as déjà fait ton choix|sagesse, humour, bienveillance|Tu devines ce que chacun va dire et tu le laisses arriver tout seul. Un café, un biscuit, et la vérité passe mieux.
+? choice|Pilule rouge ou pilule bleue ?
+- Rouge. Il faut que je sache
+- Rouge, et on se dépêche
+- C'est moi qui les propose
+- Peu importe, tu as déjà choisi
+? cat|Un chat noir passe deux fois.
+- Bizarre… vous avez vu ça ?
+- On sort. Tout de suite
+- C'est un signe
+- Il s'appelle Biscuit
+? spoon|La cuillère se tord toute seule.
+- Il n'y a pas de cuillère
+- Utile en combat ?
+- L'esprit fait le réel, retiens-le
+- N'abîme pas mes couverts, mon grand
+? high-kick|Un agent te barre la route.
+- J'arrête de fuir
+- Coup de pied, sortie par la fenêtre
+- Je le retiens, partez !
+- Je lui propose de s'asseoir
+? keyboard|Tu te retrouves devant un vieil ordinateur.
+- Je cherche une réponse jusqu'à l'aube
+- J'ai accès au réseau en 30 secondes
+- J'envoie un message mystérieux à un inconnu
+- Je cherche une recette
+? person|Ce qui te rend libre ?
+- Douter
+- Aimer
+- Croire
+- Se connaître

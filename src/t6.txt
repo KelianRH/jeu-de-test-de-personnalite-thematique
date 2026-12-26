@@ -1,0 +1,824 @@
+# spider-man|Spider-Man|Super-héros|Qui es-tu dans la toile de New York ?
+% spider-web|round|city|#141030,#3a3a9a,#ff9a7a,#ea4151|Bangers|sparks|dans les rues du Queens|le Bouffon Vert
+~ minor 50 130 4 synth rock none arrow
+! hanging-spider 290 120 70 d
+@ Peter Parker|spider-alt|#c0222e|Votre sympathique voisin|responsabilité, humour, cœur|Tu es toujours en retard parce que tu aidais quelqu'un. Tu portes trop de choses seul, et tu plaisantes pour les alléger.|K
+@ Miles Morales|spray|#2a2a34|Je fais les choses à ma façon|audace, créativité, foi|On t'a dit d'attendre ton tour ; tu as sauté. Ta différence est ton style.|L
+@ Gwen Stacy|drum-kit|#c05a8a|Je garde le rythme|indépendance, grâce, lucidité|Tu te bats comme tu danses. Tu te protèges des liens, mais tu traverses les mondes pour tes amis.|M
+@ Docteur Octopus|octopus|#4a6a3a|Le pouvoir du soleil, dans ma main|génie, ambition, tragédie|Une idée géante, des bras en trop. Ton intelligence peut tout éclairer, à condition de garder le contrôle.|S
+? spider-web|Une araignée bizarre vient de te mordre.
+- J'ai collé à mon devoir de maths
+- J'en parle à personne. Sauf à un ami
+- Je m'entraîne en musique
+- Je l'étudie au microscope
+? raccoon-head|Un voleur s'enfuit dans la rue.
+- Bonjour monsieur !
+- J'arrive par le mur, tête en bas
+- Il ne m'a même pas vue
+- J'ai quatre bras pour ça
+? love-letter|Ton rendez-vous tombe pendant une attaque.
+- Je m'excuserai. Encore
+- J'arrive en baskets défaites
+- J'avais prévenu : pas d'attaches
+- L'expérience d'abord
+? costume|Ton costume ?
+- Cousu dans ma chambre
+- Peint à la bombe
+- Avec une capuche
+- Fonctionnel, en titane
+? tower-fall|Tu échoues devant tout le monde.
+- Je recommence, je leur dois ça
+- C'est un saut dans le vide
+- Je remonte sur le toit, seule
+- L'erreur vient de l'inhibiteur
+# mechants-de-gotham|Les Méchants de Gotham|Super-héros|Quel grand méchant de Gotham es-tu ?
+% card-joker|hex|rooftops|#0c0a14,#33284a,#9a8ab0,#8ad03a|Limelight|rain|à Gotham|Batman
+~ harmmin 47 104 3 violin none rain monster
+! gargoyle 330 330 100 d
+@ Le Joker|card-joker|#6a2a8a|Une petite blague ?|chaos, théâtre, imprévu|Tu ris là où les autres se taisent. Tu te moques de tout, surtout de ceux qui se prennent au sérieux.|J
+@ Harley Quinn|jester-hat|#c02a4a|C'est ma nouvelle vie !|énergie, passion, liberté|Un diplôme, une batte, deux couettes. Tu as quitté ceux qui te retenaient, et tu ne t'es jamais sentie mieux.|L
+@ Catwoman|feline|#33333f|Ce n'est pas du vol, c'est de l'élégance|grâce, indépendance, ambiguïté|Neuf vies, aucune laisse. Tu as ta propre morale, et elle a bon goût en bijoux.|M
+@ Le Sphinx|archery-target|#2a8a4a|Devinez un peu|intelligence, défi, orgueil|Tu laisses des indices parce que tu veux être compris. Personne n'est à la hauteur, sauf un.|S
+? bank|Tu entres dans une banque.
+- Avec un clown et une fanfare
+- Par le mur, en patins
+- Par le toit, en silence
+- Avec une énigme pour le directeur
+? evil-bat|Le justicier masqué te rattrape.
+- Enfin ! Je m'ennuyais
+- Coucou !
+- On s'est manqué, non ?
+- Tu as trouvé l'indice numéro trois ?
+? hyena-head|Ton animal ?
+- Deux hyènes et un poisson
+- Une hyène qui s'appelle Bruce
+- Tous les chats de la ville
+- Un perroquet qui récite
+? prisoner|À l'asile, tu…
+- Fais rire les murs
+- Ai tout redécoré
+- Suis déjà partie
+- Corrige les mots croisés du médecin
+? diamond-hard|Que ferais-tu d'un diamant énorme ?
+- Un dentier
+- Je le mets sur ma batte
+- Il est assorti à mes yeux
+- Je le cache et je les regarde chercher
+# deadpool|Deadpool|Super-héros|Qui es-tu dans la bande de Deadpool ?
+% dervish-swords|round|city|#1a0a0c,#6a1a20,#ffb08a,#f03a2a|Bangers|bills|dans ce film|le producteur du film
+~ mixolydian 50 124 4 guitar disco none punch
+@ Deadpool|dervish-swords|#b01e24|Salut, toi qui lis !|humour, chaos, cœur caché|Tu parles aux gens derrière l'écran. Tes blagues sont une armure, et il y a une licorne dessous.|J
+@ Colossus|metal-golem-head|#7a8a9a|Surveille ton langage|droiture, bonté, patience|Un géant d'acier avec des manières de thé dansant. Tu crois aux héros, même aux très mauvais.|K
+@ Domino|dice-fire|#33333c|La chance est un super-pouvoir|décontraction, confiance, chance|Tu marches au milieu des explosions sans te décoiffer. Tout s'arrange, parce que c'est toi.|L
+@ Cable|time-bomb|#8a5a2a|Je n'ai pas le temps pour ça|détermination, dureté, amour|Tu viens du futur avec un gros sac et une petite peluche. L'un explique l'autre.|F
+? parachute|L'équipe saute en parachute. Ça tourne mal.
+- C'est MON idée préférée
+- Personne n'a lu les consignes ?
+- J'atterris dans un fauteuil
+- Je venais seul, justement
+? taco|Pause déjeuner !
+- Des chimichangas. Le mot me plaît
+- Un petit-déjeuner équilibré, chaque jour
+- Le resto offre, c'est ma chance
+- Pas faim
+? broken-wall|« Est-ce que quelqu'un nous regarde ? »
+- Oui ! Et ils sont sur leur téléphone
+- À qui parles-tu ?
+- Possible
+- Tais-toi
+? unicorn|Ta peluche ?
+- Une licorne, évidemment
+- Je les offre aux enfants
+- Gagnée du premier coup à la foire
+- Celle de ma fille
+? recruitment|On te propose de devenir un vrai héros.
+- Il y a un costume jaune ?
+- Quatre ou cinq moments suffisent
+- D'accord, si je me réveille
+- J'ai déjà une mission
+# quatre-fantastiques|Les Quatre Fantastiques|Super-héros|Lequel des Quatre Fantastiques es-tu ?
+% star-swirl|round|city|#0c1a3a,#2a6ab0,#ffe0b0,#4ab8f0|Russo One|stars|dans la tour Baxter|le Docteur Fatalis
+~ lydian 52 112 4 brass march space laser
+! comet-spark 290 110 90 a
+@ Mister Fantastic|dna2|#2a5a9a|Laissez-moi réfléchir une seconde|génie, souplesse, distraction|Ton esprit s'étire encore plus loin que tes bras. Tu résous l'univers et tu oublies le dîner.|S
+@ La Femme invisible|invisible|#4a8ab0|Je vois tout, figurez-vous|force, diplomatie, protection|On te remarque peu et tu tiens tout. Ton champ de force protège la famille, et les disputes.|K
+@ La Torche humaine|fire-silhouette|#e0581e|FLAMME !|audace, charme, frime|Tu brûles les étapes et parfois les rideaux. Sous la vantardise, tu ferais tout pour ta sœur.|L
+@ La Chose|rock-golem|#c0701e|C'est l'heure de la castagne|robustesse, humour, tendresse|Un cœur de guimauve dans une carrière de pierre. Tu râles, tu plaisantes, tu encaisses.|F
+? space-shuttle|Une tempête cosmique touche votre vaisseau.
+- Fascinant ! Euh, à couvert !
+- Tout le monde va bien ?
+- C'est le plus beau jour de ma vie
+- Je tiens la porte
+? round-table|Une dispute éclate au petit-déjeuner.
+- Pardon, on disait quoi ?
+- Ça suffit, vous deux
+- C'est moi qui ai commencé
+- Il a mis du feu dans mes céréales
+? portal|Un portail vers une autre dimension.
+- J'ai une perche de quarante mètres
+- On y va ensemble, ou pas du tout
+- Premier !
+- Je vais me coincer
+? photo-camera|Une foule de fans vous attend.
+- Je leur explique la relativité
+- Je souris, puis je disparais
+- Des autographes ? Combien ?
+- Les gosses d'abord
+? family-house|La famille, c'est…
+- Ma plus belle découverte
+- Du travail, chaque jour
+- Un public
+- Ce qui me reste de mieux
+# indestructibles|Les Indestructibles|Animation|Quel membre de la famille Indestructible es-tu ?
+% domino-mask|round|islands|#1a1014,#c03a24,#ffc07a,#f0a01e|Anton|none|sur l'île de Nomanisan|le Démolisseur
+~ blues 48 126 4 brass jazz none punch
+! volcano 300 280 110 d
+@ Bob|biceps|#c02a1e|J'ai connu l'âge d'or|force, nostalgie, bon cœur|Tu étouffes dans les petites boîtes et les petites voitures. Ta vraie aventure t'attend à la maison.|F
+@ Hélène|elastic|#a83a5a|Laissez-moi gérer|souplesse, autorité, humour|Tu t'étires dans toutes les directions et rien ne casse. La meilleure pilote, négociatrice et maman du monde.|K
+@ Violette|invisible|#4a3a8a|Je peux disparaître ?|sensibilité, protection, éveil|Tu te caches derrière tes cheveux, puis tu découvres que ton bouclier protège tout le monde.|M
+@ Flèche|wingfoot|#bc741b|J'ai même pas forcé|vitesse, malice, enthousiasme|Tu cours sur l'eau et tu mets des punaises sur les chaises. Ralentir est la seule chose difficile.|L
+@ Edna|spectacles|#33333c|Pas de cape !|génie, franchise, style|Petite taille, grand goût. Tu dessines pour les dieux et tu ne regardes jamais en arrière, chéri.|S
+? desk|Une journée de bureau très grise.
+- Je déforme mon stylo
+- Trois tâches à la fois
+- Personne ne m'a vue, parfait
+- Fini. En quatre secondes
+- Ces rideaux, une catastrophe
+? costume|Ton super-costume ?
+- L'ancien. Il serre un peu
+- Extensible, pratique
+- Discret
+- Aérodynamique !
+- Audacieux, dramatique, lavable en machine
+? robot-golem|Un robot géant attaque.
+- Je le soulève
+- Je le contourne, dans tous les sens
+- Champ de force !
+- Je cours autour
+- Qui l'a dessiné ? Personne de doué
+? knife-fork|Repas de famille.
+- Je porte la table, avec eux
+- On ne court pas à table !
+- Je n'ai pas faim, laissez-moi
+- J'ai déjà pris le dessert
+- J'ai déjà dîné avec des princes
+? baby-face|Le bébé prend feu.
+- On garde notre calme. AAAH
+- Un extincteur, un biberon
+- Je le mets dans une bulle
+- Trop cool !
+- Enfin un sujet intéressant
+# zorro|Zorro|Aventure|Qui es-tu dans la Californie de Zorro ?
+% saber-slash|round|mesa|#160c0a,#8a3a1e,#ffce8a,#e44139|Playball|dust|à la taverne de la garnison|le commandant Monastorio
+~ phrygiandom 52 124 3 guitar none crickets sword
+! cloaked-figure-on-horseback 110 385 90 d
+@ Zorro|domino-mask|#2a2228|Un Z, et je m'éclipse|panache, justice, malice|Tu signes tes bonnes actions d'un coup d'épée. Le jour, tu fais semblant de t'ennuyer.|C
+@ Bernardo|secret-book|#5a6a4a|(Clin d'œil)|discrétion, complicité, finesse|On croit que tu n'entends rien, tu sais tout. Le meilleur allié est celui qu'on oublie.|M
+@ Sergent Garcia|wine-bottle|#c0701e|Ce Zorro m'a encore échappé, hélas|bonhomie, gourmandise, gentillesse|Tu fais ton devoir, mollement. Tu espères secrètement que le renard gagne, et qu'il paie sa tournée.|J
+@ Don Alejandro|castle|#7a5a3a|L'honneur des La Vega !|fierté, courage, franchise|Tu dis tout haut ce qui est injuste et tu décroches le vieux sabre du mur. Ton fils t'étonnera.|F
+? wanted-reward|Une affiche injuste est placardée.
+- Je la découpe d'un Z
+- Je note qui l'a posée
+- J'ai trop mangé pour lire
+- Je l'arrache devant tout le monde
+? night-sky|Minuit, on frappe à ta porte.
+- La fenêtre est ouverte, je sors
+- Je selle le cheval noir
+- C'est pour l'addition ?
+- Mon épée !
+? guitar|À la taverne…
+- Je chante, l'air niais
+- Je fais un tour de magie
+- Encore une bouteille, pour la patrie
+- Je parle politique, fort
+? secret-door|Tu caches quoi derrière la cheminée ?
+- Une cape et un cheval
+- La clé
+- Un jambon
+- Les vieux registres du domaine
+? duel|Duel sur les toits !
+- Une pirouette, un salut
+- Je siffle si quelqu'un vient
+- J'arrive ! Doucement
+- Je me bats à l'ancienne
+# robin-des-bois|Robin des Bois|Aventure|Quel hors-la-loi de Sherwood es-tu ?
+% robin-hood-hat|shield|forest|#10200e,#3a6a2a,#f0e09a,#e0b02a|MedievalSharp|leaves|à Sherwood|le shérif de Nottingham
+~ mixolydian 50 112 3 flute jig crickets arrow
+! castle-ruins 0 0 0 d; tree-swing 0 0 0 d
+@ Robin|bow-arrow|#2f7a2f|Prendre aux riches, c'est donner aux pauvres|justice, adresse, insolence|Tu vises juste et tu te moques des puissants. Le déguisement est ton péché mignon.|C
+@ Marianne|rose|#a83a5a|La cour a besoin d'une voix honnête|intelligence, courage, tendresse|Tu résistes de l'intérieur, avec grâce. Ton cœur est dans la forêt, ta tête reste froide.|R
+@ Petit Jean|bo|#7a4a22|Alors, on passe ou pas ?|force, amitié, bonne humeur|Immense et paisible, tu tombes à l'eau en riant. L'ami qu'on veut à côté de soi.|F
+@ Frère Tuck|barrel|#a8701e|Dieu bénisse cette bière|bonté, gourmandise, courage|Tu prêches la charité et tu la pratiques. Touche aux pauvres, et tu verras le poids de la louche.|K
+? coins-pile|Un carrosse doré traverse la forêt.
+- Une petite contribution, messire ?
+- Je sais ce qu'il transporte, et quand
+- Je bloque la roue
+- C'est pour les œuvres
+? archery-target|Un concours de tir, évidemment un piège.
+- J'y vais, déguisé en cigogne
+- J'essaie de te prévenir
+- Je lance un baril dans la tribune
+- Je tiens le buffet
+? wood-canoe|Un pont étroit, deux personnes.
+- Un duel, le perdant se baigne
+- Après vous, si vous y tenez
+- Je ne recule pas
+- Je propose de déjeuner au milieu
+? prisoner|Un ami est emprisonné.
+- J'entre ce soir par la tour
+- J'ai fait copier la clé
+- J'enfonce la porte
+- Je demande à le confesser
+? campfire|Autour du feu…
+- Je raconte la tête du shérif
+- J'organise la suite
+- Je chante, faux, fort
+- Qui reprend du ragoût ?
+# tarzan|Tarzan|Aventure|Qui es-tu dans la jungle ?
+% vine-whip|round|jungle|#0a2418,#1f7a4a,#f0f0a0,#f0a02a|Caveat Brush|leaves|dans la canopée|un léopard
+~ pentamaj 50 118 4 panflute tribal crickets roar
+! gorilla 105 390 90 d
+@ Tarzan|vine-whip|#2f7a3a|Ohohoooo !|instinct, liberté, loyauté|Tu glisses sur les branches et tu apprends tout par imitation. Entre deux mondes, tu choisis ta famille.|L
+@ Jane|pencil-brush|#ad7c1b|Extraordinaire ! Où est ma chaussure ?|curiosité, humour, enthousiasme|Tu dessines tout, tu parles sans arrêt et tu tombes souvent. Tu t'émerveilles mieux que personne.|S
+@ Kala|paw-heart|#5a4a6a|Tu seras dans mon cœur|tendresse, courage, accueil|Tu as recueilli celui que tous rejetaient. Ton amour ne demande pas de ressemblance.|K
+@ Tok|banana|#a8481e|C'est qui la meilleure ?|humour, culot, fidélité|Tu te moques, tu râles, tu entraînes tout le monde dans des bêtises. Et tu arrives à temps.|J
+? tiger-head|Un léopard surgit.
+- Je saute dessus
+- Quelle belle… COURONS
+- Je me mets devant le petit
+- Regarde derrière toi, gros chat !
+? camping-tent|Un campement humain, vide.
+- Je touche à tout
+- C'est le mien ! Rendez la théière
+- Je reste à la lisière
+- Ça sonne bien, cette casserole
+? shaking-hands|Tu rencontres quelqu'un de très différent.
+- Je compare nos mains
+- Je le dessine
+- Je l'adopte
+- Je le surnomme
+? ship-wreck|Un bateau part pour l'Angleterre.
+- Je regarde les deux rives
+- Finalement… je saute !
+- Je te laisse choisir
+- Et moi, je compte pour du beurre ?
+? musical-notes|Ta musique ?
+- Le vent dans les lianes
+- Une valse, sur un vieux disque
+- Une berceuse
+- Des marmites
+# mission-impossible|Mission : Impossible|Aventure|Quel agent de l'équipe es-tu ?
+% dynamite|round|city|#0a0e14,#2a3a4a,#f0b06a,#f04a1e|Saira Stencil One|embers|en mission à Vienne|le Syndicat
+~ dorian 47 164 3 flute none none laser
+! falling 0 0 0 d; helicopter 290 110 90 d
+@ Ethan Hunt|climbing|#a83a1e|J'accepte la mission|audace, loyauté, obstination|Tu cours. Tu sautes. Tu recours. Tu ne sacrifies jamais un ami, même pour sauver le monde, alors tu sauves les deux.|C
+@ Benji|laptop|#3a7a9a|Tu devais juste ouvrir la porte !|humour, inventivité, trac|Tu pirates tout en paniquant à voix haute. Quand il faut aller sur le terrain, tu y vas.|J
+@ Luther|keyboard|#4a4a5a|Je te l'avais dit|calme, sagesse, fidélité|Le meilleur derrière un clavier et le meilleur ami dans une oreillette. Ton chapeau impose le respect.|M
+@ Ilsa Faust|sniper|#8a6a2a|Partons ensemble, tant qu'on peut|maîtrise, mystère, honneur|Tu apparais sur un toit d'opéra et tu disparais en moto. Ta loyauté se mérite.|R
+? time-bomb|Le message s'autodétruira dans cinq secondes.
+- J'ai déjà lancé les lunettes
+- Attends, je n'ai pas fini de lire !
+- J'ai une copie
+- Je connaissais déjà le contenu
+? tower-fall|Il faut entrer par le 130e étage.
+- Par l'extérieur
+- J'ai testé les gants. Un seul
+- Je coupe les caméras
+- Je t'attends à l'intérieur
+? face-to-face|On te donne un masque ultra-réaliste.
+- Je l'arrache au bon moment
+- Enfin mon tour !
+- Trop chaud là-dessous
+- Je n'en ai pas besoin
+? motorbike|Poursuite en moto.
+- Sans casque, à contresens
+- En voiture. Je suis en voiture. J'ai mal
+- Tourne à gauche. L'autre gauche
+- C'est moi qu'on poursuit
+? beach-ball|Mission accomplie.
+- Une bière avec l'équipe
+- Je dors trois jours
+- Un bon disque de jazz
+- Je suis déjà partie
+# fast-and-furious|Fast & Furious|Aventure|Quel pilote de la famille es-tu ?
+% speedometer|round|neon|#0c0c16,#1e2a5a,#f0803a,#3af0a0|Racing Sans One|sparks|sur la ligne de départ|Deckard Shaw
+~ minor 45 104 4 synth stomp none quake
+@ Dom|car-wheel|#7a2a22|La famille avant tout|loyauté, autorité, calme|Tu vis un quart de mille à la fois. Ta table est ouverte, à condition de dire merci avant de manger.|F
+@ Brian|steering-wheel|#2a6ac0|Je te dois une voiture|adrénaline, intégrité, douceur|Tu as choisi l'amitié plutôt que l'insigne. Ton sourire arrive juste avant le nitro.|C
+@ Letty|spark-plug|#5a3a5a|Je conduis mieux que toi|audace, franchise, force|Mécanicienne, bagarreuse, imbattable. On ne te demande pas de ralentir deux fois.|L
+@ Roman|money-stack|#ad7c1b|J'ai faim, et cette voiture est orange|humour, style, panique|Tu râles à l'arrière et tu arrives en voiture de luxe sur la glace. Sans toi, personne ne rirait.|J
+? car-key|Tu choisis ta voiture.
+- Américaine, noire, celle de mon père
+- Japonaise, bleue, légère
+- Celle que j'ai montée moi-même
+- La plus chère. En orange
+? tank|Un tank vous fonce dessus.
+- Je saute de ma voiture
+- Je passe dessous
+- Je suis déjà sur le tank
+- POURQUOI un tank ?!
+? barbecue|Au barbecue du dimanche…
+- Je dis quelques mots
+- Je joue avec les enfants
+- J'ouvre les bières
+- J'ai déjà commencé
+? finish-line|À la ligne de départ.
+- Un regard, ça suffit
+- Mains souples, respire
+- Il a déjà perdu
+- Je filme ma meilleure expression
+? parachute|Le plan : sauter d'un avion en voiture.
+- On y va
+- Génial
+- Enfin un vrai plan
+- J'ai changé d'avis. J'AI CHANGÉ D'AVIS
+# rocky|Rocky|Aventure|Quel boxeur es-tu ?
+% boxing-glove|round|stage|#14101a,#4a2a3a,#f0c89a,#e0b02a|Anton|dust|au coin du ring|le champion du monde
+~ mixolydian 48 96 4 brass march none punch
+! boxing-ring 200 400 160 d
+@ Rocky|boxing-glove|#a82a22|Tenir jusqu'au dernier round|courage, humilité, tendresse|Tu gobes des œufs crus et tu montes des marches. Gagner compte peu : ce qui compte, c'est de rester debout.|K
+@ Apollo Creed|star-medal|#2a4a9a|Il n'y aura pas de revanche|charisme, orgueil, noblesse|Tu fais le spectacle et tu le mérites. Ton plus grand rival est devenu ton meilleur ami.|J
+@ Mickey|whistle|#6a5a4a|Lève-toi, bon à rien !|exigence, expérience, affection|Tu cries parce que tu y crois. Ta voix rauque résonne encore quand on veut abandonner.|F
+@ Adrian|spectacles|#5a7a5a|Gagne|force douce, sincérité, soutien|Tu parles peu et un seul de tes mots change tout. Ta discrétion est un roc.|M
+? alarm-clock|Quatre heures du matin.
+- Je cours, en survêtement gris
+- J'ai déjà fait trois interviews
+- Je réveille tout l'immeuble
+- Je laisse un mot sur le frigo
+? meat|Ton entraînement ?
+- Une chambre froide et des poings
+- La plage, la vitesse, le style
+- Attraper une poule
+- Je préfère regarder
+? punch|Tu tombes au tapis.
+- Je me relève
+- Ça fait partie du show
+- DEBOUT !
+- Je ferme les yeux, puis je les rouvre
+? microphone|Conférence de presse.
+- Euh… bonjour à ma femme
+- Je suis le meilleur, et le plus beau
+- Pas de commentaire
+- Je reste au fond de la salle
+? trophy|Que signifie la victoire ?
+- Prouver que je ne suis pas un moins que rien
+- La légende
+- Que mon élève l'ait fait
+- Que tu rentres à la maison
+# titanic|Titanic|Aventure|Quel passager es-tu ?
+% ship-bow|round|sea|#0a1428,#2a4a72,#f0b88a,#4ab0d0|Limelight|snow|à bord|le riche fiancé
+~ major 52 76 4 whistle none waves horn
+! iron-hulled-warship 200 290 190 d
+@ Jack|pencil-brush|#8a5a2a|Chaque jour compte|liberté, art, générosité|Tu gagnes ton billet au poker et tu dessines ce que les autres ne regardent pas. Tu vis léger, tu aimes grand.|L
+@ Rose|big-diamond-ring|#a83a5a|Je ne lâcherai pas|passion, révolte, courage|On t'avait choisi une cage dorée. Tu apprends à cracher loin et à respirer.|C
+@ Molly Brown|flower-hat|#4a7a5a|Prenez les couverts de l'extérieur|chaleur, franchise, bon sens|Tu as de l'argent et aucune prétention. Tu voudrais faire demi-tour pour sauver tout le monde.|K
+@ Le violoniste|violin|#4a4a72|Messieurs, ce fut un honneur|dignité, calme, beauté|Quand tout penche, tu joues encore. Ta sérénité aide les autres à respirer.|M
+? boarding-pass|Tu montes à bord. Première chose ?
+- Courir jusqu'à la proue
+- Étouffer un bâillement
+- Me faire des amis au dîner
+- Accorder mon instrument
+? knife-fork|Le dîner de première classe.
+- J'ai emprunté le costume
+- J'allume une cigarette, exprès
+- Je raconte la mine d'or
+- Je joue une valse
+? jig|En bas, il y a une fête.
+- Tu me fais confiance ? Danse
+- J'enlève mes chaussures
+- Je tape des mains
+- Je note l'air pour plus tard
+? iceberg|Choc. Le bateau s'arrête.
+- On descend chercher les autres
+- Je retourne le sauver
+- Je prends les rames
+- Un morceau joyeux, messieurs
+? sea|Que gardes-tu de ce voyage ?
+- Un dessin
+- Une promesse
+- Des noms, pour les familles
+- Une mélodie
+# gladiator|Gladiator|Aventure|Qui es-tu dans l'arène de Rome ?
+% galea|shield|temple|#1a100a,#7a4a26,#f0cc90,#d45f59|Cinzel|dust|au Colisée|Commode
+~ phrygian 45 84 4 voice taiko wind sword
+! coliseum 0 0 0 d
+@ Maximus|gladius|#6a4a2a|Force et honneur|honneur, courage, mémoire|Tu touches la terre avant de te battre. Tu rêves d'un champ de blé, et l'on te suit sans que tu le demandes.|C
+@ Lucilla|laurel-crown|#5a3a7a|Je tremble, mais je choisis|intelligence, prudence, loyauté|Tu survis au palais avec des phrases à double sens. Ton courage est secret, donc plus grand.|R
+@ Proximo|coins|#a8741e|Nous sommes ombre et poussière|expérience, cynisme, sursaut|Tu dis ne croire qu'à l'argent. Un jour, tu te souviens de l'homme que tu voulais être.|F
+@ Juba|wheat|#3a6a4a|Nous nous reverrons. Pas encore|sagesse, amitié, espérance|Tu parles aux absents et tu soignes les vivants. Ta foi tient tout le monde debout.|K
+? coliseum|Les portes de l'arène s'ouvrent.
+- Tenez la formation !
+- Je regarde depuis la loge
+- Gagnez la foule
+- Je prie pour les miens
+? tiger-head|Un tigre est lâché.
+- Je pare, je recule, je frappe
+- Je cherche qui l'a ordonné
+- J'ai payé cher ce tigre
+- Bouclier contre bouclier, ensemble
+? crown|L'empereur attend que tu t'agenouilles.
+- Je lui tourne le dos
+- Je m'incline, et je complote
+- Je m'incline, c'est plus sûr
+- Je le regarde sans haine
+? grain|Tu as un moment de paix. Tu penses…
+- À ma maison
+- À mon fils
+- À l'arène, autrefois
+- À ceux qui m'attendent
+? scroll-unfurled|Que doit devenir Rome ?
+- Un rêve, rendu au peuple
+- Un lieu sûr pour les enfants
+- Un bon public
+- Un chemin de retour
+# jumanji|Jumanji|Aventure|Quel avatar du jeu es-tu ?
+% rolling-dices|round|jungle|#141c0a,#5a6a1e,#f0d880,#e0642a|Rammetto One|dust|dans le jeu|le chasseur Van Pelt
+~ minor 48 112 4 kalimba tribal crickets quake
+! elephant 270 300 110 1
+@ Le Héros musclé|biceps|#8a5a2a|Aucune faiblesse. Enfin, presque|courage, timidité, surprise|Un corps de statue, une âme inquiète. Tu découvres que tu étais courageux depuis le début.|C
+@ L'Exploratrice|high-kick|#a83a2a|La danse, c'est du combat|agilité, réserve, éclat|Tu ne voulais pas te faire remarquer. Mets la musique, et plus rien ne te résiste.|M
+@ Le Zoologiste|backpack|#4a7a3a|Point faible : le gâteau|savoir, panique, loyauté|Tu portes les affaires de tout le monde et la moitié des solutions. Tes cris sont légendaires.|S
+@ Le Cartographe|treasure-map|#af7d1c|C'est quoi, ce corps ?|humour, vanité, sagesse|Tu râles d'avoir perdu ton téléphone, puis tu grandis. Tu lis des cartes invisibles aux autres.|J
+? rolling-dices|Le plateau tremble. À toi de jouer.
+- Je lance. Je ferme les yeux
+- Quelqu'un d'autre d'abord ?
+- Relisons les règles
+- Est-ce que ça capte, ici ?
+? hippopotamus|Un hippopotame te fonce dessus.
+- Je le regarde intensément
+- Je suis déjà en haut de l'arbre
+- Trois tonnes, trente kilomètres heure. COUREZ
+- Il m'a mangé. J'ai encore deux vies
+? help|Il te reste une seule vie.
+- Raison de plus pour bien la jouer
+- Je fais attention à chacun
+- Je calcule les risques
+- Je te donne une des miennes
+? cake-slice|Un gâteau est posé sur la table.
+- Ça ressemble à un piège
+- Je le fais goûter
+- J'explose
+- Il est sans gluten ?
+? open-door|La partie est finie. Tu rentres ?
+- Oui, mais plus le même
+- J'ai gardé la danse
+- Avec de nouveaux amis
+- J'ai oublié mon téléphone. Exprès
+# tintin|Tintin|Aventure|Qui es-tu à Moulinsart ?
+% rocket-flight|round|dunes|#0e2a4a,#4a90c0,#ffe8b0,#ed6d63|Carter One|dust|à Moulinsart|Rastapopoulos
+~ major 55 124 4 oboe march wind punch
+! biplane 290 110 80 d; camel 110 385 80 d
+@ Tintin|newspaper|#3a7ac0|Quelque chose ne tourne pas rond|curiosité, droiture, audace|Un détail, et te voilà au Tibet. Tu n'abandonnes jamais un ami, ni une enquête.|C
+@ Haddock|at-sea|#2a3a5a|Mille millions de mille sabords !|colère, cœur, loyauté|Tu insultes avec poésie et tu aimes sans mesure. Tu voulais du calme, et tu repars quand même.|F
+@ Tournesol|pendulum-swing|#3a7a4a|Un peu plus à l'ouest|génie, douceur, distraction|Tu entends ce que tu veux et tu inventes l'impossible. Ne jamais, jamais te traiter de zouave.|S
+@ Milou|sitting-dog|#90897c|Wouah !|fidélité, gourmandise, courage|Entre le devoir et un os, tu hésites. Puis tu choisis ton maître, presque toujours.|K
+? newspaper|Une étrange histoire dans le journal.
+- Je fais ma valise
+- Tonnerre, je reste ici !
+- Il y a un article sur les roses ?
+- Je mâche la page des sports
+? telephone|Le téléphone sonne : on veut la boucherie.
+- Un numéro, une piste !
+- NON, CE N'EST PAS LA BOUCHERIE
+- Une bergerie, dites-vous ?
+- Boucherie ?!
+? desert|Perdu dans le désert.
+- Suivons ces traces
+- Le pays de la soif…
+- Mon pendule indique le nord
+- J'ai trouvé un os géant
+? rocket|Une fusée part pour la Lune.
+- J'y serai le premier
+- Je monte pour empêcher ce projet insensé
+- C'est moi qui l'ai construite
+- Il y a une combinaison à ma taille ?
+? opera|Une cantatrice s'invite à dîner.
+- Je l'accueille poliment
+- Fermez les volets !
+- Je lui offre une rose
+- Je hurle avec elle
+# arsene-lupin|Arsène Lupin|Aventure|Quel personnage du monde de Lupin es-tu ?
+% top-hat|round|rooftops|#0e1020,#2e3a6a,#e8c890,#d8b24a|Limelight|none|dans un hôtel particulier|l'inspecteur Ganimard
+~ blues 50 96 4 piano jazz none bell
+@ Lupin|top-hat|#2a2a3a|Je reviendrai quand les meubles seront vrais|élégance, audace, humour|Tu voles avec une carte de visite. Le défi t'amuse plus que le butin, et tu fais toujours un beau geste.|L
+@ Ganimard|handcuffs|#5a5a3a|Cette fois, je le tiens|persévérance, honnêteté, passion|Tu cours après la même ombre depuis vingt ans. Avoue : sans elle, tu t'ennuierais.|F
+@ La comtesse de Cagliostro|gem-pendant|#7a2a5a|Le temps ne m'atteint pas|mystère, ambition, séduction|On ne sait ni ton âge ni tes projets. Tu es la seule adversaire qui l'ait fait douter.|R
+@ Isidore Beautrelet|magnifying-glass|#3a6a8a|J'ai cours demain, mais j'ai trouvé|logique, jeunesse, culot|Lycéen et génie, tu relis une énigme que l'Europe avait abandonnée. L'aiguille est creuse, bien sûr.|S
+? gem-necklace|Un collier de reine est exposé ce soir.
+- J'ai déjà laissé un faux
+- J'ai trente hommes dehors
+- Il m'appartenait autrefois
+- L'alarme a un défaut, là
+? envelope|Une lettre annonce le vol à l'avance.
+- J'ai soigné l'écriture
+- C'est un piège, j'en suis sûr
+- Quelle vanité charmante
+- Le papier vient de Rouen
+? carnival-mask|Ton déguisement préféré ?
+- Un vieux duc
+- Un bec de gaz. Mauvais choix
+- Moi, il y a cent ans
+- Un étudiant ordinaire
+? old-train|Dans le train de nuit.
+- Je lis le journal, il parle de moi
+- Je surveille les portes
+- Je partage mon champagne
+- Je déchiffre un vieux parchemin
+? broken-heart|Ton point faible ?
+- Un beau regard
+- Mon orgueil
+- Aucun que tu puisses voir
+- J'oublie de dormir
+# top-gun|Top Gun|Aventure|Quel est ton indicatif de pilote ?
+% jet-fighter|shield|sky|#1a1230,#c0502a,#ffc87a,#3ab0e0|Racing Sans One|none|sur la base|un pilote ennemi
+~ mixolydian 52 100 4 guitar rock wind quake
+! jet-fighter 260 170 110 d; jet-fighter 110 110 60 d
+@ Maverick|jet-fighter|#a8481e|Trop près pour les missiles|instinct, audace, blessure|Tu voles à l'envers pour dire bonjour. Tu fais peur à tout le monde, et tu ramènes tout le monde.|L
+@ Iceman|ice-cube|#3a7aa0|Vous êtes dangereux|maîtrise, exigence, loyauté|Tu ne fais pas d'erreur, tu attends celle des autres. Quand tu dis « tu peux être mon ailier », c'est pour la vie.|F
+@ Goose|piano-keys|#a47f1a|Parle-moi, chef|humour, tendresse, fidélité|L'ami au piano, la voix dans le casque. Tu rends les fous un peu plus sages.|K
+@ Phoenix|fire-silhouette|#7a2a4a|C'est un avion, pas un concours|talent, calme, autorité|Tu n'as rien à prouver et tu le prouves quand même. Tu lis la situation avant tout le monde.|S
+? control-tower|La tour refuse ton passage à basse altitude.
+- J'y passe
+- Je respecte la procédure
+- Non. Non, non. Il y va…
+- J'ai lu le règlement : article 4
+? sunglasses|Sur la plage.
+- Je pars en plein match
+- Je fais tourner le ballon
+- Je garde mon T-shirt
+- Je sers. Point
+? target-laser|Un appareil ennemi te suit.
+- Je freine, il me dépasse
+- Je reste sur ma trajectoire
+- Il est à six heures ! À SIX HEURES
+- Manœuvre propre, verrouillé
+? karaoke|Au bar du soir.
+- Je chante à une inconnue
+- Un soda, je vole demain
+- Je suis au piano
+- Je gagne au billard
+? medal|Que veux-tu qu'on retienne ?
+- Que j'étais là pour eux
+- Que j'étais le meilleur
+- Que j'étais drôle
+- Que la mission a réussi
+# oceans-eleven|Ocean's Eleven|Aventure|Quel est ton rôle dans le casse ?
+% poker-hand|round|neon|#140c1a,#5a1e3a,#f0b86a,#f0c83a|Limelight|bills|à Las Vegas|le patron du casino
+~ blues 48 112 4 brass jazz none bell
+@ Le Cerveau|bow-tie|#2a2a3a|On est onze. Non, douze ?|charme, plan, culot|Tu sors de prison en smoking avec une idée. On dit oui avant que tu aies fini la phrase.|R
+@ Le Bras droit|hamburger|#a8641e|(mange quelque chose)|décontraction, flair, sang-froid|Tu grignotes pendant le briefing et tu as déjà vu les trois failles. Ton costume est impossible, et te va.|M
+@ Le Pickpocket|robber-hand|#3a6a5a|C'est ta montre ?|adresse, jeunesse, envie|Tu veux ta chance et tu la prends dans la poche du voisin. Tu apprends très vite.|L
+@ L'Artificier|dynamite|#c0421e|Ça va faire un petit bruit|passion, humour, précision|Accent inventé, enthousiasme réel. Tu dois juste faire sauter une porte, pas la ville.|J
+? strongbox|Un coffre réputé inviolable.
+- Parfait
+- Il s'ouvre le mardi
+- J'entre par la ventilation
+- Combien de grammes ?
+? poker-hand|Table de poker.
+- Je perds, volontairement
+- J'apprends aux autres à tenir leurs cartes
+- J'ai tes jetons
+- Tapis ! Boum !
+? elevator|Tout se joue dans l'ascenseur.
+- Je redresse mon nœud papillon
+- J'appuie sur 32
+- Je suis au-dessus
+- J'ai mis un minuteur
+? hearts|Pourquoi ce casse ?
+- Pour quelqu'un
+- Parce qu'il me l'a demandé
+- Pour me faire un nom
+- Pour le son
+? fountain|Les fontaines dansent, c'est fini.
+- Je pars le dernier
+- Je m'en vais sans un mot
+- J'ai pris un petit souvenir
+- C'est beau, il manque le feu
+# monte-cristo|Le Comte de Monte-Cristo|Aventure|Qui es-tu dans cette histoire de vengeance ?
+% castle|shield|sea|#0a1420,#2a4a5e,#e8c08a,#d8a02a|Playfair Display SC|none|au château d'If|celui qui t'a trahi
+~ harmmin 47 80 4 cello none waves bell
+! castle-ruins 280 290 130 d
+@ Le Comte|coronation|#2a2a3a|Attendre et espérer|patience, mystère, justice|On t'a tout pris ; tu es revenu avec un plan, un trésor et des manières exquises.|R
+@ L'abbé Faria|white-book|#7a6a4a|Je vais vous apprendre tout ce que je sais|savoir, bonté, espérance|Tu creuses des tunnels et des esprits. En prison, tu étais l'homme le plus libre.|S
+@ Mercédès|sailboat|#a84a4a|Je t'ai reconnu tout de suite|fidélité, lucidité, noblesse|Tu vois la personne derrière le masque. Un seul mot de toi arrête une vengeance.|K
+@ Luigi Vampa|bandit|#5a7a3a|Bienvenue dans mes catacombes|liberté, ruse, loyauté|Un bandit qui lit les classiques. Tu paies tes dettes d'honneur mieux que bien des banquiers.|L
+? prisoner|Enfermé pour rien. Tu…
+- Grave le nom des coupables
+- Creuse, et j'étudie
+- Attends une lettre
+- Corromps le gardien
+? treasure-map|Un trésor immense, une île déserte.
+- C'est un outil
+- Tu en feras bon usage, mon fils
+- Il ne remplace rien
+- On partage ?
+? wine-glass|Au dîner, ton pire ennemi est assis en face.
+- Je lui sers du vin
+- J'étudie son visage
+- Je ne mange pas à cette table
+- Je fais surveiller les sorties
+? duel|Demain à l'aube, un duel.
+- Je suis prêt depuis vingt ans
+- La colère est un mauvais maître
+- Épargne-le, je t'en prie
+- Je fournis les pistolets
+? sunrise|La vengeance est finie. Et après ?
+- Une voile à l'horizon
+- Un élève de plus
+- Le pardon, peut-être
+- La montagne m'attend
+# western|Le Far West|Légendes|Quelle légende de l'Ouest es-tu ?
+% western-hat|round|mesa|#1e0e08,#b0481e,#ffd89a,#2a9a9a|Rye|dust|au saloon|une bande de hors-la-loi
+~ aeolian 45 104 4 whistle stomp wind arrow
+! cactus 330 390 80 d; cavalry 0 0 0 d
+@ Le Shérif|police-badge|#a8741e|Cette ville est sous ma protection|droiture, courage, solitude|À midi pile, tu es seul au milieu de la rue. Tu as peur, et tu restes.|C
+@ Le Hors-la-loi|bandana|#8a2a22|On ne m'attrape pas deux fois|liberté, audace, code d'honneur|Ton visage est sur toutes les affiches, légèrement raté. Tu voles les banques, jamais les gens.|L
+@ L'Éclaireur|horseshoe|#4a6a4a|Trois chevaux, passés avant l'aube|observation, silence, nature|Tu lis le sol comme un journal. La ville te fatigue, le vent te parle.|M
+@ La Patronne du saloon|saloon-doors|#8a3a6a|Pas de bagarre avant le piano|autorité, esprit, générosité|Tu connais tous les secrets et toutes les ardoises. Ton fusil est sous le comptoir, à côté des verres.|R
+? saloon-doors|Les portes battantes grincent. Silence.
+- Je pose mon étoile sur le bar
+- Un whisky. Dos au mur
+- J'ai compté douze pistolets
+- Essuyez vos bottes
+? gold-nuggets|De l'or dans la rivière !
+- La loi pour tous
+- Quelle rivière ?
+- La montagne ne l'offrira pas
+- Je vends des pelles
+? duel|Duel à midi.
+- J'y serai
+- J'y serai à onze heures
+- Le soleil sera dans tes yeux
+- Pas devant ma vitrine
+? steam-locomotive|Le train entre en gare.
+- J'attends un prisonnier
+- J'attends la caisse
+- Je préfère mon cheval
+- J'attends mon nouveau piano
+? sunset|Comment pars-tu ?
+- Au pas, l'étoile dans la poussière
+- Au galop
+- Sans bruit
+- Je ne pars pas. C'est chez moi
+# karate-kid|Karaté Kid|Aventure|Quel est ton style de dojo ?
+% black-belt|round|pagoda|#1a1424,#4a4a8a,#ffc8a0,#e44f43|Knewave|petals|au dojo|le champion en titre
+~ insen 50 92 4 panflute rock wind punch
+@ Daniel|bonsai-tree|#2a7a5a|L'équilibre d'abord|cœur, fougue, apprentissage|Tu arrives, tu te fais des ennemis, tu tiens sur une jambe. Tu apprends plus que des coups.|C
+@ Maître Miyagi|chopsticks|#6a5a3a|Lustrer, frotter|sagesse, patience, humour|Tu enseignes sans en avoir l'air. Tu attrapes les mouches et tu répares les gens.|K
+@ Johnny|cobra|#a47f1a|Frapper fort|orgueil, énergie, rachat|Tu écoutes du rock et tu n'as pas compris internet. Sous la caricature, tu cherches une deuxième chance.|F
+@ Chozen|crane|#5a3a6a|L'honneur se retrouve|intensité, loyauté, surprise|Hier rival, aujourd'hui meilleur allié. Tu fais tout avec un sérieux absolu, même les blagues.|M
+? car-wheel|On te demande de laver quatre voitures.
+- Pourquoi ? D'accord…
+- La réponse est dans le geste
+- Hors de question
+- Je les lave parfaitement
+? punch|Une brute t'attend après les cours.
+- Je réponds. Mauvaise idée
+- Je sors tailler la haie
+- C'était peut-être moi
+- Je m'incline d'abord
+? bonsai-tree|Ton loisir calme ?
+- Regarder la mer
+- Tailler un arbre minuscule
+- Bière et vieux film d'action
+- Aiguiser mes armes
+? high-kick|La finale. Tu es blessé.
+- Sur une jambe, alors
+- Tu n'as rien à prouver
+- Pas de pitié ! Enfin, un peu
+- La douleur est un professeur
+? shaking-hands|Des années plus tard, tu revois ton rival.
+- Ce coup était légal
+- Du thé ?
+- Il ne l'était pas !
+- Je lui demande pardon
+# squid-game|Squid Game|Séries|Quel joueur es-tu dans l'arène ?
+% triangle-target|round|candy|#0e2420,#1f8a7a,#ffd0dc,#f24f8a|Michroma|none|sur l'île|la poupée géante
+~ lydian 57 96 3 whistle none none bell
+@ Le Rêveur|umbrella|#2a8a6a|On peut encore se faire confiance|cœur, espoir, entêtement|Tu partages ton œuf et ton eau. On te trouve naïf ; tu es simplement resté humain.|K
+@ Le Stratège|marbles|#3a4a6a|C'est mathématique|calcul, ambition, secret|Tu lis les règles entre les lignes. Le plus dur n'est pas de gagner, c'est de vivre avec.|R
+@ La Solitaire|switchblade|#7a2a3a|Je ne fais confiance à personne|méfiance, adresse, fidélité|Tu ne dis pas ton nom, mais tu protèges ton petit frère. Ta confiance est un trésor.|M
+@ L'Ancien|old-king|#8a7a5a|On jouait à ça, petit|malice, nostalgie, secret|Tu ris comme un enfant et tu en sais beaucoup trop. Tout est un jeu, pour toi.|J
+? traffic-lights-red|« Un, deux, trois… »
+- Je retiens celui qui tombe
+- Je me cache derrière plus grand
+- Je ne bouge plus
+- J'adore ce jeu !
+? cookie|Découper un biscuit sans le casser. Quelle forme ?
+- Le parapluie. Catastrophe
+- Le triangle, je savais
+- Avec une lame cachée
+- L'étoile, c'est joli
+? marbles|Une partie de billes contre un ami.
+- Je n'y arrive pas
+- Je change les règles
+- On parle, plutôt que de jouer
+- Je joue pour me souvenir
+? tightrope|Tirer à la corde, face à plus forts.
+- On tire tous ensemble
+- J'ai une astuce : trois pas en avant
+- Je ne lâche pas
+- Je connais la technique
+? piggy-bank|L'argent est là, énorme.
+- Rentrons tous chez nous
+- Je l'ai mérité
+- Une maison, pour ma famille
+- On s'ennuie, quand on a tout
+# breaking-bad|Breaking Bad|Séries|Qui es-tu à Albuquerque ?
+% erlenmeyer|hex|mesa|#1a1a0a,#5a7a2a,#f0e0a0,#3ab0e0|Special Elite|dust|à Albuquerque|un cartel
+~ blues 45 88 4 guitar none wind bell
+! caravan 200 400 100 d
+@ Walter|erlenmeyer|#3a6a3a|Je fais ça pour la famille|intelligence, orgueil, contrôle|Un prof brillant et frustré. Ton talent est immense, ton ego aussi : choisis bien ce que tu en fais.|S
+@ Jesse|beanie|#a47f1a|La science, yo !|sensibilité, énergie, loyauté|Tu fais n'importe quoi avec un cœur énorme. Tu es celui qui paie pour les autres.|K
+@ Saul|megaphone|#c0502a|Vous avez des droits !|bagout, culot, ruse|Cravate criarde, solution pour tout. Tu connais quelqu'un qui connaît quelqu'un.|J
+@ Mike|coffee-mug|#5a5a5a|Pas de demi-mesures|calme, expérience, code|Tu fais les choses une fois et bien. Un regard de toi suffit à terminer une conversation.|M
+? caravan|Le camping-car tombe en panne en plein désert.
+- Je fabrique une batterie
+- On construit un robot ?
+- J'appelle ma dépanneuse, version discrète
+- J'attends, à l'ombre
+? pizza-slice|Une soirée qui finit mal.
+- J'explique que j'avais raison
+- La pizza est sur le toit
+- J'ai un formulaire
+- Je balaie
+? conversation|On te menace.
+- C'est moi qui frappe à la porte
+- T'es sérieux, là ?
+- Ce n'était pas moi, c'était l'autre !
+- Non
+? money-stack|Que fais-tu de l'argent ?
+- Je le compte. Encore
+- Une sono énorme
+- Un salon de manucure
+- Tout pour ma petite-fille
+? mirror-mirror|Une vérité sur toi ?
+- J'aimais ça. J'étais bon
+- Je voulais juste qu'on me voie
+- Je parle pour ne pas penser
+- J'ai pris la mauvaise route une fois
+# lost|Lost, les disparus|Séries|Quel naufragé es-tu ?
+% palm-tree|round|islands|#0a2420,#2a7a6a,#f8e0b0,#f08a3a|Saira Stencil One|fog|sur l'île|la fumée noire
+~ minor 45 72 4 cello none waves monster
+! commercial-airplane 0 0 0 d; palm-tree 330 290 120 d
+@ Jack|stethoscope|#3a6a8a|Vivre ensemble, ou mourir seuls|leadership, raison, tourment|Tu soignes, tu décides, tu ne dors pas. Apprends à lâcher prise, l'île a un avis sur la question.|C
+@ Locke|bowie-knife|#7a5a2a|Ne me dites pas ce que je peux faire|foi, instinct, mystère|Tu crois au destin et aux trappes. On te prend pour un fou, on te suit quand même.|M
+@ Sawyer|open-book|#a84a2a|Salut, Taches de rousseur|insolence, blessure, charme|Un surnom pour chacun, un livre à la main. Tu fais semblant de t'en moquer, très mal.|L
+@ Hurley|jelly-beans|#4a8a3a|Mec…|gentillesse, humour, bon sens|Tu construis un golf au milieu du drame. Le vrai chef, c'est peut-être toi.|K
+? airplane-arrival|Tu te réveilles dans la jungle.
+- Qui est blessé ?
+- Je remue les orteils. Miracle
+- Où sont mes cigarettes ?
+- Quelqu'un a faim ?
+? hatch|Une trappe est enterrée dans le sol.
+- On n'y touche pas
+- Il FAUT l'ouvrir
+- Il y a de la bière, dedans ?
+- Pas avec ces chiffres dessus
+? button-finger|Un bouton, toutes les 108 minutes.
+- C'est absurde. Je vérifie
+- J'appuie
+- Je parie qu'il ne se passe rien
+- Je prends le tour de nuit, il y a du beurre de cacahuète
+? campfire|Un étranger arrive au camp.
+- Je veux des réponses
+- C'est l'île qui l'envoie
+- Beau pull. Donne
+- Salut ! Bienvenue !
+? raft|Le radeau est prêt.
+- Je reste pour les autres
+- Je n'ai jamais voulu partir
+- Je suis à bord
+- Je fais la liste des passagers
+# prison-break|Prison Break|Séries|Quel évadé es-tu ?
+% prisoner|hex|wall|#10141a,#3a4a5a,#c8c8b0,#e0a02a|Saira Stencil One|rain|à Fox River|le capitaine des gardiens
+~ phrygian 45 108 4 synth stomp rain bell
+@ Michael|blueprint|#2a5a7a|Tout est sur ma peau|génie, patience, altruisme|Tu entres en prison avec un plan complet et un origami. Tu veux sauver tout le monde, c'est ta faille.|S
+@ Lincoln|fist|#5a4a4a|Je frappe d'abord|force, loyauté, instinct|Les plans, c'est ton frère. Toi, tu enfonces la porte, et tu donnerais ta vie sans discuter.|F
+@ Sucre|love-letter|#a8602a|Pour ma fiancée !|amour, humour, fidélité|Romantique incurable, ami en or. Tu dis non, puis tu tiens la corde.|K
+@ T-Bag|robber-hand|#5a6a2a|Joli pays, tout de même|ruse, bagout, survie|Tu tournes toujours autour du plan des autres. Dangereusement malin, étonnamment cultivé.|R
+? tattoo|On te propose un tatouage.
+- Les plans d'un bâtiment, codés
+- Un truc simple
+- Le prénom de ma chérie
+- Quelque chose que je lirai plus tard
+? hole|Le tunnel fait dix mètres de trop.
+- J'ai prévu une variante
+- Donne la pelle
+- Je creuse en chantant
+- Je connais votre secret, je viens
+? police-target|Le gardien se retourne.
+- J'ai compté : onze secondes
+- Je l'occupe
+- Bonjour chef !
+- Je lui propose un marché
+? paper-crane|Tu laisses un message…
+- Dans un oiseau en papier
+- Dans un coup de poing
+- Dans un poème
+- Dans la poche de quelqu'un d'autre
+? sunrise|Dehors, enfin.
+- Il faut retourner chercher quelqu'un
+- Où est mon fils ?
+- Où est l'église ?
+- Où est l'argent ?

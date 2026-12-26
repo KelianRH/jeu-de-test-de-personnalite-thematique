@@ -1,0 +1,501 @@
+# heroines-disney|Héroïnes Disney|Animation|Quelle héroïne Disney es-tu ?
+% tiara|round|castle|#1a2a5a,#4a6ac0,#ffd0dc,#f7d25a|Lobster|sparks
+~ major 57 96 3 harp none none magic
+! air-balloon 0 0 0 a; asian-lantern 90 120 40 a; asian-lantern 150 70 26 a; asian-lantern 320 150 34 a
+@ Mulan|dagger-rose|#a82a2a|La fleur de l'adversité|courage, astuce, devoir|Tu as pris la place de quelqu'un pour le protéger, et découvert la tienne. Tu gagnes par la tête quand la force ne suffit pas.
+@ Raiponce|paint-brush|#7a4aa8|Et maintenant, tout commence|curiosité, créativité, enthousiasme|Tu as une fresque sur chaque mur et une poêle à portée de main. Le monde est plus grand que ta tour, et tu veux tout voir.
+@ Belle|open-book|#ad7c18|Je veux tellement plus|imagination, indépendance, cœur|Tu vois au-delà des apparences, et tu lis en marchant. Les gens te trouvent étrange ; tu les trouves un peu courts.
+@ Vaiana|wave-crest|#1a8a9a|Je suis Vaiana, du peuple des mers|détermination, instinct, héritage|L'horizon t'appelle depuis l'enfance. Tu écoutes tes anciens, puis tu prends la mer quand même, avec un poulet à bord.
+? closed-doors|On t'interdit de sortir.
+- Je me déguise et je pars de nuit
+- Dix-huit ans que j'attends. Une corde ?
+- Mes livres m'emmènent ailleurs. Pour l'instant
+- L'océan m'a déjà ouvert le passage
+? cat|Ton compagnon de route ?
+- Un dragon minuscule et bavard
+- Un caméléon qui juge en silence
+- Une théière et un chandelier
+- Un coq complètement perdu
+? evil-tower|Un « monstre » te fait face.
+- Je repère l'avalanche derrière lui
+- Coup de poêle
+- Je lui demande son nom
+- Je lui rends son cœur
+? ample-dress|La tenue parfaite ?
+- Celle dans laquelle je peux combattre
+- Pieds nus, cheveux au vent
+- Une robe jaune, une fois par an
+- Faite pour la voile
+? tribunal-jury|Tes parents ont d'autres projets pour toi.
+- Je les rendrai fiers, à ma façon
+- J'ai des questions sur mes « parents »
+- Mon père me comprend, il est inventeur
+- Ma grand-mère est de mon côté
+? sunrise|Ton happy end ?
+- Rentrer à la maison, la tête haute
+- Voir les lumières de près
+- Une bibliothèque immense
+- Repartir vers une nouvelle île
+# vice-versa|Vice-versa|Animation|Quelle émotion est aux commandes ?
+% brain|round|orbs|#2a1a5a,#7a4ad0,#ffc8e8,#ffe14a|Fredoka|glow
+~ lydian 60 108 4 piano none none pop
+! brain 200 190 170 l
+@ Joie|sun|#b0820c|Et si on voyait le bon côté ?|optimisme, élan, lumière|Tu te réveilles avec un projet. Tu entraînes tout le monde vers le soleil, et tu apprends doucement que pleurer fait aussi du bien.
+@ Tristesse|water-drop|#2a6ac8|Je crois que j'ai besoin de m'asseoir|empathie, profondeur, écoute|Tu sens la peine des autres avant eux. T'asseoir à côté de quelqu'un, sans solution toute faite, est ton super-pouvoir.
+@ Colère|flame|#c8281e|C'est PAS JUSTE !|justice, énergie, franchise|Tu bous vite parce que tu tiens à ce qui est juste. Bien dirigée, ta flamme fait avancer les choses, et brûle les brocolis.
+@ Peur|worried-eyes|#7a4ac0|On a pensé aux 47 risques ?|prudence, anticipation, imagination|Tu as déjà vécu toutes les catastrophes, dans ta tête. Grâce à toi, on a une trousse de secours et un plan B, C et D.
+@ Dégoût|broccoli|#3a9a3a|Euh… non|goût, lucidité, répartie|Tu as des standards. Ton radar à mauvaises idées, à mauvaises fréquentations et à mauvaises chaussures est infaillible.
+? alarm-clock|Lundi, 7 h. Le réveil sonne.
+- Une nouvelle journée !
+- Encore cinq minutes sous la couette
+- QUI A INVENTÉ LE LUNDI ?
+- Et si j'avais raté l'examen ?
+- Pas avant ma douche
+? pizza-slice|Une pizza arrive, au brocoli.
+- Une découverte !
+- C'est triste, une pizza seule
+- C'est une PROVOCATION
+- Est-ce qu'on est allergique ?
+- Absolument pas
+? moving|Tu déménages dans une autre ville.
+- Plein de nouveaux amis !
+- Ma chambre va me manquer
+- On ne m'a pas demandé mon avis !
+- Et si personne ne me parle ?
+- Vous avez vu la couleur des murs ?
+? chat-bubble|Un ami ne répond pas à ton message.
+- Il est sûrement en train de s'amuser !
+- Il ne m'aime plus
+- DEUX heures. « Vu ».
+- Il a eu un accident ?!
+- Tant pis pour lui
+? night-sleep|Tes rêves ressemblent à…
+- Une licorne et un feu d'artifice
+- Un vieux souvenir, sous la pluie
+- Un débat que je gagne enfin
+- Un clown dans l'escalier
+- Un défilé de mode, tout va bien
+? heart-inside|Ce que tu apportes aux autres ?
+- L'envie d'y croire
+- Une épaule
+- Le courage de dire non
+- La ceinture de sécurité
+- Un avis honnête
+# roi-lion|Le Roi lion|Animation|Qui es-tu sur la Terre des Lions ?
+% lion|round|savanna|#3a1408,#c8501e,#ffd86a,#ffb01e|Caveat Brush|dust
+~ pentamaj 53 104 4 kalimba tribal crickets roar
+! elephant 120 350 80 d; deer 330 360 44 d
+@ Simba|lion|#c0641a|Je me souviens de qui je suis|courage, cœur, maturité|Tu as fui un moment, comme tout le monde. Mais tu reviens toujours vers ce qui compte, et tu rugis d'autant plus juste.
+@ Nala|paw-heart|#a78346|Tu devrais avoir honte. Viens|franchise, force, loyauté|Tu dis la vérité à ceux que tu aimes et tu les plaques au sol au besoin. Tu n'attends personne pour sauver le royaume.
+@ Timon et Pumbaa|boar|#4a7a3a|Aucun souci !|insouciance, humour, accueil|Tu adoptes tous les égarés et tu connais le meilleur coin à insectes. Ta légèreté a sauvé plus de monde qu'un long discours.
+@ Rafiki|monkey|#3a6a9a|Le passé, ça fait mal. Ou on apprend|sagesse, espièglerie, mystère|Tu enseignes à coups de bâton et de fous rires. Tu vois l'essentiel et tu laisses les autres croire qu'ils l'ont trouvé seuls.
+? sunrise|Le soleil se lève sur la savane.
+- Tout ce que touche la lumière…
+- J'ai déjà fait le tour du territoire
+- Cinq minutes de plus
+- Je chante très fort, face à l'est
+? hyena-head|Des hyènes t'encerclent.
+- Je rugis. Bon, je recommence
+- Je mords la première
+- On fait diversion en dansant
+- Yaaah ! Avec mon bâton
+? beetle-shell|Au menu : des larves.
+- Visqueux… mais appétissant
+- Je chasserai moi-même, merci
+- Les vertes sont les meilleures
+- Je préfère les fruits, pour peindre
+? broken-heart|Un ami rumine le passé.
+- Je connais trop bien ça
+- Je lui dis ses quatre vérités
+- « Tourne-lui le dos ! »
+- Je lui tape sur la tête, puis j'explique
+? night-sky|Que vois-tu dans les étoiles ?
+- Ceux qui nous guident
+- Le chemin du retour
+- Des lucioles, collées là-haut
+- Exactement ce que je cherchais
+? lion|On te demande de régner.
+- Je ne suis pas prêt… j'arrive
+- Il faut bien que quelqu'un le fasse
+- Régner ? Et la sieste ?
+- Pas moi. Mais je connais quelqu'un
+# shrek|Shrek|Animation|Qui es-tu dans le marais ?
+% ogre|round|swamp|#1a2a10,#5a8a2a,#f4e08a,#c8d83a|Chango|fog
+~ mixolydian 55 118 4 guitar rock crickets pop
+! wood-cabin 290 320 120 d; evil-tower 80 230 110 1
+@ Shrek|ogre|#5a8a1e|Dehors. Bon, restez dîner|authenticité, humour, pudeur|Tu as des couches, comme les oignons. Tu tiens à ta tranquillité, mais tu finis toujours par ouvrir la porte.
+@ L'Âne|donkey|#6a6a72|On est bientôt arrivés ?|bavardage, chaleur, optimisme|Tu parles beaucoup et tu aimes encore plus. Ton amitié ne se refuse pas, on a essayé. Elle s'accompagne de gaufres.
+@ Fiona|high-kick|#a83a4a|Je me sauve toute seule, merci|force, humour, indépendance|Tu attendais un prince par politesse. Entre-temps, tu as appris le karaté et tu t'acceptes comme tu es, de jour comme de nuit.
+@ Le Chat Potté|feline|#c0701e|Craignez-moi, je vous prie|panache, séduction, audace|Bottes cirées, accent travaillé, grands yeux mouillés en dernier recours. Tu fais d'une simple entrée une légende.
+? wood-cabin|Des inconnus campent dans ton jardin.
+- QU'EST-CE QUE VOUS FAITES CHEZ MOI ?
+- Super, une soirée pyjama !
+- J'organise, tout le monde aux tâches
+- Je m'approche dans l'ombre, l'épée luisante
+? dragon-head|Un dragon garde la tour.
+- Je passe, je ne fais pas de chichis
+- Je la complimente sur ses dents
+- Je suis dans la tour, et je m'ennuie
+- Un duel ! Enfin !
+? onion|Ton plat préféré ?
+- Un ragoût de choses non identifiées
+- Des gaufres au petit matin
+- Un rat grillé, bien assaisonné
+- Un bol de lait, dans un petit verre
+? mirror-mirror|Devant le miroir, tu te dis…
+- Ça ira
+- Je suis un noble destrier
+- Vert, ça me va bien
+- Même le miroir a peur
+? high-heel|Un bal royal, tenue exigée.
+- Ça gratte
+- Y aura un buffet ? Et un micro ?
+- Je déchire le bas pour courir
+- Les bottes suffisent
+? broken-heart|Une dispute avec un ami.
+- Je claque la porte. Je la rouvre
+- Je parle derrière la porte jusqu'à pardon
+- On s'explique, franchement
+- Les grands yeux. Ça marche toujours
+# asterix|Astérix|Animation|Quel irréductible Gaulois es-tu ?
+% gauls-helm|round|village|#12304a,#3a8ac8,#fff0b0,#e8b01e|Carter One|leaves
+~ major 55 130 4 flute march none punch
+! menhir 85 380 80 1; hut 300 350 110 d
+@ Astérix|gauls-helm|#ab8017|J'ai une idée|malice, courage, vivacité|Petit gabarit, grande tête. On t'envoie régler les affaires délicates, car tu trouves une issue avant que les autres voient le problème.
+@ Obélix|menhir|#2a6ab0|Gros ? Qui est gros ?|tendresse, force, gourmandise|Tu es tombé dedans tout petit, et ça se voit. Sensible sous les muscles, tu offres des menhirs quand les mots manquent.
+@ Panoramix|cauldron|#8a8a7a|C'est une question de dosage|sagesse, savoir, humour|Tu connais les recettes et leurs dangers. On vient te consulter, et tu souris dans ta barbe avant de répondre.
+@ Assurancetourix|lyre|#a84a8a|Un artiste incompris|créativité, sincérité, persévérance|Ton art divise, disons-le. Mais tu continues, avec une conviction admirable, même accroché en haut d'un arbre pendant le banquet.
+? roman-shield|Une patrouille romaine approche.
+- Combien ? Faisons ça avec style
+- CHIC ! Laisse-m'en !
+- Voyons d'abord ce qu'ils veulent
+- Je leur chante un accueil
+? fish-monster|Une bagarre éclate à cause d'un poisson pas frais.
+- J'essaie de les raisonner. Bon, tant pis
+- J'arrive ! Pourquoi on se bat ?
+- Je rentre fermer ma porte
+- Je compose une ode au poisson
+? boar|Au banquet, tu es…
+- Près du chef, je raconte l'aventure
+- Devant quatre sangliers
+- À discuter étoiles et plantes
+- Attaché. Encore
+? cauldron|Il reste une gourde de potion.
+- Je la garde pour le bon moment
+- Juste une goutte ? Allez !
+- Personne n'y touche
+- Est-ce que ça aide la voix ?
+? galley|Vous partez en Égypte.
+- Une mission, un plan, un ami
+- On y mange quoi ?
+- J'y ai un vieux confrère
+- Quelle acoustique, ces pyramides !
+? falling-rocks|Ta plus grande crainte ?
+- Que le ciel me tombe sur la tête
+- Un sanglier trop cuit
+- Que la recette soit volée
+- Le forgeron du village
+# ghibli|Studio Ghibli|Animation|Dans quel monde Ghibli vivrais-tu ?
+% totem-head|round|plains|#16382e,#5aa88a,#fff2c8,#eb8369|Itim|glow
+~ pentamaj 57 80 3 piano none wind magic
+! elven-castle 270 240 130 1; big-tree 0 0 0 d; person 0 0 0 d; umbrella 110 395 40 a
+@ La forêt de Totoro|acorn|#4a8a4a|Un parapluie, la pluie, un ami|émerveillement, douceur, enfance|Tu sais encore t'arrêter devant une graine. Ta gentillesse n'est pas naïve : elle voit ce que les gens pressés ne voient plus.
+@ Les bains de Chihiro|paper-lantern|#a83a2a|N'oublie jamais ton nom|persévérance, respect, courage discret|Tu commences en tremblant et tu finis par tenir la maison. Ta politesse et ta ténacité désarment les plus effrayants.
+@ La forêt de Mononoké|wolf-head|#3a5a4a|Vivre, simplement vivre|conviction, sauvagerie, droiture|Tu prends parti pour ce qui n'a pas de voix. Entre colère et compassion, tu cherches un monde où chacun a sa place.
+@ Le château ambulant|steam|#6a5a9a|Un cœur, c'est lourd à porter|fantaisie, romantisme, liberté|Ta maison a une porte sur quatre mondes, et un feu qui râle dans la cheminée. Sous le désordre et le charme, tu es d'une grande bravoure.
+? train|Un train glisse sur l'eau. Tu…
+- Colles le nez à la vitre
+- Restes bien droit, ton billet en main
+- Préfères courir à côté
+- Descends à un arrêt qui n'existe pas
+? spectre|Un esprit silencieux te suit.
+- Je lui offre mon goûter
+- Je m'incline et je lui ouvre
+- Je sens s'il est blessé
+- Je l'invite à boire le thé
+? broom|On te confie une tâche ingrate.
+- J'en fais un jeu
+- Je la fais bien, jusqu'au bout
+- Je la fais si elle est juste
+- Je jette un sort au balai
+? house|Ta maison idéale ?
+- Vieille, avec du vent et un jardin
+- Grande, pleine d'étages et de lumières
+- Sans murs
+- Avec des jambes
+? onigori|Le plat qui console ?
+- Un maïs tout juste cueilli
+- Une boule de riz, mangée en pleurant
+- Une soupe au bord d'une rivière
+- Des œufs au bacon sur un feu bavard
+? fluffy-cloud|Que protégerais-tu à tout prix ?
+- L'enfance de ma petite sœur
+- Mes parents, même transformés
+- La forêt
+- Ceux qui vivent sous mon toit
+# zelda|The Legend of Zelda|Jeux vidéo|À quel peuple d'Hyrule appartiens-tu ?
+% ocarina|shield|plains|#123028,#3a9a8a,#f8f0b8,#f0c83a|Merienda|glow
+~ dorian 57 98 4 ocarina march wind magic
+! elven-castle 285 265 140 1
+@ Hylien|bouncing-sword|#2f8a4a|C'est dangereux d'y aller seul|courage, curiosité, silence|Tu soulèves chaque pot, tu aides chaque inconnu, et tu finis par sauver le royaume en ayant oublié la quête principale.
+@ Zora|double-fish|#2a6ac0|La cascade se remonte|élégance, fidélité, mémoire|Gracieux et entier, tu gardes longtemps tes souvenirs et tes amis. Quand tu y crois, tu encourages plus fort que tout un stade.
+@ Goron|rock-golem|#a8641e|On est frères !|force, bonhomie, générosité|Une accolade de toi déplace une vertèbre. Tu travailles dur, tu ris fort, et ton cœur est la seule chose tendre à la ronde.
+@ Gerudo|scimitar|#b8481e|Le désert n'obéit à personne|fierté, indépendance, panache|Tu ne dois rien à personne et tu le portes bien. Ton respect est difficile à gagner, et impossible à perdre ensuite.
+? open-treasure-chest|Un coffre, derrière trois énigmes.
+- J'essaie tout, même l'absurde
+- Je plonge, il y a sûrement un passage
+- Je pousse le mur
+- Je demande qui garde le coffre
+? chicken|Une poule te fixe dans un village.
+- Je la porte au-dessus de ma tête
+- Je la salue avec respect
+- Copine !
+- Je sais ne pas la provoquer
+? cooking-pot|Ton plat signature ?
+- Cinq ingrédients au hasard
+- Un poisson grillé aux herbes
+- Un filet de roche, bien cuit
+- Un curry qui réveille
+? ocarina|Ta musique à toi ?
+- Un air qui change le temps
+- Un chant au clair de lune
+- Des percussions sur le ventre
+- Une danse, sabre en main
+? thunder-struck|Un orage en pleine montagne.
+- J'enlève tout ce qui est en métal. Vite
+- Il pleut, tant mieux
+- Je roule en boule jusqu'en bas
+- Je chasse la foudre
+? sword-in-stone|L'épée légendaire est devant toi.
+- J'essaie. J'essaierai encore
+- J'accompagnerai l'élu
+- Trop petite pour mes mains
+- J'ai déjà mieux
+# super-mario|Super Mario|Jeux vidéo|Qui es-tu au Royaume Champignon ?
+% super-mushroom|round|blocks|#0a3a8a,#3aa0f0,#c8f0ff,#f3918d|Lilita One|none
+~ major 60 150 4 chip chip none chip
+! mushroom-house 90 345 90 d; evil-tower 320 325 120 d
+@ Mario|plumber|#d0281e|C'est parti !|enthousiasme, persévérance, simplicité|Tu cours vers la droite et tu règles les problèmes en sautant dessus. Tu recommences sans te vexer, et c'est pour ça que tu gagnes.
+@ Luigi|ghost|#2f9a3a|O-ouh… maman|gentillesse, courage timide, humour|Tu as peur de tout et tu y vais quand même, ce qui fait de toi le plus courageux. Et tu sautes plus haut, on oublie de le dire.
+@ Peach|crown|#d0588a|Il y aura du gâteau|grâce, autorité, chaleur|Tu diriges un royaume avec le sourire et un club de golf. Celle qu'on croit à sauver gagne la course trois fois sur quatre.
+@ Bowser|spiked-shell|#c07a12|GRRROAR !|puissance, orgueil, grand cœur|Tu vois grand, tu parles fort, tu échoues spectaculairement. Ta garde rapprochée t'adore, et tu es un papa formidable.
+? warp-pipe|Un tuyau vert, inconnu.
+- J'y saute
+- Je regarde d'abord… plouf, trop tard
+- J'envoie quelqu'un vérifier
+- Je l'ai fait installer, c'est un piège
+? race-car|En course de karts, tu…
+- Restes sur la bonne ligne
+- Fixes les autres avec un drôle de regard
+- Doubles tout le monde avec élégance
+- Pousses
+? star-struck|Tu attrapes l'étoile d'invincibilité.
+- Je fonce en musique
+- Enfin je n'ai plus peur !
+- Je l'offre à qui en a besoin
+- Tout le monde va payer
+? ghost|Le manoir est hanté.
+- Je tape dans tout ce qui bouge
+- J'ai mon aspirateur. Et des frissons
+- Je leur propose du thé
+- Les fantômes travaillent pour moi
+? stairs-cake|C'est la fête au château.
+- J'arrive en salopette
+- Je reste près du buffet
+- C'est moi qui reçois
+- J'arrive sans invitation, avec un dirigeable
+? falling|Tu tombes dans le vide. Encore.
+- Une vie de plus !
+- Je le savais
+- Je flotte avec ma robe
+- Lave. Toujours de la lave
+# minecraft|Minecraft|Jeux vidéo|Quel joueur de Minecraft es-tu ?
+% cube|hex|blocks|#1a2a14,#4a9a4a,#a8e0ff,#6ad04a|Press Start 2P|none
+~ lydian 57 72 4 piano none wind chip
+! sheep 100 375 50 w; wood-cabin 300 340 96 d
+@ Bâtisseur|brick-wall|#b06a3a|Encore un étage|créativité, patience, vision|Tu passes la nuit à choisir entre deux nuances de pierre. Résultat : une cathédrale. Et toujours pas d'armure.
+@ Mineur|war-pick|#3a7a9a|Ne jamais creuser sous ses pieds|persévérance, méthode, ténacité|Tu descends, tu avances, tu recommences. Le diamant ne t'échappe pas, et tes coffres sont rangés par ordre logique.
+@ Explorateur|treasure-map|#3a8a3a|Et derrière cette colline ?|curiosité, liberté, audace|Tu as perdu ta maison trois fois et découvert un royaume à chaque fois. Un lit sur le dos, et tu es chez toi partout.
+@ Ingénieur|circuitry|#b82a22|En théorie, ça marche|logique, invention, obstination|Une porte normale ? Quelle tristesse. Tu automatises tout, y compris les poules. Parfois ça explose, et tu prends des notes.
+? sunrise|Premier jour dans un nouveau monde.
+- Je choisis la vue pour ma maison
+- Du bois, une pioche, et je descends
+- Je marche droit devant
+- Je cherche du minerai rouge
+? night-sky|La nuit tombe, des monstres arrivent.
+- J'ai mis des torches, joliment
+- Je suis sous terre, tout va bien
+- Je cours, c'est vivifiant
+- Le piège s'active à 19 h
+? unlit-bomb|« Tssss… » Un bruit derrière toi.
+- PAS MA MAISON !
+- Je bouche le tunnel
+- J'étais déjà parti
+- Enfin un cobaye
+? cut-diamond|Tu trouves huit diamants.
+- Un bloc décoratif, évidemment
+- Une meilleure pioche, pour en trouver d'autres
+- Je les perds dans la lave demain
+- Une machine qui en trouvera pour moi
+? three-friends|Sur un serveur entre amis, tu…
+- Dessines la grande place
+- Fournis la pierre à tout le monde
+- Reviens au bout de dix jours avec un perroquet
+- Construis le métro
+? dragon-head|Le dragon final.
+- J'ai prévu une statue pour après
+- Armure complète, potions, rangées
+- J'ai trouvé son île par hasard
+- J'ai un canon expérimental
+# assassins-creed|Assassin's Creed|Jeux vidéo|Dans quelle époque serais-tu assassin ?
+% hooded-assassin|hex|rooftops|#1a1412,#8a5a3a,#ffe2b0,#d7615a|Marcellus SC|dust
+~ harmmin 50 94 4 voice tribal wind sword
+! hawk-emblem 110 110 70 d; hooded-assassin 300 350 100 d
+@ Grèce antique|spartan-helmet|#2a5a9a|Le destin se discute|fougue, humour, liberté|Mercenaire au grand sourire, tu tranches dans le vif et tu improvises des alliances. Même les dieux t'écoutent, un peu inquiets.
+@ Égypte ancienne|eye-of-horus|#b67f19|Pour que les petits dorment en paix|justice, tendresse, honneur|Tu es le protecteur du quartier : tu connais les noms, les peines et les chats. Ta colère est rare et toujours justifiée.
+@ Âge viking|crossed-axes|#3a5a6a|Une terre pour les miens|loyauté, robustesse, poésie|Tu bâtis un village, tu improvises des vers et tu enfonces des portes. Discret ? Non. Mais on chantera ton nom.
+@ Renaissance|mona-lisa|#a82a2a|Rien n'est vrai, tout est permis|charme, élégance, esprit|Tu cours sur les toits de Florence en costume impeccable. Tu as un ami inventeur et une réplique pour chaque chute.
+? hawk-emblem|Tu domines la ville depuis un toit. Tu…
+- Sautes en criant de joie
+- Repères qui a besoin d'aide
+- Cherches ce qu'il y a à piller
+- Admires, puis plonges dans le foin
+? daggers|Ta cible est au milieu d'un banquet.
+- J'entre par la grande porte
+- Je me fais serviteur, je connais les cuisines
+- Je souffle dans ma corne
+- Je danse jusqu'à elle
+? eagle-head|Ton rapace s'appelle…
+- Comme un héros d'Homère
+- Comme mon grand-père
+- C'est un corbeau, d'abord
+- Il a un nom de duchesse
+? galley|Un long voyage en mer.
+- Je défie le premier navire
+- Je préfère le fleuve et les roseaux
+- On chante en ramant
+- J'ai une lettre de recommandation
+? scroll-unfurled|Un philosophe t'arrête dans la rue.
+- On débat jusqu'au soir
+- Je lui demande qui il défend
+- Un concours d'insultes en rimes ?
+- C'est mon ami, il a dessiné des ailes
+? hood|Pourquoi te bats-tu ?
+- Pour décider moi-même
+- Pour que ça n'arrive à aucun autre enfant
+- Pour mon clan
+- Pour l'honneur d'une famille
+# world-of-warcraft|World of Warcraft|Jeux vidéo|Quelle classe es-tu en Azeroth ?
+% orc-head|shield|volcano|#1a1024,#6a2a3a,#ff9a4a,#f0b82e|New Rocker|embers
+~ phrygian 45 96 4 brass taiko fire sword
+! wyvern 110 110 90 d; evil-tower 310 300 110 d
+@ Guerrier|crossed-axes|#8a5a3a|Je passe devant|bravoure, solidité, franchise|Tu prends les coups pour que les autres respirent. Ta stratégie tient en trois mots, et elle marche étonnamment souvent.
+@ Mage|crystal-wand|#2a7ab8|J'ai du pain, aussi|intelligence, contrôle, ironie|Tu plies la réalité avec précision et tu détestes qu'on touche à ta bibliothèque. À distance, tu es redoutable ; de près, tu te téléportes.
+@ Druide|bear-face|#c0601a|Quelle forme, aujourd'hui ?|équilibre, polyvalence, nature|Tu soignes, tu griffes, tu voles : tu refuses de choisir. Ton calme vient de loin, et il sent un peu la mousse.
+@ Voleur|cloak-dagger|#988618|Regarde derrière toi|discrétion, ruse, timing|Tu étais là depuis le début. Tu ouvres tous les coffres, tu connais toutes les sorties, et tu frappes au moment parfait.
+? dungeon-gate|Devant le donjon, l'équipe attend.
+- On y va ! (J'y suis déjà)
+- Asseyez-vous, je révise mes sorts
+- Tout le monde est soigné ? Bien
+- Je suis passé, il y a trois gardes
+? open-treasure-chest|Un objet légendaire tombe.
+- Si ça tape, c'est pour moi
+- Il augmente l'intelligence ? Donc à moi
+- Donnez-le à qui en a besoin
+- Quel objet ?
+? tavern-sign|À l'auberge, tu…
+- Lances un bras de fer
+- Fais apparaître des brioches
+- Dors, en ours, devant la cheminée
+- Repars avec quelques bourses
+? dragon-head|Le boss a dix fois ta taille.
+- Parfait, je ne peux pas le rater
+- Gardons nos distances
+- Il souffre. On va l'apaiser, fermement
+- Il a un dos, comme tout le monde
+? horse-head|Ta monture ?
+- Un loup de guerre
+- Un disque flottant, silencieux
+- Pas besoin, j'ai des ailes
+- Celle de quelqu'un d'autre
+? broken-skull|L'équipe est à terre. Il reste toi.
+- Je n'ai pas fini !
+- Un dernier sort, le grand
+- Je les relève un par un
+- J'ai disparu. On recommence ?
+# mythologie-grecque|Mythologie grecque|Légendes|Quelle divinité de l'Olympe es-tu ?
+% laurel-crown|round|temple|#14284a,#4a86c0,#fff0cc,#e8b83a|Forum|none
+~ lydian 52 78 3 harp none wind thunder
+! pegasus 310 110 80 w; vine-leaf 0 0 0 a
+@ Zeus|zeus-sword|#3a5aa8|Qui décide ? Moi|autorité, prestance, démesure|Tu entres, le ciel s'éclaire. Tu tranches, tu protèges, tu en fais parfois trop, et les conséquences remplissent des bibliothèques.
+@ Athéna|barn-owl|#5a7a6a|Réfléchir, puis vaincre|sagesse, stratégie, justice|Tu préfères une bonne idée à une grande armée. On sollicite ton avis, et tes conseils ont fait gagner bien des héros.
+@ Hadès|hades-symbol|#3a2a4a|Je n'ai jamais triché, moi|équité, réserve, profondeur|On te croit sombre, tu es surtout honnête et bien organisé. Tu aimes peu, mais entièrement, et ton chien est adorable.
+@ Aphrodite|shell|#c05a7a|Rien ne me résiste longtemps|charme, passion, influence|Tu comprends le désir mieux que quiconque. Ta douceur est une puissance : des guerres ont commencé sur un seul de tes sourires.
+? shiny-apple|Une pomme d'or : « à la plus belle personne ».
+- Je suis juge ? Surtout pas
+- C'est un piège, laissez-la
+- Je la mets dans mon jardin
+- Merci, c'est exact
+? person|Un mortel te défie.
+- Éclair
+- J'accepte, et il apprendra
+- Je l'attends. Tout le monde finit par venir
+- Il tombera amoureux avant midi
+? wine-glass|Au banquet de l'Olympe…
+- Je suis au bout de la table
+- Je discute avec Héphaïstos de plans
+- Je ne suis pas invité, je n'y tiens pas
+- On n'a d'yeux que pour moi
+? cerberus|Ton animal ?
+- Un aigle
+- Une chouette
+- Un chien à trois têtes, très câlin
+- Des colombes
+? greek-temple|Quel temple te construirait-on ?
+- Le plus haut, sur la montagne
+- Au cœur de la ville, près de l'école
+- Aucun, on n'ose pas dire mon nom
+- Face à la mer, plein de roses
+? hourglass|Un héros te demande une faveur.
+- D'accord, mais il me devra tout
+- Je lui prête un bouclier et une idée
+- Une seule condition : ne te retourne pas
+- Une ceinture magique devrait suffire
+# egypte-des-dieux|Dieux d'Égypte|Légendes|Quel dieu égyptien veille en toi ?
+% eye-of-horus|round|pyramids|#241408,#b06a2a,#ffdf9a,#1fa3a0|Aladin|dust
+~ phrygiandom 50 86 4 oboe tribal wind bell
+! egyptian-sphinx 95 375 90 d; ibis 320 120 44 d
+@ Anubis|anubis|#3a3a42|Je pèse, je ne juge pas|calme, justice, protection|Tu accompagnes les gens dans les passages difficiles. Ta présence discrète rassure, et rien ne t'échappe sur la balance.
+@ Bastet|bastet|#a8741a|Douce, jusqu'à la griffe|grâce, indépendance, foyer|Tu aimes la fête, la sieste au soleil et les tiens. On te croit apprivoisée ; c'est toi qui les as adoptés.
+@ Horus|horus|#2a6aa8|D'en haut, tout est clair|vision, noblesse, combat|Tu vises loin et tu reprends ce qui t'est dû. Un œil blessé ne t'a jamais empêché de voir juste.
+@ Isis|ankh|#1a8a80|Je recolle les morceaux|magie, amour, ingéniosité|Tu répares ce que les autres croyaient perdu. Ta patience et ta connaissance des secrets font des miracles, littéralement.
+? sarcophagus|Tu entres dans un tombeau scellé.
+- J'avance sans bruit, par respect
+- Je trouve le rayon de soleil et je m'y assois
+- Je cherche la salle du roi
+- Je lis les formules à voix haute
+? libra|On te demande d'arbitrer une dispute.
+- Je pèse les deux cœurs
+- Je m'ennuie. Embrassez-vous
+- Je tranche, vite et droit
+- Je cherche ce qui les a brisés
+? feline|Le Nil déborde.
+- Je guide les égarés
+- Je monte sur le toit, évidemment
+- Je survole pour prévenir
+- Un sortilège, et chacun retrouve sa barque
+? sundial|Ton heure préférée ?
+- Minuit
+- Midi, au soleil
+- L'aube
+- Le crépuscule, propice à la magie
+? gem-pendant|Une amulette à porter ?
+- Une balance
+- Un chat, naturellement
+- Un faucon
+- Un nœud, qui protège
+? broken-heart|Quelqu'un que tu aimes est brisé.
+- Je reste à côté, longtemps
+- Je m'endors sur ses genoux
+- Je vais voir qui a fait ça
+- Je rassemble les morceaux un par un
