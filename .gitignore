@@ -1,4 +1,2 @@
-# Généré : à recréer avec « node src/build.js » (nécessaire pour lancer le jeu)
-/data.js
 node_modules/
 .env*
